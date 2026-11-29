@@ -5,6 +5,8 @@ day-ahead spread to documented unplanned reactor trips. The oracle forecast
 measures how much advance knowledge of those trips would have improved price
 predictions. A passing holdout is the gate for work on leading indicators.
 
+The [2018–2023 historical price study](reports/pjm_trip_response.md) reports adjusted changes around 37 unplanned trips.
+
 ## Collect and replay the January 2023 pilot
 
 Run from the repository root with Python 3.11 or later. Install the dependencies
