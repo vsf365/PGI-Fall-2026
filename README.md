@@ -22,7 +22,7 @@ python3 -m venv .venv
 .venv/bin/python -m research.rebuild_trip_study
 ```
 
-Market downloads resume from completed queries in `data/raw/trip-response/`. The rebuild writes `events.json` and `report.md` to `data/curated/trip-response/` and checks every exclusion, comparison week and numerical estimate against the published run. Revised source values can change the results. With the original pinned snapshots, the same check runs offline:
+Market downloads resume from completed queries in `data/raw/trip-response/`. The rebuild writes `events.json` and input hashes to `data/curated/trip-response/`. It checks every exclusion, comparison week and numerical estimate against the published run before writing the verified `report.md`. If a source has revised history, the command reports the first difference and saves the new estimates in `source-difference/` for inspection. With the original pinned snapshots, the same check runs offline:
 
 ```sh
 .venv/bin/python -m research.rebuild_trip_study --snapshots \

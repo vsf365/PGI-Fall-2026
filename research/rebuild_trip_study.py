@@ -3,6 +3,7 @@
 import argparse
 from collections import defaultdict
 from datetime import date, timedelta
+import hashlib
 import json
 import math
 from pathlib import Path
@@ -103,18 +104,31 @@ def main():
     config = tomllib.loads((ROOT / "configs/pjm_pilot.toml").read_text())
     reviewed = json.loads((ROOT / "research/reviewed_trips.json").read_text())
     results = {}
+    manifests = {}
     for i, period in enumerate(PERIODS):
         root = args.snapshots[i] if args.snapshots else args.cache / period
         if not args.snapshots:
             collect(root, config, period)
         print(f"Rebuilding {period} from {root}", flush=True)
         results[period] = rebuild(root, config, period, reviewed[period])
-    write_json(args.output / "events.json", results)
-    (args.output / "report.md").write_text(render(results))
+        manifests[period] = hashlib.sha256((root / "inputs.json").read_bytes()).hexdigest()
+    provenance = {
+        "source_manifest_sha256": manifests,
+        "reviewed_trips_sha256": hashlib.sha256((ROOT / "research/reviewed_trips.json").read_bytes()).hexdigest(),
+        "config_sha256": hashlib.sha256((ROOT / "configs/pjm_pilot.toml").read_bytes()).hexdigest(),
+    }
     reference = json.loads((ROOT / "reports/pjm_trip_response.json").read_text())
     for period in PERIODS:
         reference[period].pop("input_sha256")
-    compare(results, reference)
+    try:
+        compare(results, reference)
+    except ValueError:
+        write_json(args.output / "source-difference/events.json", results)
+        write_json(args.output / "source-difference/provenance.json", provenance)
+        raise
+    write_json(args.output / "events.json", results)
+    write_json(args.output / "provenance.json", provenance)
+    (args.output / "report.md").write_text(render(results))
     print(f"All event estimates and control selections reproduced. Report in {args.output}")
 
 
