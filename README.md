@@ -5,7 +5,29 @@ day-ahead spread to documented unplanned reactor trips. The oracle forecast
 measures how much advance knowledge of those trips would have improved price
 predictions. A passing holdout is the gate for work on leading indicators.
 
-The [2018–2023 historical price study](reports/pjm_trip_response.md) reports adjusted changes around 37 unplanned trips.
+## Reproduce the signal study
+
+The [research report](report.md) tests whether the PJM real-time minus day-ahead spread widens after a reactor trip. From a fresh clone, rebuild the table from individual trip estimates with Python 3 and its standard library:
+
+```sh
+python3 research/trip_report.py
+python3 research/trip_report.py --check
+```
+
+To recompute the **individual estimates from hourly observations**, use Python 3.12+ and set `PJM_API_KEY` in your environment or `configs/.env`. The rebuild fetches the historical DA, RT, metered load and settlements-verified feeds from PJM and station observations from NOAA. It uses the [reviewed NRC candidate ledger](research/reviewed_trips.json), including excluded candidates and notice references. [PJM API access guide](https://www.pjm.com/-/media/DotCom/etools/data-miner-2/data-miner-2-api-guide.ashx)
+
+```sh
+python3 -m venv .venv
+.venv/bin/python -m pip install -r research/requirements.txt
+.venv/bin/python -m research.rebuild_trip_study
+```
+
+Market downloads resume from completed queries in `data/raw/trip-response/`. The rebuild writes `events.json` and `report.md` to `data/curated/trip-response/` and checks every exclusion, comparison week and numerical estimate against the published run. Revised source values can change the results. With the original pinned snapshots, the same check runs offline:
+
+```sh
+.venv/bin/python -m research.rebuild_trip_study --snapshots \
+  data/raw/pilot/development data/raw/pilot/validation-backfilled
+```
 
 ## Collect and replay the January 2023 pilot
 

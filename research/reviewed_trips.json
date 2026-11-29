@@ -1,0 +1,2092 @@
+{
+  "development": {
+    "original_events_sha256": "8763e6e0a5773740e4d7d8db6904b4389ec531f111e26407b12053e7ce1aee9a",
+    "candidates": [
+      {
+        "event_id": "2018:1",
+        "event_date": "2018-01-04",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180105en.html#en53147"
+      },
+      {
+        "event_id": "2018:2",
+        "event_date": "2018-01-10",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180111en.html#en53162"
+      },
+      {
+        "event_id": "2018:3",
+        "event_date": "2018-01-30",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180131en.html#en53188"
+      },
+      {
+        "event_id": "2018:4",
+        "event_date": "2018-02-01",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180202en.html#en53192"
+      },
+      {
+        "event_id": "2018:5",
+        "event_date": "2018-02-15",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180216en.html#en53215"
+      },
+      {
+        "event_id": "2018:6",
+        "event_date": "2018-02-16",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180216en.html#en53216"
+      },
+      {
+        "event_id": "2018:7",
+        "event_date": "2018-02-16",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180220en.html#en53217"
+      },
+      {
+        "event_id": "2018:8",
+        "event_date": "2018-03-18",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180319en.html#en53269"
+      },
+      {
+        "event_id": "2018:9",
+        "event_date": "2018-04-07",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180409en.html#en53319"
+      },
+      {
+        "event_id": "2018:10",
+        "event_date": "2018-04-12",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180413en.html#en53327"
+      },
+      {
+        "event_id": "2018:11",
+        "event_date": "2018-04-13",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180416en.html#en53329"
+      },
+      {
+        "event_id": "2018:12",
+        "event_date": "2018-04-14",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180416en.html#en53336"
+      },
+      {
+        "event_id": "2018:13",
+        "event_date": "2018-04-19",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180420en.html#en53348"
+      },
+      {
+        "event_id": "2018:14",
+        "event_date": "2018-04-30",
+        "onset_utc": "2018-04-30 16:24:00+00:00",
+        "eligible": false,
+        "exclusion": "initial_power_below_threshold_or_unknown",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180501en.html#en53371"
+      },
+      {
+        "event_id": "2018:15",
+        "event_date": "2018-05-07",
+        "onset_utc": "2018-05-07 07:25:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180507en.html#en53386"
+      },
+      {
+        "event_id": "2018:16",
+        "event_date": "2018-05-07",
+        "onset_utc": "2018-05-07 07:36:00+00:00",
+        "eligible": false,
+        "exclusion": "initial_power_below_threshold_or_unknown",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180507en.html#en53387"
+      },
+      {
+        "event_id": "2018:17",
+        "event_date": "2018-05-16",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180516en.html#en53404"
+      },
+      {
+        "event_id": "2018:18",
+        "event_date": "2018-05-18",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180518en.html#en53410"
+      },
+      {
+        "event_id": "2018:19",
+        "event_date": "2018-05-23",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180523en.html#en53424"
+      },
+      {
+        "event_id": "2018:20",
+        "event_date": "2018-06-04",
+        "onset_utc": "2018-06-04 14:20:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180604en.html#en53443"
+      },
+      {
+        "event_id": "2018:21",
+        "event_date": "2018-06-16",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180618en.html#en53459"
+      },
+      {
+        "event_id": "2018:22",
+        "event_date": "2018-06-22",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180622en.html#en53467"
+      },
+      {
+        "event_id": "2018:23",
+        "event_date": "2018-06-27",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180628en.html#en53477"
+      },
+      {
+        "event_id": "2018:24",
+        "event_date": "2018-07-03",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180703en.html#en53484"
+      },
+      {
+        "event_id": "2018:25",
+        "event_date": "2018-08-13",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180814en.html#en53550"
+      },
+      {
+        "event_id": "2018:26",
+        "event_date": "2018-08-22",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180822en.html#en53557"
+      },
+      {
+        "event_id": "2018:27",
+        "event_date": "2018-08-27",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180827en.html#en53565"
+      },
+      {
+        "event_id": "2018:28",
+        "event_date": "2018-08-31",
+        "onset_utc": "2018-09-01 02:05:00+00:00",
+        "eligible": false,
+        "exclusion": "initial_power_below_threshold_or_unknown",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180831en.html#en53576"
+      },
+      {
+        "event_id": "2018:29",
+        "event_date": "2018-09-14",
+        "onset_utc": "2018-09-14 17:23:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180914en.html#en53606"
+      },
+      {
+        "event_id": "2018:30",
+        "event_date": "2018-09-14",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180914en.html#en53608"
+      },
+      {
+        "event_id": "2018:31",
+        "event_date": "2018-09-18",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180918en.html#en53611"
+      },
+      {
+        "event_id": "2018:32",
+        "event_date": "2018-09-26",
+        "onset_utc": "2018-09-27 00:08:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180926en.html#en53626"
+      },
+      {
+        "event_id": "2018:33",
+        "event_date": "2018-09-30",
+        "onset_utc": "2018-09-30 15:30:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181001en.html#en53630"
+      },
+      {
+        "event_id": "2018:34",
+        "event_date": "2018-10-04",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "nrc_retracted",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181004en.html#en53643"
+      },
+      {
+        "event_id": "2018:35",
+        "event_date": "2018-10-05",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181005en.html#en53648"
+      },
+      {
+        "event_id": "2018:36",
+        "event_date": "2018-10-12",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181012en.html#en53665"
+      },
+      {
+        "event_id": "2018:37",
+        "event_date": "2018-10-19",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181019en.html#en53676"
+      },
+      {
+        "event_id": "2018:38",
+        "event_date": "2018-10-19",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181022en.html#en53677"
+      },
+      {
+        "event_id": "2018:39",
+        "event_date": "2018-10-27",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181027en.html#en53697"
+      },
+      {
+        "event_id": "2018:40",
+        "event_date": "2018-10-28",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181029en.html#en53698"
+      },
+      {
+        "event_id": "2018:41",
+        "event_date": "2018-10-29",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181029en.html#en53703"
+      },
+      {
+        "event_id": "2018:42",
+        "event_date": "2018-11-10",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181112en.html#en53732"
+      },
+      {
+        "event_id": "2018:43",
+        "event_date": "2018-12-01",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181203en.html#en53764"
+      },
+      {
+        "event_id": "2018:44",
+        "event_date": "2018-12-05",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181205en.html#en53779"
+      },
+      {
+        "event_id": "2018:45",
+        "event_date": "2018-12-12",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181212en.html#en53788"
+      },
+      {
+        "event_id": "2018:46",
+        "event_date": "2018-12-18",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181218en.html#en53793"
+      },
+      {
+        "event_id": "2019:1",
+        "event_date": "2019-01-03",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190104en.html#en53813"
+      },
+      {
+        "event_id": "2019:2",
+        "event_date": "2019-01-09",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190109en.html#en53819"
+      },
+      {
+        "event_id": "2019:3",
+        "event_date": "2019-01-31",
+        "onset_utc": "2019-01-31 08:01:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190131en.html#en53852"
+      },
+      {
+        "event_id": "2019:4",
+        "event_date": "2019-02-23",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190225en.html#en53894"
+      },
+      {
+        "event_id": "2019:5",
+        "event_date": "2019-02-25",
+        "onset_utc": "2019-02-25 05:24:00+00:00",
+        "eligible": false,
+        "exclusion": "initial_power_below_threshold_or_unknown",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190225en.html#en53896"
+      },
+      {
+        "event_id": "2019:6",
+        "event_date": "2019-03-02",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190304en.html#en53906"
+      },
+      {
+        "event_id": "2019:7",
+        "event_date": "2019-03-02",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "planned",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190304en.html#en53908"
+      },
+      {
+        "event_id": "2019:8",
+        "event_date": "2019-03-09",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190311en.html#en53923"
+      },
+      {
+        "event_id": "2019:9",
+        "event_date": "2019-03-15",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190318en.html#en53937"
+      },
+      {
+        "event_id": "2019:10",
+        "event_date": "2019-03-24",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190325en.html#en53953"
+      },
+      {
+        "event_id": "2019:11",
+        "event_date": "2019-03-24",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190325en.html#en53954"
+      },
+      {
+        "event_id": "2019:12",
+        "event_date": "2019-03-28",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "nrc_retracted",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190329en.html#en53961"
+      },
+      {
+        "event_id": "2019:13",
+        "event_date": "2019-03-30",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190401en.html#en53966"
+      },
+      {
+        "event_id": "2019:14",
+        "event_date": "2019-03-30",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190401en.html#en53967"
+      },
+      {
+        "event_id": "2019:15",
+        "event_date": "2019-04-14",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190415en.html#en53998"
+      },
+      {
+        "event_id": "2019:16",
+        "event_date": "2019-04-14",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190415en.html#en53999"
+      },
+      {
+        "event_id": "2019:17",
+        "event_date": "2019-04-20",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190422en.html#en54012"
+      },
+      {
+        "event_id": "2019:18",
+        "event_date": "2019-04-21",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190422en.html#en54016"
+      },
+      {
+        "event_id": "2019:19",
+        "event_date": "2019-04-25",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190426en.html#en54027"
+      },
+      {
+        "event_id": "2019:20",
+        "event_date": "2019-04-29",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190430en.html#en54035"
+      },
+      {
+        "event_id": "2019:21",
+        "event_date": "2019-05-03",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190506en.html#en54047"
+      },
+      {
+        "event_id": "2019:22",
+        "event_date": "2019-05-09",
+        "onset_utc": "2019-05-09 08:48:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190510en.html#en54054"
+      },
+      {
+        "event_id": "2019:23",
+        "event_date": "2019-05-12",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190513en.html#en54062"
+      },
+      {
+        "event_id": "2019:24",
+        "event_date": "2019-05-16",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190517en.html#en54068"
+      },
+      {
+        "event_id": "2019:25",
+        "event_date": "2019-05-17",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190520en.html#en54071"
+      },
+      {
+        "event_id": "2019:26",
+        "event_date": "2019-05-18",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190520en.html#en54072"
+      },
+      {
+        "event_id": "2019:27",
+        "event_date": "2019-05-17",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "nrc_retracted",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190517en.html#en54069"
+      },
+      {
+        "event_id": "2019:28",
+        "event_date": "2019-05-22",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190522en.html#en54077"
+      },
+      {
+        "event_id": "2019:29",
+        "event_date": "2019-05-26",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190528en.html#en54091"
+      },
+      {
+        "event_id": "2019:30",
+        "event_date": "2019-05-31",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190603en.html#en54096"
+      },
+      {
+        "event_id": "2019:31",
+        "event_date": "2019-06-04",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "ambiguous",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190604en.html#en54098"
+      },
+      {
+        "event_id": "2019:32",
+        "event_date": "2019-07-19",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190722en.html#en54175"
+      },
+      {
+        "event_id": "2019:33",
+        "event_date": "2019-07-21",
+        "onset_utc": "2019-07-21 12:26:00+00:00",
+        "eligible": false,
+        "exclusion": "initial_power_below_threshold_or_unknown",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190722en.html#en54176"
+      },
+      {
+        "event_id": "2019:34",
+        "event_date": "2019-07-27",
+        "onset_utc": "2019-07-27 23:29:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190729en.html#en54185"
+      },
+      {
+        "event_id": "2019:35",
+        "event_date": "2019-08-03",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190805en.html#en54197"
+      },
+      {
+        "event_id": "2019:36",
+        "event_date": "2019-08-03",
+        "onset_utc": "2019-08-03 23:47:00+00:00",
+        "eligible": false,
+        "exclusion": "initial_power_below_threshold_or_unknown",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190805en.html#en54198"
+      },
+      {
+        "event_id": "2019:37",
+        "event_date": "2019-08-11",
+        "onset_utc": "2019-08-11 12:14:00+00:00",
+        "eligible": false,
+        "exclusion": "initial_power_below_threshold_or_unknown",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190812en.html#en54211"
+      },
+      {
+        "event_id": "2019:38",
+        "event_date": "2019-08-11",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190812en.html#en54212"
+      },
+      {
+        "event_id": "2019:39",
+        "event_date": "2019-08-16",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190819en.html#en54224"
+      },
+      {
+        "event_id": "2019:40",
+        "event_date": "2019-08-25",
+        "onset_utc": "2019-08-25 16:02:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190826en.html#en54239"
+      },
+      {
+        "event_id": "2019:41",
+        "event_date": "2019-08-27",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190827en.html#en54242"
+      },
+      {
+        "event_id": "2019:42",
+        "event_date": "2019-08-31",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190903en.html#en54252"
+      },
+      {
+        "event_id": "2019:43",
+        "event_date": "2019-09-07",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190908en.html#en54262"
+      },
+      {
+        "event_id": "2019:44",
+        "event_date": "2019-09-07",
+        "onset_utc": "2019-09-07 17:09:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190908en.html#en54263"
+      },
+      {
+        "event_id": "2019:45",
+        "event_date": "2019-09-21",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190923en.html#en54287"
+      },
+      {
+        "event_id": "2019:46",
+        "event_date": "2019-09-23",
+        "onset_utc": "2019-09-23 16:06:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190924en.html#en54289"
+      },
+      {
+        "event_id": "2019:47",
+        "event_date": "2019-10-01",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191001en.html#en54302"
+      },
+      {
+        "event_id": "2019:48",
+        "event_date": "2019-11-04",
+        "onset_utc": "2019-11-04 10:35:00+00:00",
+        "eligible": false,
+        "exclusion": "initial_power_below_threshold_or_unknown",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191105en.html#en54369"
+      },
+      {
+        "event_id": "2019:49",
+        "event_date": "2019-12-12",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200304en.html#en54438"
+      },
+      {
+        "event_id": "2019:50",
+        "event_date": "2019-12-27",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191230en.html#en54457"
+      },
+      {
+        "event_id": "2020:1",
+        "event_date": "2020-01-01",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200102en.html#en54460"
+      },
+      {
+        "event_id": "2020:2",
+        "event_date": "2020-01-31",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200203en.html#en54503"
+      },
+      {
+        "event_id": "2020:3",
+        "event_date": "2020-02-12",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200213en.html#en54523"
+      },
+      {
+        "event_id": "2020:4",
+        "event_date": "2020-02-14",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "ambiguous",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200214en.html#en54525"
+      },
+      {
+        "event_id": "2020:5",
+        "event_date": "2020-02-19",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200220en.html#en54532"
+      },
+      {
+        "event_id": "2020:6",
+        "event_date": "2020-03-03",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200304en.html#en54560"
+      },
+      {
+        "event_id": "2020:7",
+        "event_date": "2020-03-04",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200305en.html#en54562"
+      },
+      {
+        "event_id": "2020:8",
+        "event_date": "2020-03-22",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200323en.html#en54597"
+      },
+      {
+        "event_id": "2020:9",
+        "event_date": "2020-03-23",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200324en.html#en54599"
+      },
+      {
+        "event_id": "2020:10",
+        "event_date": "2020-03-25",
+        "onset_utc": "2020-03-25 04:56:00+00:00",
+        "eligible": false,
+        "exclusion": "initial_power_below_threshold_or_unknown",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200325en.html#en54607"
+      },
+      {
+        "event_id": "2020:11",
+        "event_date": "2020-03-25",
+        "onset_utc": "2020-03-25 16:40:00+00:00",
+        "eligible": false,
+        "exclusion": "initial_power_below_threshold_or_unknown",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200326en.html#en54611"
+      },
+      {
+        "event_id": "2020:12",
+        "event_date": "2020-04-01",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200402en.html#en54631"
+      },
+      {
+        "event_id": "2020:13",
+        "event_date": "2020-04-04",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200406en.html#en54639"
+      },
+      {
+        "event_id": "2020:14",
+        "event_date": "2020-04-10",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200413en.html#en54661"
+      },
+      {
+        "event_id": "2020:15",
+        "event_date": "2020-04-13",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200414en.html#en54663"
+      },
+      {
+        "event_id": "2020:16",
+        "event_date": "2020-05-03",
+        "onset_utc": "2020-05-03 12:21:00+00:00",
+        "eligible": false,
+        "exclusion": "initial_power_below_threshold_or_unknown",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200504en.html#en54691"
+      },
+      {
+        "event_id": "2020:17",
+        "event_date": "2020-05-13",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200513en.html#en54708"
+      },
+      {
+        "event_id": "2020:18",
+        "event_date": "2020-05-25",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200525en.html#en54725"
+      },
+      {
+        "event_id": "2020:19",
+        "event_date": "2020-05-29",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200529en.html#en54731"
+      },
+      {
+        "event_id": "2020:20",
+        "event_date": "2020-06-06",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200608en.html#en54740"
+      },
+      {
+        "event_id": "2020:21",
+        "event_date": "2020-07-05",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200706en.html#en54762"
+      },
+      {
+        "event_id": "2020:22",
+        "event_date": "2020-07-17",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200720en.html#en54789"
+      },
+      {
+        "event_id": "2020:23",
+        "event_date": "2020-07-20",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200721en.html#en54794"
+      },
+      {
+        "event_id": "2020:24",
+        "event_date": "2020-07-21",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200722en.html#en54795"
+      },
+      {
+        "event_id": "2020:25",
+        "event_date": "2020-08-03",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200804en.html#en54812"
+      },
+      {
+        "event_id": "2020:26",
+        "event_date": "2020-08-08",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200810en.html#en54824"
+      },
+      {
+        "event_id": "2020:27",
+        "event_date": "2020-08-10",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200811en.html#en54826"
+      },
+      {
+        "event_id": "2020:28",
+        "event_date": "2020-08-13",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200814en.html#en54834"
+      },
+      {
+        "event_id": "2020:29",
+        "event_date": "2020-08-17",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200818en.html#en54839"
+      },
+      {
+        "event_id": "2020:30",
+        "event_date": "2020-08-19",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200820en.html#en54844"
+      },
+      {
+        "event_id": "2020:31",
+        "event_date": "2020-08-20",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200821en.html#en54847"
+      },
+      {
+        "event_id": "2020:32",
+        "event_date": "2020-08-21",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200824en.html#en54849"
+      },
+      {
+        "event_id": "2020:33",
+        "event_date": "2020-08-24",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200825en.html#en54855"
+      },
+      {
+        "event_id": "2020:34",
+        "event_date": "2020-08-26",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200827en.html#en54859"
+      },
+      {
+        "event_id": "2020:35",
+        "event_date": "2020-09-04",
+        "onset_utc": "2020-09-05 02:42:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200907en.html#en54885"
+      },
+      {
+        "event_id": "2020:36",
+        "event_date": "2020-09-08",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200909en.html#en54888"
+      },
+      {
+        "event_id": "2020:37",
+        "event_date": "2020-09-27",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200928en.html#en54916"
+      },
+      {
+        "event_id": "2020:38",
+        "event_date": "2020-10-12",
+        "onset_utc": "2020-10-12 04:26:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201012en.html#en54944"
+      },
+      {
+        "event_id": "2020:39",
+        "event_date": "2020-11-01",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201102en.html#en54976"
+      },
+      {
+        "event_id": "2020:40",
+        "event_date": "2020-11-02",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201103en.html#en54978"
+      },
+      {
+        "event_id": "2020:41",
+        "event_date": "2020-11-06",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201106en.html#en54986"
+      },
+      {
+        "event_id": "2020:42",
+        "event_date": "2020-11-12",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201112en.html#en54995"
+      },
+      {
+        "event_id": "2020:43",
+        "event_date": "2020-11-13",
+        "onset_utc": "2020-11-13 07:45:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201113en.html#en54996"
+      },
+      {
+        "event_id": "2020:44",
+        "event_date": "2020-12-10",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201211en.html#en55028"
+      },
+      {
+        "event_id": "2020:45",
+        "event_date": "2020-12-11",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201214en.html#en55030"
+      },
+      {
+        "event_id": "2020:46",
+        "event_date": "2020-12-16",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201217en.html#en55038"
+      },
+      {
+        "event_id": "2020:47",
+        "event_date": "2020-12-24",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201225en.html#en55049"
+      },
+      {
+        "event_id": "2021:1",
+        "event_date": "2021-01-20",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210121en.html#en55078"
+      },
+      {
+        "event_id": "2021:2",
+        "event_date": "2021-02-15",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210216en.html#en55104"
+      },
+      {
+        "event_id": "2021:3",
+        "event_date": "2021-02-26",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210301en.html#en55114"
+      },
+      {
+        "event_id": "2021:4",
+        "event_date": "2021-03-01",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210302en.html#en55117"
+      },
+      {
+        "event_id": "2021:5",
+        "event_date": "2021-03-14",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210315en.html#en55138"
+      },
+      {
+        "event_id": "2021:6",
+        "event_date": "2021-03-17",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210318en.html#en55143"
+      },
+      {
+        "event_id": "2021:7",
+        "event_date": "2021-03-21",
+        "onset_utc": "2021-03-22 02:16:00+00:00",
+        "eligible": false,
+        "exclusion": "initial_power_below_threshold_or_unknown",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210323en.html#en55147"
+      },
+      {
+        "event_id": "2021:8",
+        "event_date": "2021-03-25",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210326en.html#en55154"
+      },
+      {
+        "event_id": "2021:9",
+        "event_date": "2021-04-02",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210405en.html#en55169"
+      },
+      {
+        "event_id": "2021:10",
+        "event_date": "2021-04-22",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210423en.html#en55206"
+      },
+      {
+        "event_id": "2021:11",
+        "event_date": "2021-05-06",
+        "onset_utc": "2021-05-06 16:23:00+00:00",
+        "eligible": false,
+        "exclusion": "initial_power_below_threshold_or_unknown",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210507en.html#en55239"
+      },
+      {
+        "event_id": "2021:12",
+        "event_date": "2021-05-12",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210513en.html#en55252"
+      },
+      {
+        "event_id": "2021:13",
+        "event_date": "2021-05-19",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210520en.html#en55265"
+      },
+      {
+        "event_id": "2021:14",
+        "event_date": "2021-05-24",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210525en.html#en55272"
+      },
+      {
+        "event_id": "2021:15",
+        "event_date": "2021-06-07",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210608en.html#en55295"
+      },
+      {
+        "event_id": "2021:16",
+        "event_date": "2021-06-21",
+        "onset_utc": "2021-06-21 05:51:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210622en.html#en55320"
+      },
+      {
+        "event_id": "2021:17",
+        "event_date": "2021-06-22",
+        "onset_utc": "2021-06-23 03:31:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210624en.html#en55322"
+      },
+      {
+        "event_id": "2021:18",
+        "event_date": "2021-07-08",
+        "onset_utc": "2021-07-09 01:54:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210712en.html#en55346"
+      },
+      {
+        "event_id": "2021:19",
+        "event_date": "2021-07-21",
+        "onset_utc": "2021-07-21 22:26:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210722en.html#en55370"
+      },
+      {
+        "event_id": "2021:20",
+        "event_date": "2021-07-31",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210802en.html#en55390"
+      },
+      {
+        "event_id": "2021:21",
+        "event_date": "2021-08-03",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210804en.html#en55394"
+      },
+      {
+        "event_id": "2021:22",
+        "event_date": "2021-08-18",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210819en.html#en55416"
+      },
+      {
+        "event_id": "2021:23",
+        "event_date": "2021-10-05",
+        "onset_utc": "2021-10-05 10:32:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211006en.html#en55507"
+      },
+      {
+        "event_id": "2021:24",
+        "event_date": "2021-10-11",
+        "onset_utc": "2021-10-11 17:21:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211013en.html#en55514"
+      },
+      {
+        "event_id": "2021:25",
+        "event_date": "2021-10-15",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211018en.html#en55526"
+      },
+      {
+        "event_id": "2021:26",
+        "event_date": "2021-10-16",
+        "onset_utc": "2021-10-16 09:28:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211018en.html#en55527"
+      },
+      {
+        "event_id": "2021:27",
+        "event_date": "2021-11-12",
+        "onset_utc": "2021-11-12 15:07:00+00:00",
+        "eligible": false,
+        "exclusion": "initial_power_below_threshold_or_unknown",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211115en.html#en55572"
+      },
+      {
+        "event_id": "2021:28",
+        "event_date": "2021-11-14",
+        "onset_utc": "2021-11-14 10:25:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211115en.html#en55575"
+      },
+      {
+        "event_id": "2021:29",
+        "event_date": "2021-11-15",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211116en.html#en55580"
+      },
+      {
+        "event_id": "2021:30",
+        "event_date": "2021-11-17",
+        "onset_utc": "2021-11-17 18:13:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211118en.html#en55586"
+      },
+      {
+        "event_id": "2021:31",
+        "event_date": "2021-11-21",
+        "onset_utc": "2021-11-21 15:46:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211122en.html#en55597"
+      },
+      {
+        "event_id": "2021:32",
+        "event_date": "2021-11-29",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211130en.html#en55614"
+      },
+      {
+        "event_id": "2021:33",
+        "event_date": "2021-11-30",
+        "onset_utc": "2021-11-30 17:54:00+00:00",
+        "eligible": false,
+        "exclusion": "initial_power_below_threshold_or_unknown",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211201en.html#en55616"
+      },
+      {
+        "event_id": "2021:34",
+        "event_date": "2021-12-06",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211207en.html#en55626"
+      },
+      {
+        "event_id": "2021:35",
+        "event_date": "2021-12-10",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211213en.html#en55638"
+      },
+      {
+        "event_id": "2021:36",
+        "event_date": "2021-12-10",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211213en.html#en55641"
+      },
+      {
+        "event_id": "2021:37",
+        "event_date": "2021-12-29",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211230en.html#en55679"
+      },
+      {
+        "event_id": "2022:1",
+        "event_date": "2022-01-03",
+        "onset_utc": "2022-01-03 17:23:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220104en.html#en55684"
+      },
+      {
+        "event_id": "2022:2",
+        "event_date": "2022-01-07",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220110en.html#en55698"
+      },
+      {
+        "event_id": "2022:3",
+        "event_date": "2022-02-04",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220207en.html#en55732"
+      },
+      {
+        "event_id": "2022:4",
+        "event_date": "2022-02-05",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220207en.html#en55733"
+      },
+      {
+        "event_id": "2022:5",
+        "event_date": "2022-02-18",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220222en.html#en55748"
+      },
+      {
+        "event_id": "2022:6",
+        "event_date": "2022-02-21",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220223en.html#en55750"
+      },
+      {
+        "event_id": "2022:7",
+        "event_date": "2022-04-05",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220406en.html#en55821"
+      },
+      {
+        "event_id": "2022:8",
+        "event_date": "2022-04-14",
+        "onset_utc": "2022-04-14 13:28:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220415en.html#en55843"
+      },
+      {
+        "event_id": "2022:9",
+        "event_date": "2022-04-23",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220425en.html#en55856"
+      },
+      {
+        "event_id": "2022:10",
+        "event_date": "2022-04-29",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220502en.html#en55868"
+      },
+      {
+        "event_id": "2022:11",
+        "event_date": "2022-05-03",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220504en.html#en55875"
+      },
+      {
+        "event_id": "2022:12",
+        "event_date": "2022-05-16",
+        "onset_utc": "2022-05-16 19:52:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220517en.html#en55899"
+      },
+      {
+        "event_id": "2022:13",
+        "event_date": "2022-05-23",
+        "onset_utc": "2022-05-23 21:16:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220524en.html#en55909"
+      },
+      {
+        "event_id": "2022:14",
+        "event_date": "2022-05-24",
+        "onset_utc": "2022-05-24 08:14:00+00:00",
+        "eligible": false,
+        "exclusion": "initial_power_below_threshold_or_unknown",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220525en.html#en55910"
+      },
+      {
+        "event_id": "2022:15",
+        "event_date": "2022-06-15",
+        "onset_utc": "2022-06-15 11:24:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220616en.html#en55943"
+      },
+      {
+        "event_id": "2022:16",
+        "event_date": "2022-06-24",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220627en.html#en55963"
+      },
+      {
+        "event_id": "2022:17",
+        "event_date": "2022-06-24",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220627en.html#en55964"
+      },
+      {
+        "event_id": "2022:18",
+        "event_date": "2022-06-30",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220701en.html#en55973"
+      },
+      {
+        "event_id": "2022:19",
+        "event_date": "2022-07-04",
+        "onset_utc": "2022-07-04 06:04:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220705en.html#en55975"
+      },
+      {
+        "event_id": "2022:20",
+        "event_date": "2022-07-12",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "ambiguous",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220713en.html#en55988"
+      },
+      {
+        "event_id": "2022:21",
+        "event_date": "2022-07-18",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220719en.html#en56005"
+      },
+      {
+        "event_id": "2022:22",
+        "event_date": "2022-08-03",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220804en.html#en56028"
+      },
+      {
+        "event_id": "2022:23",
+        "event_date": "2022-08-27",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "nrc_retracted",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220829en.html#en56073"
+      },
+      {
+        "event_id": "2022:24",
+        "event_date": "2022-08-28",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220829en.html#en56075"
+      },
+      {
+        "event_id": "2022:25",
+        "event_date": "2022-08-28",
+        "onset_utc": "2022-08-28 17:48:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220829en.html#en56076"
+      },
+      {
+        "event_id": "2022:26",
+        "event_date": "2022-09-02",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220906en.html#en56087"
+      },
+      {
+        "event_id": "2022:27",
+        "event_date": "2022-09-05",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220907en.html#en56091"
+      },
+      {
+        "event_id": "2022:28",
+        "event_date": "2022-09-26",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "nrc_retracted",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220927en.html#en56119"
+      },
+      {
+        "event_id": "2022:29",
+        "event_date": "2022-09-26",
+        "onset_utc": "2022-09-26 07:38:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220927en.html#en56120"
+      },
+      {
+        "event_id": "2022:30",
+        "event_date": "2022-10-24",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221025en.html#en56177"
+      },
+      {
+        "event_id": "2022:31",
+        "event_date": "2022-10-30",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221031en.html#en56189"
+      },
+      {
+        "event_id": "2022:32",
+        "event_date": "2022-11-04",
+        "onset_utc": "2022-11-04 19:00:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221107en.html#en56210"
+      },
+      {
+        "event_id": "2022:33",
+        "event_date": "2022-11-10",
+        "onset_utc": "2022-11-10 12:44:00+00:00",
+        "eligible": false,
+        "exclusion": "initial_power_below_threshold_or_unknown",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221114en.html#en56216"
+      },
+      {
+        "event_id": "2022:34",
+        "event_date": "2022-11-12",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221114en.html#en56220"
+      },
+      {
+        "event_id": "2022:35",
+        "event_date": "2022-12-16",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221219en.html#en56278"
+      },
+      {
+        "event_id": "2022:36",
+        "event_date": "2022-12-19",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221221en.html#en56282"
+      },
+      {
+        "event_id": "2022:37",
+        "event_date": "2022-12-24",
+        "onset_utc": "2022-12-24 07:22:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221227en.html#en56286"
+      }
+    ]
+  },
+  "validation": {
+    "original_events_sha256": "77b29e956070dea58cc92adefba31a7b6184b9d8d77506894cb8484c25ad7030",
+    "candidates": [
+      {
+        "event_id": "2023:1",
+        "event_date": "2023-01-05",
+        "onset_utc": "2023-01-05 17:42:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230106en.html#en56298"
+      },
+      {
+        "event_id": "2023:2",
+        "event_date": "2023-01-31",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230202en.html#en56328"
+      },
+      {
+        "event_id": "2023:3",
+        "event_date": "2023-02-01",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230202en.html#en56329"
+      },
+      {
+        "event_id": "2023:4",
+        "event_date": "2023-02-14",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230215en.html#en56351"
+      },
+      {
+        "event_id": "2023:5",
+        "event_date": "2023-03-15",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230317en.html#en56414"
+      },
+      {
+        "event_id": "2023:6",
+        "event_date": "2023-03-31",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230403en.html#en56446"
+      },
+      {
+        "event_id": "2023:7",
+        "event_date": "2023-04-05",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230407en.html#en56453"
+      },
+      {
+        "event_id": "2023:8",
+        "event_date": "2023-04-08",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230410en.html#en56459"
+      },
+      {
+        "event_id": "2023:9",
+        "event_date": "2023-04-10",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230411en.html#en56460"
+      },
+      {
+        "event_id": "2023:10",
+        "event_date": "2023-04-20",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230421en.html#en56478"
+      },
+      {
+        "event_id": "2023:11",
+        "event_date": "2023-05-02",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230503en.html#en56497"
+      },
+      {
+        "event_id": "2023:12",
+        "event_date": "2023-05-20",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230522en.html#en56531"
+      },
+      {
+        "event_id": "2023:13",
+        "event_date": "2023-05-27",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230530en.html#en56543"
+      },
+      {
+        "event_id": "2023:14",
+        "event_date": "2023-05-30",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230531en.html#en56544"
+      },
+      {
+        "event_id": "2023:15",
+        "event_date": "2023-06-02",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230605en.html#en56551"
+      },
+      {
+        "event_id": "2023:16",
+        "event_date": "2023-06-16",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230620en.html#en56580"
+      },
+      {
+        "event_id": "2023:17",
+        "event_date": "2023-06-22",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230623en.html#en56585"
+      },
+      {
+        "event_id": "2023:18",
+        "event_date": "2023-06-27",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230628en.html#en56593"
+      },
+      {
+        "event_id": "2023:19",
+        "event_date": "2023-07-09",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230710en.html#en56614"
+      },
+      {
+        "event_id": "2023:20",
+        "event_date": "2023-07-21",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230724en.html#en56632"
+      },
+      {
+        "event_id": "2023:21",
+        "event_date": "2023-07-30",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230731en.html#en56645"
+      },
+      {
+        "event_id": "2023:22",
+        "event_date": "2023-08-04",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230807en.html#en56658"
+      },
+      {
+        "event_id": "2023:23",
+        "event_date": "2023-08-04",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230807en.html#en56660"
+      },
+      {
+        "event_id": "2023:24",
+        "event_date": "2023-08-10",
+        "onset_utc": "2023-08-10 04:39:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230811en.html#en56673"
+      },
+      {
+        "event_id": "2023:25",
+        "event_date": "2023-08-11",
+        "onset_utc": "2023-08-11 08:29:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230814en.html#en56676"
+      },
+      {
+        "event_id": "2023:26",
+        "event_date": "2023-08-22",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230823en.html#en56692"
+      },
+      {
+        "event_id": "2023:27",
+        "event_date": "2023-09-02",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230905en.html#en56710"
+      },
+      {
+        "event_id": "2023:28",
+        "event_date": "2023-09-09",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230911en.html#en56731"
+      },
+      {
+        "event_id": "2023:29",
+        "event_date": "2023-09-22",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230925en.html#en56755"
+      },
+      {
+        "event_id": "2023:30",
+        "event_date": "2023-09-27",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230928en.html#en56759"
+      },
+      {
+        "event_id": "2023:31",
+        "event_date": "2023-09-30",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231002en.html#en56769"
+      },
+      {
+        "event_id": "2023:32",
+        "event_date": "2023-10-12",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231013en.html#en56790"
+      },
+      {
+        "event_id": "2023:33",
+        "event_date": "2023-10-19",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231020en.html#en56803"
+      },
+      {
+        "event_id": "2023:34",
+        "event_date": "2023-10-24",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231026en.html#en56813"
+      },
+      {
+        "event_id": "2023:35",
+        "event_date": "2023-11-01",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231102en.html#en56826"
+      },
+      {
+        "event_id": "2023:36",
+        "event_date": "2023-11-07",
+        "onset_utc": "2023-11-07 21:17:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231108en.html#en56839"
+      },
+      {
+        "event_id": "2023:37",
+        "event_date": "2023-11-10",
+        "onset_utc": "2023-11-10 06:18:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231113en.html#en56846"
+      },
+      {
+        "event_id": "2023:38",
+        "event_date": "2023-11-14",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231115en.html#en56852"
+      },
+      {
+        "event_id": "2023:39",
+        "event_date": "2023-11-16",
+        "onset_utc": "2023-11-16 07:27:00+00:00",
+        "eligible": true,
+        "exclusion": "",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231117en.html#en56856"
+      },
+      {
+        "event_id": "2023:40",
+        "event_date": "2023-11-17",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231120en.html#en56863"
+      },
+      {
+        "event_id": "2023:41",
+        "event_date": "2023-12-13",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231214en.html#en56887"
+      },
+      {
+        "event_id": "2023:42",
+        "event_date": "2023-12-14",
+        "onset_utc": "2023-12-15 00:39:00+00:00",
+        "eligible": false,
+        "exclusion": "initial_power_below_threshold_or_unknown",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231215en.html#en56889"
+      },
+      {
+        "event_id": "2023:43",
+        "event_date": "2023-12-16",
+        "onset_utc": "",
+        "eligible": false,
+        "exclusion": "outside_pjm",
+        "notice_url": "https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231218en.html#en56894"
+      }
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+# Versions used for the hourly source rebuild (Python 3.12+).
+beautifulsoup4==4.15.0
+numpy==2.5.4
+pandas==3.0.6
+python-dotenv==1.2.2
+requests==2.33.1
