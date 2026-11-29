@@ -26,6 +26,11 @@
             0.06237499530423065,
             32.84277248054232
           ]
+        },
+        "weather_load_spread": {
+          "events": 31,
+          "mean": 29.282017913978493,
+          "median": -2.229279666666665
         }
       },
       "exclusions": {
@@ -48,7 +53,12 @@
           "rt_change": 5.991255000000002,
           "spread_change": -10.282936666666668,
           "adjusted_rt": -16.9676859047619,
-          "adjusted_spread": 3.0758016428571437
+          "adjusted_spread": 3.0758016428571437,
+          "weather_load_weeks": [
+            -2,
+            -3
+          ],
+          "weather_load_spread": -15.616167333333337
         },
         {
           "event": "2018:29",
@@ -64,7 +74,12 @@
           "rt_change": 29.394511333333348,
           "spread_change": 19.64756866666667,
           "adjusted_rt": 24.689721309523826,
-          "adjusted_spread": 24.821992309523814
+          "adjusted_spread": 24.821992309523814,
+          "weather_load_weeks": [
+            1,
+            -1
+          ],
+          "weather_load_spread": 37.491592
         },
         {
           "event": "2018:32",
@@ -79,7 +94,12 @@
           "rt_change": -13.55310216666668,
           "spread_change": 7.089510166666667,
           "adjusted_rt": 14.15853783333332,
-          "adjusted_spread": 6.268634583333332
+          "adjusted_spread": 6.268634583333332,
+          "weather_load_weeks": [
+            1,
+            2
+          ],
+          "weather_load_spread": -7.405041416666666
         },
         {
           "event": "2018:33",
@@ -96,7 +116,12 @@
           "rt_change": 25.343291833333332,
           "spread_change": 15.659443333333332,
           "adjusted_rt": 14.012306729166665,
-          "adjusted_spread": 14.7399164375
+          "adjusted_spread": 14.7399164375,
+          "weather_load_weeks": [
+            -1,
+            -3
+          ],
+          "weather_load_spread": 17.729288916666665
         },
         {
           "event": "2019:3",
@@ -113,7 +138,12 @@
           "rt_change": -14.741021333333343,
           "spread_change": -59.63049416666668,
           "adjusted_rt": -21.66753175000001,
-          "adjusted_spread": -60.78078450000001
+          "adjusted_spread": -60.78078450000001,
+          "weather_load_weeks": [
+            -3,
+            2
+          ],
+          "weather_load_spread": -62.944906500000016
         },
         {
           "event": "2019:22",
@@ -129,7 +159,12 @@
           "rt_change": 5.619537166666667,
           "spread_change": 1.9898475000000002,
           "adjusted_rt": 1.2763971666666665,
-          "adjusted_spread": 3.527550309523809
+          "adjusted_spread": 3.527550309523809,
+          "weather_load_weeks": [
+            2,
+            -1
+          ],
+          "weather_load_spread": 3.7695243333333326
         },
         {
           "event": "2019:34",
@@ -142,7 +177,12 @@
           "rt_change": -16.208732833333336,
           "spread_change": -3.6127221666666656,
           "adjusted_rt": -1.5230656666666693,
-          "adjusted_spread": -5.907484833333333
+          "adjusted_spread": -5.907484833333333,
+          "weather_load_weeks": [
+            -2,
+            -4
+          ],
+          "weather_load_spread": -5.4969573333333335
         },
         {
           "event": "2019:40",
@@ -154,7 +194,12 @@
           "rt_change": 6.891054333333331,
           "spread_change": -0.6370201666666677,
           "adjusted_rt": -8.903658111111113,
-          "adjusted_spread": -2.7845942777777792
+          "adjusted_spread": -2.7845942777777792,
+          "weather_load_weeks": [
+            1,
+            3
+          ],
+          "weather_load_spread": -3.6682780000000013
         },
         {
           "event": "2019:44",
@@ -169,7 +214,12 @@
           "rt_change": 98.06969550000001,
           "spread_change": 90.70043366666667,
           "adjusted_rt": 91.65714547222223,
-          "adjusted_spread": 96.22846755555555
+          "adjusted_spread": 96.22846755555555,
+          "weather_load_weeks": [
+            1,
+            -1
+          ],
+          "weather_load_spread": 92.55342791666666
         },
         {
           "event": "2019:46",
@@ -185,7 +235,12 @@
           "rt_change": 18.597897000000007,
           "spread_change": -5.4959206666666685,
           "adjusted_rt": 12.493644142857152,
-          "adjusted_spread": 0.06802788095238022
+          "adjusted_spread": 0.06802788095238022,
+          "weather_load_weeks": [
+            -1,
+            1
+          ],
+          "weather_load_spread": 0.5825300000000002
         },
         {
           "event": "2020:35",
@@ -202,7 +257,12 @@
           "rt_change": -19.7468055,
           "spread_change": -5.323870833333333,
           "adjusted_rt": -12.361340458333336,
-          "adjusted_spread": -9.922811208333332
+          "adjusted_spread": -9.922811208333332,
+          "weather_load_weeks": [
+            -4,
+            -2
+          ],
+          "weather_load_spread": -10.705568333333332
         },
         {
           "event": "2020:38",
@@ -217,7 +277,12 @@
           "rt_change": -3.4039158333333344,
           "spread_change": 5.524105166666667,
           "adjusted_rt": 1.897164888888887,
-          "adjusted_spread": 6.070196333333333
+          "adjusted_spread": 6.070196333333333,
+          "weather_load_weeks": [
+            -2,
+            -4
+          ],
+          "weather_load_spread": 4.2456515
         },
         {
           "event": "2020:43",
@@ -231,7 +296,12 @@
           "rt_change": 4.441592833333324,
           "spread_change": 1.2850273333333322,
           "adjusted_rt": 2.631154333333325,
-          "adjusted_spread": 2.6672095999999996
+          "adjusted_spread": 2.6672095999999996,
+          "weather_load_weeks": [
+            -1,
+            2
+          ],
+          "weather_load_spread": -0.6195372500000016
         },
         {
           "event": "2021:16",
@@ -248,7 +318,12 @@
           "rt_change": -10.784470166666676,
           "spread_change": 0.7963411666666674,
           "adjusted_rt": -1.486977291666678,
-          "adjusted_spread": -1.5426804999999995
+          "adjusted_spread": -1.5426804999999995,
+          "weather_load_weeks": [
+            -2,
+            1
+          ],
+          "weather_load_spread": 1.05328
         },
         {
           "event": "2021:17",
@@ -263,7 +338,12 @@
           "rt_change": -2.4860675000000008,
           "spread_change": 6.014150166666665,
           "adjusted_rt": 19.16799452777778,
-          "adjusted_spread": 4.856915694444444
+          "adjusted_spread": 4.856915694444444,
+          "weather_load_weeks": [
+            -3,
+            -1
+          ],
+          "weather_load_spread": 9.393026499999998
         },
         {
           "event": "2021:18",
@@ -279,7 +359,12 @@
           "rt_change": -11.332648833333334,
           "spread_change": 7.3344949999999995,
           "adjusted_rt": 14.524599119047622,
-          "adjusted_spread": 8.297942738095237
+          "adjusted_spread": 8.297942738095237,
+          "weather_load_weeks": [
+            -1,
+            -4
+          ],
+          "weather_load_spread": 5.567534333333331
         },
         {
           "event": "2021:19",
@@ -294,7 +379,12 @@
           "rt_change": -9.592084666666661,
           "spread_change": 5.639670166666665,
           "adjusted_rt": 4.885489833333336,
-          "adjusted_spread": -2.4169620833333365
+          "adjusted_spread": -2.4169620833333365,
+          "weather_load_weeks": [
+            4,
+            2
+          ],
+          "weather_load_spread": 2.4362287500000015
         },
         {
           "event": "2021:23",
@@ -310,7 +400,12 @@
           "rt_change": 20.308369499999998,
           "spread_change": -0.7301098333333362,
           "adjusted_rt": -2.1219790476190497,
-          "adjusted_spread": -3.899057000000003
+          "adjusted_spread": -3.899057000000003,
+          "weather_load_weeks": [
+            -2,
+            -1
+          ],
+          "weather_load_spread": -4.398389416666667
         },
         {
           "event": "2021:24",
@@ -325,7 +420,12 @@
           "rt_change": 14.086353833333341,
           "spread_change": -11.479816666666666,
           "adjusted_rt": -20.411318166666653,
-          "adjusted_spread": -28.031291111111116
+          "adjusted_spread": -28.031291111111116,
+          "weather_load_weeks": [
+            -3,
+            -2
+          ],
+          "weather_load_spread": -51.28701775
         },
         {
           "event": "2021:26",
@@ -341,7 +441,12 @@
           "rt_change": -5.917767000000012,
           "spread_change": -12.254053833333328,
           "adjusted_rt": -11.867508738095253,
-          "adjusted_spread": -7.502366547619044
+          "adjusted_spread": -7.502366547619044,
+          "weather_load_weeks": [
+            -1,
+            2
+          ],
+          "weather_load_spread": -7.869780749999997
         },
         {
           "event": "2021:30",
@@ -354,7 +459,12 @@
           "rt_change": 19.04721049999999,
           "spread_change": 18.805782833333335,
           "adjusted_rt": 34.58129066666666,
-          "adjusted_spread": 33.5332775
+          "adjusted_spread": 33.5332775,
+          "weather_load_weeks": [
+            -1,
+            4
+          ],
+          "weather_load_spread": 17.926809000000002
         },
         {
           "event": "2021:31",
@@ -368,7 +478,12 @@
           "rt_change": -28.634632666666654,
           "spread_change": -24.457492166666665,
           "adjusted_rt": -17.147419833333323,
-          "adjusted_spread": -15.897355266666665
+          "adjusted_spread": -15.897355266666665,
+          "weather_load_weeks": [
+            -2,
+            4
+          ],
+          "weather_load_spread": -16.096850916666668
         },
         {
           "event": "2022:1",
@@ -385,7 +500,12 @@
           "rt_change": 2.2260025,
           "spread_change": 2.131522499999999,
           "adjusted_rt": 14.579485562499992,
-          "adjusted_spread": 7.394821124999997
+          "adjusted_spread": 7.394821124999997,
+          "weather_load_weeks": [
+            -2,
+            3
+          ],
+          "weather_load_spread": -3.5850341666666647
         },
         {
           "event": "2022:8",
@@ -402,7 +522,12 @@
           "rt_change": 30.027108166666657,
           "spread_change": 13.459091499999998,
           "adjusted_rt": 11.569581333333325,
-          "adjusted_spread": 7.217246312499999
+          "adjusted_spread": 7.217246312499999,
+          "weather_load_weeks": [
+            4,
+            -2
+          ],
+          "weather_load_spread": -8.036271583333333
         },
         {
           "event": "2022:12",
@@ -418,7 +543,12 @@
           "rt_change": 0.14077750000001288,
           "spread_change": 1.0650981666666581,
           "adjusted_rt": -94.60322888095236,
-          "adjusted_spread": -78.51627885714288
+          "adjusted_spread": -78.51627885714288,
+          "weather_load_weeks": [
+            3,
+            -3
+          ],
+          "weather_load_spread": 4.085167666666656
         },
         {
           "event": "2022:15",
@@ -433,7 +563,12 @@
           "rt_change": 74.10167816666666,
           "spread_change": -22.985154833333336,
           "adjusted_rt": 30.331499083333334,
-          "adjusted_spread": -19.668906472222226
+          "adjusted_spread": -19.668906472222226,
+          "weather_load_weeks": [
+            -2,
+            3
+          ],
+          "weather_load_spread": -17.712537416666667
         },
         {
           "event": "2022:19",
@@ -449,7 +584,12 @@
           "rt_change": -14.849888,
           "spread_change": 10.134328333333336,
           "adjusted_rt": -3.8608524999999965,
-          "adjusted_spread": 2.959668095238099
+          "adjusted_spread": 2.959668095238099,
+          "weather_load_weeks": [
+            -1,
+            -3
+          ],
+          "weather_load_spread": -4.331405749999995
         },
         {
           "event": "2022:25",
@@ -465,7 +605,12 @@
           "rt_change": 94.81073716666667,
           "spread_change": 29.79875050000001,
           "adjusted_rt": 42.83666228571429,
-          "adjusted_spread": 21.89326585714287
+          "adjusted_spread": 21.89326585714287,
+          "weather_load_weeks": [
+            1,
+            -1
+          ],
+          "weather_load_spread": 35.43807366666668
         },
         {
           "event": "2022:29",
@@ -481,7 +626,12 @@
           "rt_change": 7.703891666666671,
           "spread_change": 1.4348265000000016,
           "adjusted_rt": -5.927818857142849,
-          "adjusted_spread": -0.28731683333333047
+          "adjusted_spread": -0.28731683333333047,
+          "weather_load_weeks": [
+            4,
+            3
+          ],
+          "weather_load_spread": -7.493579916666667
         },
         {
           "event": "2022:32",
@@ -494,7 +644,12 @@
           "rt_change": -9.934914666666664,
           "spread_change": -13.725759166666665,
           "adjusted_rt": -8.228311208333336,
-          "adjusted_spread": -4.591794624999997
+          "adjusted_spread": -4.591794624999997,
+          "weather_load_weeks": [
+            -4,
+            -3
+          ],
+          "weather_load_spread": -2.229279666666665
         },
         {
           "event": "2022:37",
@@ -508,7 +663,12 @@
           "rt_change": 921.9657809999997,
           "spread_change": 905.6074826666666,
           "adjusted_rt": 923.9066022999997,
-          "adjusted_spread": 904.8956456999999
+          "adjusted_spread": 904.8956456999999,
+          "weather_load_weeks": [
+            -1,
+            -2
+          ],
+          "weather_load_spread": 904.9670242499999
         }
       ]
     }
@@ -540,6 +700,11 @@
             -4.135151538888889,
             -1.7090825388888884
           ]
+        },
+        "weather_load_spread": {
+          "events": 6,
+          "mean": -4.101811472222221,
+          "median": -2.0752084999999996
         }
       },
       "exclusions": {},
@@ -555,7 +720,12 @@
           "rt_change": 3.8452093333333366,
           "spread_change": 3.414679333333334,
           "adjusted_rt": 3.750673416666671,
-          "adjusted_spread": -1.346746791666666
+          "adjusted_spread": -1.346746791666666,
+          "weather_load_weeks": [
+            1,
+            2
+          ],
+          "weather_load_spread": 2.0889061666666673
         },
         {
           "event": "2023:24",
@@ -572,7 +742,12 @@
           "rt_change": -10.256668333333327,
           "spread_change": 6.2279048333333344,
           "adjusted_rt": 7.702245291666674,
-          "adjusted_spread": 0.185433333333334
+          "adjusted_spread": 0.185433333333334,
+          "weather_load_weeks": [
+            1,
+            2
+          ],
+          "weather_load_spread": 0.32064558333333526
         },
         {
           "event": "2023:25",
@@ -589,7 +764,12 @@
           "rt_change": -0.5846331666666664,
           "spread_change": -3.7329694999999994,
           "adjusted_rt": -1.6180593541666666,
-          "adjusted_spread": -2.753097124999999
+          "adjusted_spread": -2.753097124999999,
+          "weather_load_weeks": [
+            -1,
+            1
+          ],
+          "weather_load_spread": -2.410590833333332
         },
         {
           "event": "2023:36",
@@ -602,7 +782,12 @@
           "rt_change": -18.368314499999983,
           "spread_change": -21.459291166666663,
           "adjusted_rt": -21.69915337499998,
-          "adjusted_spread": -11.944911666666664
+          "adjusted_spread": -11.944911666666664,
+          "weather_load_weeks": [
+            1,
+            2
+          ],
+          "weather_load_spread": -15.963071916666662
         },
         {
           "event": "2023:37",
@@ -614,7 +799,12 @@
           "rt_change": -3.367614000000003,
           "spread_change": -2.4971889999999997,
           "adjusted_rt": -5.67609022222222,
-          "adjusted_spread": -3.4703582777777786
+          "adjusted_spread": -3.4703582777777786,
+          "weather_load_weeks": [
+            2,
+            3
+          ],
+          "weather_load_spread": -6.906931666666666
         },
         {
           "event": "2023:39",
@@ -626,7 +816,12 @@
           "rt_change": 3.1330304999999967,
           "spread_change": -3.8331419999999996,
           "adjusted_rt": -1.4771344444444479,
-          "adjusted_spread": -1.1606438333333329
+          "adjusted_spread": -1.1606438333333329,
+          "weather_load_weeks": [
+            1,
+            3
+          ],
+          "weather_load_spread": -1.7398261666666666
         }
       ]
     },
@@ -651,6 +846,11 @@
             -4.688344598611111,
             -1.3120304902777782
           ]
+        },
+        "weather_load_spread": {
+          "events": 6,
+          "mean": -3.7616917361111106,
+          "median": -1.565539291666667
         }
       },
       "exclusions": {},
@@ -666,7 +866,12 @@
           "rt_change": 3.8450631666666695,
           "spread_change": 3.723932500000002,
           "adjusted_rt": 3.7431659166666718,
-          "adjusted_spread": -0.4619763749999981
+          "adjusted_spread": -0.4619763749999981,
+          "weather_load_weeks": [
+            1,
+            2
+          ],
+          "weather_load_spread": 2.6094098333333355
         },
         {
           "event": "2023:24",
@@ -683,7 +888,12 @@
           "rt_change": -10.266110166666671,
           "spread_change": 2.8579309999999984,
           "adjusted_rt": 7.699723999999996,
-          "adjusted_spread": 1.9531912083333316
+          "adjusted_spread": 1.9531912083333316,
+          "weather_load_weeks": [
+            1,
+            2
+          ],
+          "weather_load_spread": 2.114385916666665
         },
         {
           "event": "2023:25",
@@ -700,7 +910,12 @@
           "rt_change": -0.586821333333333,
           "spread_change": -3.002013500000001,
           "adjusted_rt": -1.6178172708333332,
-          "adjusted_spread": -2.0815103958333347
+          "adjusted_spread": -2.0815103958333347,
+          "weather_load_weeks": [
+            -1,
+            1
+          ],
+          "weather_load_spread": -1.7425216666666679
         },
         {
           "event": "2023:36",
@@ -713,7 +928,12 @@
           "rt_change": -18.536031666666673,
           "spread_change": -21.00351133333333,
           "adjusted_rt": -21.877953000000005,
-          "adjusted_spread": -14.928379333333329
+          "adjusted_spread": -14.928379333333329,
+          "weather_load_weeks": [
+            1,
+            2
+          ],
+          "weather_load_spread": -16.32290033333333
         },
         {
           "event": "2023:37",
@@ -725,7 +945,12 @@
           "rt_change": -3.370680666666672,
           "spread_change": -2.9769289999999993,
           "adjusted_rt": -5.683704666666674,
-          "adjusted_spread": -5.084320222222223
+          "adjusted_spread": -5.084320222222223,
+          "weather_load_weeks": [
+            2,
+            3
+          ],
+          "weather_load_spread": -7.839967250000002
         },
         {
           "event": "2023:39",
@@ -737,7 +962,12 @@
           "rt_change": 3.228436500000001,
           "spread_change": -2.9745945,
           "adjusted_rt": -1.4028753888888872,
-          "adjusted_spread": -0.885536666666666
+          "adjusted_spread": -0.885536666666666,
+          "weather_load_weeks": [
+            1,
+            3
+          ],
+          "weather_load_spread": -1.388556916666666
         }
       ]
     }

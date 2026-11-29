@@ -37,6 +37,14 @@ def changes(panel, hours, prices):
     return values[6:].mean(axis=0) - values[:6].mean(axis=0)
 
 
+def pre_conditions(panel, hours):
+    # Use the baseline pilot's physical scales for temperature, dew point and load.
+    values = panel.reindex(hours[:6])[["temperature_c", "dewpoint_c", "load_mw"]]
+    if values.isna().any().any():
+        return None
+    return values.mean().to_numpy() / [5, 5, 10000]
+
+
 def measure(panel, ledger, prices):
     qualified = ledger.loc[ledger.eligible].sort_values("onset_utc")
     relevant = ledger.loc[~ledger.exclusion.isin(["outside_pjm", "nrc_retracted", "not_a_trip"])]
@@ -70,10 +78,21 @@ def measure(panel, ledger, prices):
         if len(controls) < 2:
             skipped[event.event_id] = "fewer than two complete control windows"
             continue
+        profile = pre_conditions(panel, hours)
+        distances = []
+        for index, week in enumerate(weeks):
+            other = pre_conditions(panel, hours + pd.Timedelta(weeks=week))
+            if profile is not None and other is not None:
+                distances.append((np.linalg.norm(profile - other), index))
         adjusted = case - np.mean(controls, axis=0)
         rows.append({"event": event.event_id, "control_week_offsets": weeks,
                      "rt_change": case[0], "spread_change": case[1],
                      "adjusted_rt": adjusted[0], "adjusted_spread": adjusted[1]})
+        if len(distances) >= 2:
+            closest = [index for _, index in sorted(distances)[:2]]
+            sensitivity = case - np.mean([controls[index] for index in closest], axis=0)
+            rows[-1]["weather_load_weeks"] = [weeks[index] for index in closest]
+            rows[-1]["weather_load_spread"] = sensitivity[1]
     summary = {}
     if rows:
         for column in ("adjusted_rt", "adjusted_spread"):
@@ -83,6 +102,10 @@ def measure(panel, ledger, prices):
             if len(values) > 1:
                 leave_one_out = (values.sum() - values) / (len(values) - 1)
                 summary[column]["leave_one_out_mean_range"] = [leave_one_out.min(), leave_one_out.max()]
+    weather_load = [row["weather_load_spread"] for row in rows if "weather_load_spread" in row]
+    if weather_load:
+        summary["weather_load_spread"] = {"events": len(weather_load), "mean": np.mean(weather_load),
+                                         "median": np.median(weather_load)}
     return {"qualified": len(qualified), "measured": len(rows), "summary": summary,
             "exclusions": skipped, "events": rows}
 
