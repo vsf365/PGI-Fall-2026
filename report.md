@@ -1,6 +1,10 @@
 # Can reactor trips signal a wider PJM power-price spread?
 
-A candidate signal predicts that an unexpected reactor trip will widen the PJM RTO real-time minus day-ahead price spread over the next six full hours. The adjusted spread widened after **1 of 6** validation trips in 2023. The development average depends heavily on a single storm. These results give little support for using trip onset alone as a directional signal.
+**A reactor trip alone is a poor signal for a wider PJM spread.** An unexpected loss of generation could push real-time prices above what the day-ahead market anticipated. In the six full hours after a trip, however, the real-time minus day-ahead spread widened relative to comparison weeks for just 17 of 31 development trips and **1 of 6** validation trips.
+
+The 2018–2022 mean fell from $29.25/MWh to $0.06/MWh when the Winter Storm Elliott trip was excluded. That episode raises a narrower question about trips during grid emergencies, but the storm and trip effects are hard to disentangle.
+
+The 2023 mean stayed negative with settled prices, with weather and load matching, and after excluding the largest decline (-1.71 USD/MWh). Six trips are too few to justify reversing the rule. A narrowing signal would need an independent test.
 
 | Sample | Trips | Mean spread change | Median spread change | Mean real-time price change | Mean spread change, weather/load matched |
 | --- | ---: | ---: | ---: | ---: | ---: |

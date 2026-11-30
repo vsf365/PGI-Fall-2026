@@ -23,10 +23,18 @@ def render(results):
                      f"| {mean(r['adjusted_rt'] for r in rows):+.2f} "
                      f"| {mean(r['weather_load_spread'] for r in rows):+.2f} |")
     storm = next(r["adjusted_spread"] for r in dev if r["event"] == STORM)
-    positives = sum(r["adjusted_spread"] > 0 for r in val)
+    dev_hits = sum(r["adjusted_spread"] > 0 for r in dev)
+    validation_spreads = [r["adjusted_spread"] for r in val]
+    positives = sum(spread > 0 for spread in validation_spreads)
+    # Remove the trip most favorable to a narrowing signal.
+    without_largest_decline = sorted(validation_spreads)[1:]
     return f"""# Can reactor trips signal a wider PJM power-price spread?
 
-A candidate signal predicts that an unexpected reactor trip will widen the PJM RTO real-time minus day-ahead price spread over the next six full hours. The adjusted spread widened after **{positives} of {len(val)}** validation trips in 2023. The development average depends heavily on a single storm. These results give little support for using trip onset alone as a directional signal.
+**A reactor trip alone is a poor signal for a wider PJM spread.** An unexpected loss of generation could push real-time prices above what the day-ahead market anticipated. In the six full hours after a trip, however, the real-time minus day-ahead spread widened relative to comparison weeks for just {dev_hits} of {len(dev)} development trips and **{positives} of {len(val)}** validation trips.
+
+The 2018–2022 mean fell from ${mean(r['adjusted_spread'] for r in dev):.2f}/MWh to ${mean(r['adjusted_spread'] for r in trimmed):.2f}/MWh when the Winter Storm Elliott trip was excluded. That episode raises a narrower question about trips during grid emergencies, but the storm and trip effects are hard to disentangle.
+
+The 2023 mean stayed negative with settled prices, with weather and load matching, and after excluding the largest decline ({mean(without_largest_decline):+.2f} USD/MWh). Six trips are too few to justify reversing the rule. A narrowing signal would need an independent test.
 
 | Sample | Trips | Mean spread change | Median spread change | Mean real-time price change | Mean spread change, weather/load matched |
 | --- | ---: | ---: | ---: | ---: | ---: |
