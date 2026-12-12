@@ -1,0 +1,764 @@
+{
+  "schema_version": 1,
+  "sources": [
+    {
+      "available_at": null,
+      "id": "crosswalk:59275adcda744ff16be83affa84d5e5fd1261acd6fd4448804a9f15bfb21a3eb",
+      "kind": "crosswalk",
+      "metadata": {},
+      "path": "snapshots/crosswalk/59275adcda744ff16be83affa84d5e5fd1261acd6fd4448804a9f15bfb21a3eb.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T23:36:14.543444+00:00",
+      "sha256": "59275adcda744ff16be83affa84d5e5fd1261acd6fd4448804a9f15bfb21a3eb",
+      "source": "2023 analyst review of pinned NRC and EIA source records: crosswalk"
+    },
+    {
+      "available_at": null,
+      "id": "da:051b74a7f9475f2f735664bf5499053a37e17bbcffc561d79a6501025f01fa0a",
+      "kind": "da",
+      "metadata": {
+        "feed": "da_hrl_lmps"
+      },
+      "path": "snapshots/da/051b74a7f9475f2f735664bf5499053a37e17bbcffc561d79a6501025f01fa0a.json",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:30:44.257383+00:00",
+      "sha256": "051b74a7f9475f2f735664bf5499053a37e17bbcffc561d79a6501025f01fa0a",
+      "source": "https://api.pjm.com/api/v1/da_hrl_lmps?datetime_beginning_utc=2023-12-14+06%3A00%3A00+to+2023-12-21+05%3A59%3A59&download=true&format=json&type=ZONE&startRow=1&rowCount=50000"
+    },
+    {
+      "available_at": null,
+      "id": "da:088f59cc020076e0cb37ab51c42fe8008a46a0595a4c67ba95ff2827178bdb07",
+      "kind": "da",
+      "metadata": {},
+      "path": "snapshots/da/088f59cc020076e0cb37ab51c42fe8008a46a0595a4c67ba95ff2827178bdb07.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-09T01:54:10.226354+00:00",
+      "sha256": "088f59cc020076e0cb37ab51c42fe8008a46a0595a4c67ba95ff2827178bdb07",
+      "source": "https://dataminer2.pjm.com/feed/da_hrl_lmps"
+    },
+    {
+      "available_at": null,
+      "id": "da:1882c2406e0d833c0855e08e0418e9414e3a3937a9b5611822a2a85530cbcf21",
+      "kind": "da",
+      "metadata": {},
+      "path": "snapshots/da/1882c2406e0d833c0855e08e0418e9414e3a3937a9b5611822a2a85530cbcf21.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-09T01:51:21.585294+00:00",
+      "sha256": "1882c2406e0d833c0855e08e0418e9414e3a3937a9b5611822a2a85530cbcf21",
+      "source": "https://dataminer2.pjm.com/feed/da_hrl_lmps"
+    },
+    {
+      "available_at": null,
+      "id": "da:2b880a2d9c1ed7d7ab19a4ab1a2054fc3a24b73cb1b8f8ea3617b1fe24f16a7f",
+      "kind": "da",
+      "metadata": {
+        "feed": "da_hrl_lmps"
+      },
+      "path": "snapshots/da/2b880a2d9c1ed7d7ab19a4ab1a2054fc3a24b73cb1b8f8ea3617b1fe24f16a7f.json",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:29:59.243085+00:00",
+      "sha256": "2b880a2d9c1ed7d7ab19a4ab1a2054fc3a24b73cb1b8f8ea3617b1fe24f16a7f",
+      "source": "https://api.pjm.com/api/v1/da_hrl_lmps?datetime_beginning_utc=2023-10-31+05%3A00%3A00+to+2023-11-01+03%3A59%3A59&download=true&format=json&type=ZONE&startRow=1&rowCount=50000"
+    },
+    {
+      "available_at": null,
+      "id": "da:33e1f4f2bc75381dc32eb4c5e9abd749f4f77b08814b5a553dfdf7d73bede524",
+      "kind": "da",
+      "metadata": {
+        "feed": "da_hrl_lmps"
+      },
+      "path": "snapshots/da/33e1f4f2bc75381dc32eb4c5e9abd749f4f77b08814b5a553dfdf7d73bede524.json",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:31:08.899054+00:00",
+      "sha256": "33e1f4f2bc75381dc32eb4c5e9abd749f4f77b08814b5a553dfdf7d73bede524",
+      "source": "https://api.pjm.com/api/v1/da_hrl_lmps?datetime_beginning_utc=2023-12-28+06%3A00%3A00+to+2023-12-31+23%3A59%3A59&download=true&format=json&type=ZONE&startRow=1&rowCount=50000"
+    },
+    {
+      "available_at": null,
+      "id": "da:4529fb49993f370b145d626d69c1eca8d6796be849a625ee32ad845bf32a7d93",
+      "kind": "da",
+      "metadata": {
+        "feed": "da_hrl_lmps"
+      },
+      "path": "snapshots/da/4529fb49993f370b145d626d69c1eca8d6796be849a625ee32ad845bf32a7d93.json",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:29:24.250390+00:00",
+      "sha256": "4529fb49993f370b145d626d69c1eca8d6796be849a625ee32ad845bf32a7d93",
+      "source": "https://api.pjm.com/api/v1/da_hrl_lmps?datetime_beginning_utc=2023-05-31+05%3A00%3A00+to+2023-06-01+03%3A59%3A59&download=true&format=json&type=ZONE&startRow=1&rowCount=50000"
+    },
+    {
+      "available_at": null,
+      "id": "da:73e5049b5792b8903fb50a8d0b7f99d1f41be17b7aaf2011f7737f37336a0e37",
+      "kind": "da",
+      "metadata": {},
+      "path": "snapshots/da/73e5049b5792b8903fb50a8d0b7f99d1f41be17b7aaf2011f7737f37336a0e37.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:09:34.439268+00:00",
+      "sha256": "73e5049b5792b8903fb50a8d0b7f99d1f41be17b7aaf2011f7737f37336a0e37",
+      "source": "https://dataminer2.pjm.com/feed/da_hrl_lmps"
+    },
+    {
+      "available_at": null,
+      "id": "da:7c3fffdc20dbdaaa8e9675fdbbbd7c335c58466020d1919d15de5f6338b64029",
+      "kind": "da",
+      "metadata": {},
+      "path": "snapshots/da/7c3fffdc20dbdaaa8e9675fdbbbd7c335c58466020d1919d15de5f6338b64029.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:07:44.903663+00:00",
+      "sha256": "7c3fffdc20dbdaaa8e9675fdbbbd7c335c58466020d1919d15de5f6338b64029",
+      "source": "https://dataminer2.pjm.com/feed/da_hrl_lmps"
+    },
+    {
+      "available_at": null,
+      "id": "da:88bc41f60e37fb2e960cf64d83919d6928b42e6d907dd483f704b611417db47d",
+      "kind": "da",
+      "metadata": {
+        "feed": "da_hrl_lmps"
+      },
+      "path": "snapshots/da/88bc41f60e37fb2e960cf64d83919d6928b42e6d907dd483f704b611417db47d.json",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:29:35.812989+00:00",
+      "sha256": "88bc41f60e37fb2e960cf64d83919d6928b42e6d907dd483f704b611417db47d",
+      "source": "https://api.pjm.com/api/v1/da_hrl_lmps?datetime_beginning_utc=2023-07-31+05%3A00%3A00+to+2023-08-01+03%3A59%3A59&download=true&format=json&type=ZONE&startRow=1&rowCount=50000"
+    },
+    {
+      "available_at": null,
+      "id": "da:8de6ddebd4d4b08d0e7c8a0e30ec8a672db5f2e14980ec00325de6be51588f51",
+      "kind": "da",
+      "metadata": {},
+      "path": "snapshots/da/8de6ddebd4d4b08d0e7c8a0e30ec8a672db5f2e14980ec00325de6be51588f51.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-09T01:53:05.792717+00:00",
+      "sha256": "8de6ddebd4d4b08d0e7c8a0e30ec8a672db5f2e14980ec00325de6be51588f51",
+      "source": "https://dataminer2.pjm.com/feed/da_hrl_lmps"
+    },
+    {
+      "available_at": null,
+      "id": "da:90540d87df26a21bba694f876728c524d5135efea494a33bb074253e1d36deba",
+      "kind": "da",
+      "metadata": {
+        "feed": "da_hrl_lmps"
+      },
+      "path": "snapshots/da/90540d87df26a21bba694f876728c524d5135efea494a33bb074253e1d36deba.json",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:29:12.698821+00:00",
+      "sha256": "90540d87df26a21bba694f876728c524d5135efea494a33bb074253e1d36deba",
+      "source": "https://api.pjm.com/api/v1/da_hrl_lmps?datetime_beginning_utc=2023-03-31+05%3A00%3A00+to+2023-04-01+03%3A59%3A59&download=true&format=json&type=ZONE&startRow=1&rowCount=50000"
+    },
+    {
+      "available_at": null,
+      "id": "da:98d6f54fb6363556d7395531511d111076b1482d273e5af36adde3559ab0aac2",
+      "kind": "da",
+      "metadata": {
+        "feed": "da_hrl_lmps"
+      },
+      "path": "snapshots/da/98d6f54fb6363556d7395531511d111076b1482d273e5af36adde3559ab0aac2.json",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:30:18.800913+00:00",
+      "sha256": "98d6f54fb6363556d7395531511d111076b1482d273e5af36adde3559ab0aac2",
+      "source": "https://api.pjm.com/api/v1/da_hrl_lmps?datetime_beginning_utc=2023-11-30+06%3A00%3A00+to+2023-12-07+05%3A59%3A59&download=true&format=json&type=ZONE&startRow=1&rowCount=50000"
+    },
+    {
+      "available_at": null,
+      "id": "da:9a7cfe498296061fb5414679da412d768ddf8e24eac583a1387d3cfea6de09cd",
+      "kind": "da",
+      "metadata": {},
+      "path": "snapshots/da/9a7cfe498296061fb5414679da412d768ddf8e24eac583a1387d3cfea6de09cd.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-09T01:52:15.021870+00:00",
+      "sha256": "9a7cfe498296061fb5414679da412d768ddf8e24eac583a1387d3cfea6de09cd",
+      "source": "https://dataminer2.pjm.com/feed/da_hrl_lmps"
+    },
+    {
+      "available_at": null,
+      "id": "da:a43c646e6ed5aba6ce84c739b909b692f31d7db7bd2ba400c683d9cb6cb982f6",
+      "kind": "da",
+      "metadata": {
+        "feed": "da_hrl_lmps"
+      },
+      "path": "snapshots/da/a43c646e6ed5aba6ce84c739b909b692f31d7db7bd2ba400c683d9cb6cb982f6.json",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:30:31.282877+00:00",
+      "sha256": "a43c646e6ed5aba6ce84c739b909b692f31d7db7bd2ba400c683d9cb6cb982f6",
+      "source": "https://api.pjm.com/api/v1/da_hrl_lmps?datetime_beginning_utc=2023-12-07+06%3A00%3A00+to+2023-12-14+05%3A59%3A59&download=true&format=json&type=ZONE&startRow=1&rowCount=50000"
+    },
+    {
+      "available_at": null,
+      "id": "da:aa6883a2b6fe16f1ba6e0d7514feaacb2686134c4431573b9139bb298a442316",
+      "kind": "da",
+      "metadata": {
+        "feed": "da_hrl_lmps"
+      },
+      "path": "snapshots/da/aa6883a2b6fe16f1ba6e0d7514feaacb2686134c4431573b9139bb298a442316.json",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:31:20.303469+00:00",
+      "sha256": "aa6883a2b6fe16f1ba6e0d7514feaacb2686134c4431573b9139bb298a442316",
+      "source": "https://api.pjm.com/api/v1/da_hrl_lmps?datetime_beginning_utc=2024-01-01+00%3A00%3A00+to+2024-01-01+04%3A59%3A59&download=true&format=json&type=ZONE&startRow=1&rowCount=50000"
+    },
+    {
+      "available_at": null,
+      "id": "da:c89458eabbe8bafea997b60403cfc9d0bcbff94693d847e9e3f21ca8408da5d0",
+      "kind": "da",
+      "metadata": {},
+      "path": "snapshots/da/c89458eabbe8bafea997b60403cfc9d0bcbff94693d847e9e3f21ca8408da5d0.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T23:32:50+00:00",
+      "sha256": "c89458eabbe8bafea997b60403cfc9d0bcbff94693d847e9e3f21ca8408da5d0",
+      "source": "https://dataminer2.pjm.com/feed/da_hrl_lmps"
+    },
+    {
+      "available_at": null,
+      "id": "da:e22e27258685c4cf49bb69fd54bb744c69f3b767c9dd0f8bff66940401c37d20",
+      "kind": "da",
+      "metadata": {
+        "feed": "da_hrl_lmps"
+      },
+      "path": "snapshots/da/e22e27258685c4cf49bb69fd54bb744c69f3b767c9dd0f8bff66940401c37d20.json",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:30:56.635766+00:00",
+      "sha256": "e22e27258685c4cf49bb69fd54bb744c69f3b767c9dd0f8bff66940401c37d20",
+      "source": "https://api.pjm.com/api/v1/da_hrl_lmps?datetime_beginning_utc=2023-12-21+06%3A00%3A00+to+2023-12-28+05%3A59%3A59&download=true&format=json&type=ZONE&startRow=1&rowCount=50000"
+    },
+    {
+      "available_at": null,
+      "id": "da:f28e6f4b8b0158c51a5e968ded747829ed147ebcfbae4ec5d0d30da3e5a4e759",
+      "kind": "da",
+      "metadata": {
+        "feed": "da_hrl_lmps"
+      },
+      "path": "snapshots/da/f28e6f4b8b0158c51a5e968ded747829ed147ebcfbae4ec5d0d30da3e5a4e759.json",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:29:47.344643+00:00",
+      "sha256": "f28e6f4b8b0158c51a5e968ded747829ed147ebcfbae4ec5d0d30da3e5a4e759",
+      "source": "https://api.pjm.com/api/v1/da_hrl_lmps?datetime_beginning_utc=2023-08-31+05%3A00%3A00+to+2023-09-01+03%3A59%3A59&download=true&format=json&type=ZONE&startRow=1&rowCount=50000"
+    },
+    {
+      "available_at": null,
+      "id": "eia860:1447e23e608bea1523961542a90eb93ea86715067a37f211282541461049b46f",
+      "kind": "eia860",
+      "metadata": {
+        "year": 2023
+      },
+      "path": "snapshots/eia860/1447e23e608bea1523961542a90eb93ea86715067a37f211282541461049b46f.zip",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T22:59:45.899480+00:00",
+      "sha256": "1447e23e608bea1523961542a90eb93ea86715067a37f211282541461049b46f",
+      "source": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip"
+    },
+    {
+      "available_at": null,
+      "id": "event_review:84d4a359d3f664d90c0f13451f21f609a6edbf13ab3bfbe218fda16edcd7ae52",
+      "kind": "event_review",
+      "metadata": {},
+      "path": "snapshots/event_review/84d4a359d3f664d90c0f13451f21f609a6edbf13ab3bfbe218fda16edcd7ae52.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T23:36:14.544736+00:00",
+      "sha256": "84d4a359d3f664d90c0f13451f21f609a6edbf13ab3bfbe218fda16edcd7ae52",
+      "source": "2023 analyst review of pinned NRC and EIA source records: event_review"
+    },
+    {
+      "available_at": null,
+      "id": "load:1068514b2954f328d894d1e6d83e9a26af6c056a59cda3d6eea5c05ed51aa7bb",
+      "kind": "load",
+      "metadata": {},
+      "path": "snapshots/load/1068514b2954f328d894d1e6d83e9a26af6c056a59cda3d6eea5c05ed51aa7bb.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-09T00:21:23.537642+00:00",
+      "sha256": "1068514b2954f328d894d1e6d83e9a26af6c056a59cda3d6eea5c05ed51aa7bb",
+      "source": "https://dataminer2.pjm.com/feed/hrl_load_metered"
+    },
+    {
+      "available_at": null,
+      "id": "load:782ec2ca7aa68c93819438b598758290a14efadf3c9a8c7aca9b6dfe8538f3f0",
+      "kind": "load",
+      "metadata": {},
+      "path": "snapshots/load/782ec2ca7aa68c93819438b598758290a14efadf3c9a8c7aca9b6dfe8538f3f0.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T23:33:51+00:00",
+      "sha256": "782ec2ca7aa68c93819438b598758290a14efadf3c9a8c7aca9b6dfe8538f3f0",
+      "source": "https://dataminer2.pjm.com/feed/hrl_load_metered"
+    },
+    {
+      "available_at": null,
+      "id": "nrc_notice:0b6cbac4173bf596d88c250cc39cff19aeef388035673f4fb516b2677d4698e6",
+      "kind": "nrc_notice",
+      "metadata": {
+        "event_id": "2023:36"
+      },
+      "path": "snapshots/nrc_notice/0b6cbac4173bf596d88c250cc39cff19aeef388035673f4fb516b2677d4698e6.html",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T23:34:38.386374+00:00",
+      "sha256": "0b6cbac4173bf596d88c250cc39cff19aeef388035673f4fb516b2677d4698e6",
+      "source": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2023/20231107en"
+    },
+    {
+      "available_at": null,
+      "id": "nrc_notice:4e00150fe1fde561a04d11f65d72ceff967f241dc1c661c2ed71514e94a6da3a",
+      "kind": "nrc_notice",
+      "metadata": {
+        "event_id": "2023:24"
+      },
+      "path": "snapshots/nrc_notice/4e00150fe1fde561a04d11f65d72ceff967f241dc1c661c2ed71514e94a6da3a.html",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T23:34:35.788770+00:00",
+      "sha256": "4e00150fe1fde561a04d11f65d72ceff967f241dc1c661c2ed71514e94a6da3a",
+      "source": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2023/20230810en"
+    },
+    {
+      "available_at": null,
+      "id": "nrc_notice:6dc4946baf00127988f49989c08ec70e57f8e40ecd40772ff8ba86b5ae658c2e",
+      "kind": "nrc_notice",
+      "metadata": {
+        "event_id": "2023:37"
+      },
+      "path": "snapshots/nrc_notice/6dc4946baf00127988f49989c08ec70e57f8e40ecd40772ff8ba86b5ae658c2e.html",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T23:34:39.767747+00:00",
+      "sha256": "6dc4946baf00127988f49989c08ec70e57f8e40ecd40772ff8ba86b5ae658c2e",
+      "source": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2023/20231110en"
+    },
+    {
+      "available_at": null,
+      "id": "nrc_notice:a47117a7c3ad478f2431527447c6abf72f38ab6a951bbbcb8df4e8fda937badf",
+      "kind": "nrc_notice",
+      "metadata": {
+        "event_id": "2023:1"
+      },
+      "path": "snapshots/nrc_notice/a47117a7c3ad478f2431527447c6abf72f38ab6a951bbbcb8df4e8fda937badf.html",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T23:00:32.845238+00:00",
+      "sha256": "a47117a7c3ad478f2431527447c6abf72f38ab6a951bbbcb8df4e8fda937badf",
+      "source": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2023/20230105en"
+    },
+    {
+      "available_at": null,
+      "id": "nrc_notice:b4e8d54ec8d05248ae17d3ec9f29711f6f3d4836a7a1b349581c01872c4d6009",
+      "kind": "nrc_notice",
+      "metadata": {
+        "event_id": "2023:25"
+      },
+      "path": "snapshots/nrc_notice/b4e8d54ec8d05248ae17d3ec9f29711f6f3d4836a7a1b349581c01872c4d6009.html",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T23:34:37.003483+00:00",
+      "sha256": "b4e8d54ec8d05248ae17d3ec9f29711f6f3d4836a7a1b349581c01872c4d6009",
+      "source": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2023/20230811en"
+    },
+    {
+      "available_at": null,
+      "id": "nrc_notice:d8d070df39e5d1e6ffb30b0763e788dbe6fec9d8f55d73186fbdfa04287ec00c",
+      "kind": "nrc_notice",
+      "metadata": {
+        "event_id": "2023:42"
+      },
+      "path": "snapshots/nrc_notice/d8d070df39e5d1e6ffb30b0763e788dbe6fec9d8f55d73186fbdfa04287ec00c.html",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T23:34:43.052765+00:00",
+      "sha256": "d8d070df39e5d1e6ffb30b0763e788dbe6fec9d8f55d73186fbdfa04287ec00c",
+      "source": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2023/20231214en"
+    },
+    {
+      "available_at": null,
+      "id": "nrc_notice:fcc588c3212424adbb2b457371a4bd042e2187498d528812712672e913cb2702",
+      "kind": "nrc_notice",
+      "metadata": {
+        "event_id": "2023:2"
+      },
+      "path": "snapshots/nrc_notice/fcc588c3212424adbb2b457371a4bd042e2187498d528812712672e913cb2702.html",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T23:00:34.425696+00:00",
+      "sha256": "fcc588c3212424adbb2b457371a4bd042e2187498d528812712672e913cb2702",
+      "source": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2023/20230131en"
+    },
+    {
+      "available_at": null,
+      "id": "nrc_notice:fd4a2837ede2848c5814d56dfd6ec8ece3695d9451e010e04a46fe7307592ad1",
+      "kind": "nrc_notice",
+      "metadata": {
+        "event_id": "2023:39"
+      },
+      "path": "snapshots/nrc_notice/fd4a2837ede2848c5814d56dfd6ec8ece3695d9451e010e04a46fe7307592ad1.html",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T23:34:41.641632+00:00",
+      "sha256": "fd4a2837ede2848c5814d56dfd6ec8ece3695d9451e010e04a46fe7307592ad1",
+      "source": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports/2023/20231116en"
+    },
+    {
+      "available_at": null,
+      "id": "nrc_scrams:0794e9b954b84729f5dc0179b2dcc7b5052c2177f62d9923f1273f490f798f9c",
+      "kind": "nrc_scrams",
+      "metadata": {},
+      "path": "snapshots/nrc_scrams/0794e9b954b84729f5dc0179b2dcc7b5052c2177f62d9923f1273f490f798f9c.xlsx",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T22:59:44.584161+00:00",
+      "sha256": "0794e9b954b84729f5dc0179b2dcc7b5052c2177f62d9923f1273f490f798f9c",
+      "source": "https://www.nrc.gov/cdn/legacy/reactors/operating/dataset/scram-event-notifications.xlsx"
+    },
+    {
+      "available_at": null,
+      "id": "nrc_status:3843bd8d6f00baf0a671f75299cbd4d3c2f17ccc191f551feeb10436eb7f8443",
+      "kind": "nrc_status",
+      "metadata": {
+        "year": 2023
+      },
+      "path": "snapshots/nrc_status/3843bd8d6f00baf0a671f75299cbd4d3c2f17ccc191f551feeb10436eb7f8443.txt",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T22:59:44.553924+00:00",
+      "sha256": "3843bd8d6f00baf0a671f75299cbd4d3c2f17ccc191f551feeb10436eb7f8443",
+      "source": "https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/power-reactor-status-reports/2023/2023PowerStatus.txt"
+    },
+    {
+      "available_at": null,
+      "id": "rt:56ebfd00d266e6117d8ec55b82afc22612300899e47f251c90785d42bb7408b6",
+      "kind": "rt",
+      "metadata": {
+        "feed": "rt_hrl_lmps"
+      },
+      "path": "snapshots/rt/56ebfd00d266e6117d8ec55b82afc22612300899e47f251c90785d42bb7408b6.json",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:32:08.467083+00:00",
+      "sha256": "56ebfd00d266e6117d8ec55b82afc22612300899e47f251c90785d42bb7408b6",
+      "source": "https://api.pjm.com/api/v1/rt_hrl_lmps?datetime_beginning_utc=2023-08-31+05%3A00%3A00+to+2023-09-01+03%3A59%3A59&download=true&format=json&type=ZONE&startRow=1&rowCount=50000"
+    },
+    {
+      "available_at": null,
+      "id": "rt:59c621eb8b135240f3dd5073489d7b3550e13c3ffb90e402466b9da519f175ec",
+      "kind": "rt",
+      "metadata": {
+        "feed": "rt_hrl_lmps"
+      },
+      "path": "snapshots/rt/59c621eb8b135240f3dd5073489d7b3550e13c3ffb90e402466b9da519f175ec.json",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:33:10.707279+00:00",
+      "sha256": "59c621eb8b135240f3dd5073489d7b3550e13c3ffb90e402466b9da519f175ec",
+      "source": "https://api.pjm.com/api/v1/rt_hrl_lmps?datetime_beginning_utc=2023-12-21+06%3A00%3A00+to+2023-12-28+05%3A59%3A59&download=true&format=json&type=ZONE&startRow=1&rowCount=50000"
+    },
+    {
+      "available_at": null,
+      "id": "rt:5a0180bc343c92353970c465018c38365fbaff6e01ce3cc2890b0a708b9d9d90",
+      "kind": "rt",
+      "metadata": {},
+      "path": "snapshots/rt/5a0180bc343c92353970c465018c38365fbaff6e01ce3cc2890b0a708b9d9d90.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:07:35.985051+00:00",
+      "sha256": "5a0180bc343c92353970c465018c38365fbaff6e01ce3cc2890b0a708b9d9d90",
+      "source": "https://dataminer2.pjm.com/feed/rt_hrl_lmps"
+    },
+    {
+      "available_at": null,
+      "id": "rt:5aae7ffb4610d90ca5cec2c8f9367b9675ba4d419a9cd22ace59e78317a4936b",
+      "kind": "rt",
+      "metadata": {
+        "feed": "rt_hrl_lmps"
+      },
+      "path": "snapshots/rt/5aae7ffb4610d90ca5cec2c8f9367b9675ba4d419a9cd22ace59e78317a4936b.json",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:31:56.669237+00:00",
+      "sha256": "5aae7ffb4610d90ca5cec2c8f9367b9675ba4d419a9cd22ace59e78317a4936b",
+      "source": "https://api.pjm.com/api/v1/rt_hrl_lmps?datetime_beginning_utc=2023-07-31+05%3A00%3A00+to+2023-08-01+03%3A59%3A59&download=true&format=json&type=ZONE&startRow=1&rowCount=50000"
+    },
+    {
+      "available_at": null,
+      "id": "rt:602194c21853c3738c2d81afab29c375239527ff34176441bdb7b3e76058e1f9",
+      "kind": "rt",
+      "metadata": {
+        "feed": "rt_hrl_lmps"
+      },
+      "path": "snapshots/rt/602194c21853c3738c2d81afab29c375239527ff34176441bdb7b3e76058e1f9.json",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:32:20.769298+00:00",
+      "sha256": "602194c21853c3738c2d81afab29c375239527ff34176441bdb7b3e76058e1f9",
+      "source": "https://api.pjm.com/api/v1/rt_hrl_lmps?datetime_beginning_utc=2023-10-31+05%3A00%3A00+to+2023-11-01+03%3A59%3A59&download=true&format=json&type=ZONE&startRow=1&rowCount=50000"
+    },
+    {
+      "available_at": null,
+      "id": "rt:649355a2ebe678732b122702ca447996798d4ae94f1b694a60d04db765f2bd5d",
+      "kind": "rt",
+      "metadata": {},
+      "path": "snapshots/rt/649355a2ebe678732b122702ca447996798d4ae94f1b694a60d04db765f2bd5d.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-09T01:51:22.253494+00:00",
+      "sha256": "649355a2ebe678732b122702ca447996798d4ae94f1b694a60d04db765f2bd5d",
+      "source": "https://dataminer2.pjm.com/feed/rt_hrl_lmps"
+    },
+    {
+      "available_at": null,
+      "id": "rt:6def0609176dc742063c269c597ad9c14a4dfb8b5758b1a1cad8a98920865773",
+      "kind": "rt",
+      "metadata": {},
+      "path": "snapshots/rt/6def0609176dc742063c269c597ad9c14a4dfb8b5758b1a1cad8a98920865773.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T23:33:37+00:00",
+      "sha256": "6def0609176dc742063c269c597ad9c14a4dfb8b5758b1a1cad8a98920865773",
+      "source": "https://dataminer2.pjm.com/feed/rt_hrl_lmps"
+    },
+    {
+      "available_at": null,
+      "id": "rt:7d0912a6f3946c0c85dd070a8ca53ffa61e2bad75db1ec7bc9d640490aae3e2f",
+      "kind": "rt",
+      "metadata": {
+        "feed": "rt_hrl_lmps"
+      },
+      "path": "snapshots/rt/7d0912a6f3946c0c85dd070a8ca53ffa61e2bad75db1ec7bc9d640490aae3e2f.json",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:33:23.574649+00:00",
+      "sha256": "7d0912a6f3946c0c85dd070a8ca53ffa61e2bad75db1ec7bc9d640490aae3e2f",
+      "source": "https://api.pjm.com/api/v1/rt_hrl_lmps?datetime_beginning_utc=2023-12-28+06%3A00%3A00+to+2023-12-31+23%3A59%3A59&download=true&format=json&type=ZONE&startRow=1&rowCount=50000"
+    },
+    {
+      "available_at": null,
+      "id": "rt:9dbac839d5bc77e3dfdcfc63dcc70f6eb044b6b29363605dc8336f7454728127",
+      "kind": "rt",
+      "metadata": {},
+      "path": "snapshots/rt/9dbac839d5bc77e3dfdcfc63dcc70f6eb044b6b29363605dc8336f7454728127.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:09:38.767181+00:00",
+      "sha256": "9dbac839d5bc77e3dfdcfc63dcc70f6eb044b6b29363605dc8336f7454728127",
+      "source": "https://dataminer2.pjm.com/feed/rt_hrl_lmps"
+    },
+    {
+      "available_at": null,
+      "id": "rt:a3a2bcbaa946c34753ab342bc40a7e48d466ffd840c604fc1100f17e4fd1b558",
+      "kind": "rt",
+      "metadata": {},
+      "path": "snapshots/rt/a3a2bcbaa946c34753ab342bc40a7e48d466ffd840c604fc1100f17e4fd1b558.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-09T01:52:17.392203+00:00",
+      "sha256": "a3a2bcbaa946c34753ab342bc40a7e48d466ffd840c604fc1100f17e4fd1b558",
+      "source": "https://dataminer2.pjm.com/feed/rt_hrl_lmps"
+    },
+    {
+      "available_at": null,
+      "id": "rt:bf29bc285fd578dd07b38a8956916856da088d593c95fd219bf0afbbcc4c14a2",
+      "kind": "rt",
+      "metadata": {
+        "feed": "rt_hrl_lmps"
+      },
+      "path": "snapshots/rt/bf29bc285fd578dd07b38a8956916856da088d593c95fd219bf0afbbcc4c14a2.json",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:31:44.626885+00:00",
+      "sha256": "bf29bc285fd578dd07b38a8956916856da088d593c95fd219bf0afbbcc4c14a2",
+      "source": "https://api.pjm.com/api/v1/rt_hrl_lmps?datetime_beginning_utc=2023-05-31+05%3A00%3A00+to+2023-06-01+03%3A59%3A59&download=true&format=json&type=ZONE&startRow=1&rowCount=50000"
+    },
+    {
+      "available_at": null,
+      "id": "rt:c2e477b7a5be65361df67e4e9b18d8534ddd5998e082d4e1eb86adbb575c3413",
+      "kind": "rt",
+      "metadata": {
+        "feed": "rt_hrl_lmps"
+      },
+      "path": "snapshots/rt/c2e477b7a5be65361df67e4e9b18d8534ddd5998e082d4e1eb86adbb575c3413.json",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:32:58.274309+00:00",
+      "sha256": "c2e477b7a5be65361df67e4e9b18d8534ddd5998e082d4e1eb86adbb575c3413",
+      "source": "https://api.pjm.com/api/v1/rt_hrl_lmps?datetime_beginning_utc=2023-12-14+06%3A00%3A00+to+2023-12-21+05%3A59%3A59&download=true&format=json&type=ZONE&startRow=1&rowCount=50000"
+    },
+    {
+      "available_at": null,
+      "id": "rt:c6005170ddc9c74ded1a8d09ea3da866f0cd227cdab08bc5afe38e19a0569c06",
+      "kind": "rt",
+      "metadata": {
+        "feed": "rt_hrl_lmps"
+      },
+      "path": "snapshots/rt/c6005170ddc9c74ded1a8d09ea3da866f0cd227cdab08bc5afe38e19a0569c06.json",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:32:33.090496+00:00",
+      "sha256": "c6005170ddc9c74ded1a8d09ea3da866f0cd227cdab08bc5afe38e19a0569c06",
+      "source": "https://api.pjm.com/api/v1/rt_hrl_lmps?datetime_beginning_utc=2023-11-30+06%3A00%3A00+to+2023-12-07+05%3A59%3A59&download=true&format=json&type=ZONE&startRow=1&rowCount=50000"
+    },
+    {
+      "available_at": null,
+      "id": "rt:d8ac7ee05e3fd3220be348b97de916be6963a0a904f618404f0b0c557c6a9b30",
+      "kind": "rt",
+      "metadata": {
+        "feed": "rt_hrl_lmps"
+      },
+      "path": "snapshots/rt/d8ac7ee05e3fd3220be348b97de916be6963a0a904f618404f0b0c557c6a9b30.json",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:31:32.159829+00:00",
+      "sha256": "d8ac7ee05e3fd3220be348b97de916be6963a0a904f618404f0b0c557c6a9b30",
+      "source": "https://api.pjm.com/api/v1/rt_hrl_lmps?datetime_beginning_utc=2023-03-31+05%3A00%3A00+to+2023-04-01+03%3A59%3A59&download=true&format=json&type=ZONE&startRow=1&rowCount=50000"
+    },
+    {
+      "available_at": null,
+      "id": "rt:e7458550b7b61a2ac853fd7e352eb465608e141126a6de9eca41f7dd372d920b",
+      "kind": "rt",
+      "metadata": {},
+      "path": "snapshots/rt/e7458550b7b61a2ac853fd7e352eb465608e141126a6de9eca41f7dd372d920b.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-09T01:54:05.983818+00:00",
+      "sha256": "e7458550b7b61a2ac853fd7e352eb465608e141126a6de9eca41f7dd372d920b",
+      "source": "https://dataminer2.pjm.com/feed/rt_hrl_lmps"
+    },
+    {
+      "available_at": null,
+      "id": "rt:f496814616c230b5244efc085f4b1ede4b6d19104c883a3787ab5694cd5a3a73",
+      "kind": "rt",
+      "metadata": {
+        "feed": "rt_hrl_lmps"
+      },
+      "path": "snapshots/rt/f496814616c230b5244efc085f4b1ede4b6d19104c883a3787ab5694cd5a3a73.json",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:33:34.987202+00:00",
+      "sha256": "f496814616c230b5244efc085f4b1ede4b6d19104c883a3787ab5694cd5a3a73",
+      "source": "https://api.pjm.com/api/v1/rt_hrl_lmps?datetime_beginning_utc=2024-01-01+00%3A00%3A00+to+2024-01-01+04%3A59%3A59&download=true&format=json&type=ZONE&startRow=1&rowCount=50000"
+    },
+    {
+      "available_at": null,
+      "id": "rt:f7cea0284e15168c4b192b184e4a1e7110893b960504555ea5da824f3e113e16",
+      "kind": "rt",
+      "metadata": {},
+      "path": "snapshots/rt/f7cea0284e15168c4b192b184e4a1e7110893b960504555ea5da824f3e113e16.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-09T01:53:06.307910+00:00",
+      "sha256": "f7cea0284e15168c4b192b184e4a1e7110893b960504555ea5da824f3e113e16",
+      "source": "https://dataminer2.pjm.com/feed/rt_hrl_lmps"
+    },
+    {
+      "available_at": null,
+      "id": "rt:f96a44a77bdc8393c1e00ac87794a6d911431a2992abecf39ca071851a895d09",
+      "kind": "rt",
+      "metadata": {
+        "feed": "rt_hrl_lmps"
+      },
+      "path": "snapshots/rt/f96a44a77bdc8393c1e00ac87794a6d911431a2992abecf39ca071851a895d09.json",
+      "published_at": null,
+      "retrieved_at": "2026-11-10T21:32:45.718563+00:00",
+      "sha256": "f96a44a77bdc8393c1e00ac87794a6d911431a2992abecf39ca071851a895d09",
+      "source": "https://api.pjm.com/api/v1/rt_hrl_lmps?datetime_beginning_utc=2023-12-07+06%3A00%3A00+to+2023-12-14+05%3A59%3A59&download=true&format=json&type=ZONE&startRow=1&rowCount=50000"
+    },
+    {
+      "available_at": null,
+      "id": "settled:693712266325e61bd9f91e41c59748302cf0e01694bd5f0ca0a9bdfa6d36ca29",
+      "kind": "settled",
+      "metadata": {},
+      "path": "snapshots/settled/693712266325e61bd9f91e41c59748302cf0e01694bd5f0ca0a9bdfa6d36ca29.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-09T01:52:10.365398+00:00",
+      "sha256": "693712266325e61bd9f91e41c59748302cf0e01694bd5f0ca0a9bdfa6d36ca29",
+      "source": "https://dataminer2.pjm.com/feed/rt_da_monthly_lmps"
+    },
+    {
+      "available_at": null,
+      "id": "settled:853e48fc3c8294973fbed4990ad3ae90128e6c453ccec6b748c60946ff937beb",
+      "kind": "settled",
+      "metadata": {},
+      "path": "snapshots/settled/853e48fc3c8294973fbed4990ad3ae90128e6c453ccec6b748c60946ff937beb.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-09T00:24:48.555503+00:00",
+      "sha256": "853e48fc3c8294973fbed4990ad3ae90128e6c453ccec6b748c60946ff937beb",
+      "source": "https://dataminer2.pjm.com/feed/rt_da_monthly_lmps"
+    },
+    {
+      "available_at": null,
+      "id": "weather:1f21901ce9998830e7078d28fbad99fc626d409d413d7d34c986b66a3df70176",
+      "kind": "weather",
+      "metadata": {
+        "station": "72530094846",
+        "year": 2024
+      },
+      "path": "snapshots/weather/1f21901ce9998830e7078d28fbad99fc626d409d413d7d34c986b66a3df70176.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T22:59:59.694114+00:00",
+      "sha256": "1f21901ce9998830e7078d28fbad99fc626d409d413d7d34c986b66a3df70176",
+      "source": "https://noaa-global-hourly-pds.s3.amazonaws.com/2024/72530094846.csv"
+    },
+    {
+      "available_at": null,
+      "id": "weather:2d3364481bc0ab5d2788a6e54834fbaf0d8c28d95db9e01dd3fb9b4fd7175e83",
+      "kind": "weather",
+      "metadata": {
+        "station": "72406093721",
+        "year": 2023
+      },
+      "path": "snapshots/weather/2d3364481bc0ab5d2788a6e54834fbaf0d8c28d95db9e01dd3fb9b4fd7175e83.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T22:59:47.990060+00:00",
+      "sha256": "2d3364481bc0ab5d2788a6e54834fbaf0d8c28d95db9e01dd3fb9b4fd7175e83",
+      "source": "https://noaa-global-hourly-pds.s3.amazonaws.com/2023/72406093721.csv"
+    },
+    {
+      "available_at": null,
+      "id": "weather:459de344ef7b43e46214415b583e8b5fd1b6733e63e0390d277b868944052024",
+      "kind": "weather",
+      "metadata": {
+        "station": "72520094823",
+        "year": 2023
+      },
+      "path": "snapshots/weather/459de344ef7b43e46214415b583e8b5fd1b6733e63e0390d277b868944052024.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T22:59:47.368752+00:00",
+      "sha256": "459de344ef7b43e46214415b583e8b5fd1b6733e63e0390d277b868944052024",
+      "source": "https://noaa-global-hourly-pds.s3.amazonaws.com/2023/72520094823.csv"
+    },
+    {
+      "available_at": null,
+      "id": "weather:8e3c175a879f9355a663ae3f5496762b5c19edee2f71e7300b8b9a0024e8b0af",
+      "kind": "weather",
+      "metadata": {
+        "station": "72530094846",
+        "year": 2023
+      },
+      "path": "snapshots/weather/8e3c175a879f9355a663ae3f5496762b5c19edee2f71e7300b8b9a0024e8b0af.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T22:59:47.078843+00:00",
+      "sha256": "8e3c175a879f9355a663ae3f5496762b5c19edee2f71e7300b8b9a0024e8b0af",
+      "source": "https://noaa-global-hourly-pds.s3.amazonaws.com/2023/72530094846.csv"
+    },
+    {
+      "available_at": null,
+      "id": "weather:cf0c38757310f9963804bf5d1e521ad8fed1d065fa4dc7bf5c7bd56b3e25f4c4",
+      "kind": "weather",
+      "metadata": {
+        "station": "72408013739",
+        "year": 2023
+      },
+      "path": "snapshots/weather/cf0c38757310f9963804bf5d1e521ad8fed1d065fa4dc7bf5c7bd56b3e25f4c4.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T22:59:47.680430+00:00",
+      "sha256": "cf0c38757310f9963804bf5d1e521ad8fed1d065fa4dc7bf5c7bd56b3e25f4c4",
+      "source": "https://noaa-global-hourly-pds.s3.amazonaws.com/2023/72408013739.csv"
+    },
+    {
+      "available_at": null,
+      "id": "weather:dd5bc00decec4574e4752d05afad70393adcf2a6862212d74731da884417a4fc",
+      "kind": "weather",
+      "metadata": {
+        "station": "72520094823",
+        "year": 2024
+      },
+      "path": "snapshots/weather/dd5bc00decec4574e4752d05afad70393adcf2a6862212d74731da884417a4fc.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T23:00:00.066248+00:00",
+      "sha256": "dd5bc00decec4574e4752d05afad70393adcf2a6862212d74731da884417a4fc",
+      "source": "https://noaa-global-hourly-pds.s3.amazonaws.com/2024/72520094823.csv"
+    },
+    {
+      "available_at": null,
+      "id": "weather:e5b0eafa0210a99095a354b323302e052aa1cb8bb569c7fd8d1d401005c4a8f7",
+      "kind": "weather",
+      "metadata": {
+        "station": "72406093721",
+        "year": 2024
+      },
+      "path": "snapshots/weather/e5b0eafa0210a99095a354b323302e052aa1cb8bb569c7fd8d1d401005c4a8f7.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T23:00:00.695225+00:00",
+      "sha256": "e5b0eafa0210a99095a354b323302e052aa1cb8bb569c7fd8d1d401005c4a8f7",
+      "source": "https://noaa-global-hourly-pds.s3.amazonaws.com/2024/72406093721.csv"
+    },
+    {
+      "available_at": null,
+      "id": "weather:fb203b0aa97b91bfaff29d796f9298c0a8c355c7aecb7bd78ce38dcf169a75c5",
+      "kind": "weather",
+      "metadata": {
+        "station": "72408013739",
+        "year": 2024
+      },
+      "path": "snapshots/weather/fb203b0aa97b91bfaff29d796f9298c0a8c355c7aecb7bd78ce38dcf169a75c5.csv",
+      "published_at": null,
+      "retrieved_at": "2026-11-08T23:00:00.371468+00:00",
+      "sha256": "fb203b0aa97b91bfaff29d796f9298c0a8c355c7aecb7bd78ce38dcf169a75c5",
+      "source": "https://noaa-global-hourly-pds.s3.amazonaws.com/2024/72408013739.csv"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "artifacts": {
+    "coverage.json": "e1e203d1a4d60433de791305ec455fb3edabe6f1e99c186e9064b49fde65a9c2",
+    "events.csv": "8763e6e0a5773740e4d7d8db6904b4389ec531f111e26407b12053e7ce1aee9a",
+    "input_manifest.json": "63626a050b418496e27c0cc90c64b060580c161fbc4253721f437be10c1fc91e",
+    "panel.csv": "81ea8486387d7bd399da43728f022634d3f83dfe35de5f186317493ca71ae84e"
+  },
+  "freeze_sha256": null,
+  "identity": {
+    "code_sha256": "3eae962232e75eb46cbc98f8918d102024a0db3bcac5bcff9c0708ba337a1319",
+    "config_sha256": "3d8c649d85857e54af0e1da29cc22064c6cc44de1e5209746c6899a22b01bb34"
+  },
+  "period": "development"
+}

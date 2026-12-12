@@ -6,7 +6,6 @@ data/raw/
 data/interim/
 data/curated/
 *.parquet
-*.csv
 *.pkl
 
 # Keep directory structure
@@ -14,6 +13,12 @@ data/curated/
 !data/interim/.gitkeep
 !data/curated/.gitkeep
 !data/manifests/.gitkeep
+
+# Statistical study inputs used by reports/pjm_trip_response.md
+!data/curated/
+!data/curated/pilot/
+!data/curated/pilot/development-backfill-final/
+!data/curated/pilot/validation-backfill-final/
 
 # Python
 __pycache__/

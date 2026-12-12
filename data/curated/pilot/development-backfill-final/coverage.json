@@ -1,0 +1,46 @@
+{
+  "candidate_events": 217,
+  "conflicting_hours": {
+    "da": 24,
+    "load": 0,
+    "rt": 75,
+    "settled": 0
+  },
+  "eligible_hours": 0,
+  "end_exclusive": "2023-01-01",
+  "exclusions": {
+    "ambiguous": 3,
+    "initial_power_below_threshold_or_unknown": 17,
+    "nrc_retracted": 5,
+    "outside_pjm": 157,
+    "planned": 1,
+    "unreviewed_or_missing_market_hours": 34
+  },
+  "hours": 43824,
+  "missing_hours": {
+    "da_archive_lmp": 0,
+    "da_lmp": 43824,
+    "dewpoint_c": 0,
+    "load_mw": 0,
+    "rt_lmp": 0,
+    "settled_da_lmp": 43824,
+    "settled_rt_lmp": 43824,
+    "settled_spread": 43824,
+    "spread": 43824,
+    "temperature_c": 0
+  },
+  "missing_notice_pages": [],
+  "missing_sources": [
+    "calendar"
+  ],
+  "missing_years": {
+    "eia860": [],
+    "nrc_status": []
+  },
+  "qualified_events": 34,
+  "reviewed_hours": 0,
+  "start": "2018-01-01",
+  "study_ready": false,
+  "unreviewed_events": 0,
+  "usable_events": 0
+}
