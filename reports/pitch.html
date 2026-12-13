@@ -49,7 +49,7 @@ img{max-width:100%;border:1px solid var(--line);border-radius:8px;background:#ff
 
 <h2 id="s2">2. How the data is collected, and what "time" means</h2>
 <table><tr><th>Clock</th><th>Source</th><th>Caveat</th></tr>
-<tr><td><b>Trip onset</b></td><td>NRC event notice, checked by an AI reviewer (ledger shows "Codex")</td><td>Learned after the fact. Notice pages are often dated the <b>next day</b> (a 2023-01-05 12:42 trip sits on the Jan 6 page).</td></tr>
+<tr><td><b>Trip onset</b></td><td>NRC event notice, checked by an AI reviewer (ledger shows "Codex")</td><td>Learned after the fact. In the 12 MISO trips I parsed, the NRC itself was notified a median of ~3 hours after the trip (range 0.9 to 4.7 h). When a notice becomes publicly visible is unverified.</td></tr>
 <tr><td><b>Real-time price</b></td><td>PJM hourly price, node 1 (whole region)</td><td>Can be revised later. A "settled prices" check barely changes 2023 (−3.58 vs −3.42).</td></tr>
 <tr><td><b>Day-ahead price</b></td><td>PJM hourly price, node 1</td><td>Exact posting times for past days are <b>unverified</b>, which blocks a true forecast test.</td></tr></table>
 <div class="box plain"><b class="t">Plain words</b>

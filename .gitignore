@@ -20,6 +20,9 @@ data/curated/
 !data/curated/pilot/development-backfill-final/
 !data/curated/pilot/validation-backfill-final/
 
+# MISO out-of-sample check inputs (small; rebuilt by research/miso_collect.py)
+!data/curated/miso/
+
 # Python
 __pycache__/
 *.pyc

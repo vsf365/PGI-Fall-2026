@@ -100,7 +100,27 @@ def fig_lag():
     fig.tight_layout(rect=(0, .04, 1, .94)); fig.savefig(OUT / "slide_3_delay.png", dpi=200); plt.close(fig)
 
 
+def fig_miso(dev, val):
+    m = json.loads((ROOT / "reports/miso_study.json").read_text())
+    mv = np.array([e["adjusted_spread"] for e in m["events"]])
+    pv = np.concatenate([dev.adjusted_spread, val.adjusted_spread])
+    fig, ax = plt.subplots(figsize=(11, 4.8))
+    for i, (name, v) in enumerate([("PJM\n36 trips", pv), ("MISO\n11 trips", mv)]):
+        y = np.full(len(v), i) + rng.uniform(-.14, .14, len(v))
+        ax.scatter(np.clip(v, -40, 40), y, s=70, color=BLUE, alpha=.75, edgecolor="white", linewidth=1, zorder=3)
+        med = np.median(v)
+        ax.plot([med, med], [i - .3, i + .3], color=INK, lw=3, zorder=4)
+        ax.text(med, i - .36, f"median {med:+.1f}", ha="center", va="bottom", fontsize=12)
+        ax.text(-42, i, name, ha="right", va="center", fontsize=13)
+    ax.axvline(0, color=MUTED, lw=1.2, zorder=1)
+    ax.set_xlim(-40, 40); ax.set_ylim(1.55, -.65); ax.set_yticks([]); ax.spines["left"].set_visible(False)
+    ax.set_xlabel("Spread change vs. normal weeks ($/MWh); values beyond ±40 drawn at the edge")
+    fig.suptitle("A second market agrees: no consistent widening", x=.01, ha="left", fontsize=16, fontweight="bold")
+    fig.text(.01, .01, "MISO price = average of the 8 MISO trading hubs. PJM sample excludes the Dec 24, 2022 storm trip.", fontsize=10, color=MUTED)
+    fig.tight_layout(rect=(.02, .03, .98, .94)); fig.savefig(OUT / "slide_4_miso.png", dpi=200); plt.close(fig)
+
+
 if __name__ == "__main__":
     dev, val, ev = events()
-    fig_trips(dev, val, ev); fig_placebo(dev, val); fig_lag()
+    fig_trips(dev, val, ev); fig_placebo(dev, val); fig_lag(); fig_miso(dev, val)
     print("wrote", sorted(p.name for p in OUT.glob("slide_*.png")))

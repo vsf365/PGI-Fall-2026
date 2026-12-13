@@ -24,7 +24,7 @@ A trade can only use information that was public at the time. Three clocks are i
 
 | Clock | Source | Used here | Caveat |
 | --- | --- | --- | --- |
-| **Trip onset** | NRC event notice, checked by an AI reviewer (ledger shows "Codex") | Yes, to place the event | Learned after the fact. The notice page is often dated the **next day** (e.g. a 2023-01-05 12:42 trip sits on the Jan 6 notice page), so public timing may be later than onset. |
+| **Trip onset** | NRC event notice, checked by an AI reviewer (ledger shows "Codex") | Yes, to place the event | Learned after the fact. For the 12 MISO trips (section 8) the NRC was notified a median of about 3 hours after onset (range 0.9 to 4.7 h). When a notice becomes publicly visible is unverified. |
 | **Real-time price** | PJM hourly LMP, node 1 (PJM-RTO) | Yes | Revisable. A settled-price check on 2023 changes nothing material (mean −3.58 vs −3.42). |
 | **Day-ahead price** | PJM hourly LMP, node 1 | Yes | Posting times are **not verified** for historical days, so a true forecast test is blocked. |
 
@@ -103,10 +103,26 @@ A trader reacts only once the trip is public. I delayed the start of the 6-hour 
 
 1. **Finish the perfect-information forecast test.** I tested the price-response half. The second half is whether knowing about trips lowers the *error* of a day-ahead-vs-real-time spread forecast. The code exists (`src/backtests/pjm_oracle.py`) but I did not run it, and it needs verified day-ahead posting times, which PJM has to supply.
 2. **Test trips only under grid stress** (low reserves, extreme load). The data hints at an effect only there, from one event.
-3. **Add a second market (e.g. MISO)** to get more trips and a cleaner out-of-sample check.
+3. **Extend the MISO check** (done at small scale in section 8) with weather and load matching and a placebo test, and add more trips as they occur.
 4. **Only if 1 to 3 show value,** build the environmental leading-indicator model (link A). The 2024–2025 holdout stays sealed until then.
 
-## 8. Caveats
+## 8. Out-of-sample check: MISO
+
+To get more trips and an independent market, I applied the same estimator to 11 unplanned MISO trips (2023 to 2025), using the average price of MISO's eight trading hubs. Details are in `reports/miso_analysis.html`.
+
+| Sample | n | Mean | Median | Widened | 95% CI (mean) | Permutation p |
+| --- | ---: | ---: | ---: | ---: | --- | ---: |
+| MISO | 11 | +0.32 | -0.42 | 4 | [-2.4, +3.3] | 0.85 |
+| PJM (no storm trip) | 36 | -0.52 | -0.72 | 17 | [-9.0, +7.9] | 0.91 |
+| **PJM + MISO** | **47** | **-0.32** | **-0.42** | **21** | **[-6.9, +6.4]** | **0.93** |
+
+![MISO vs PJM](reports/figures/slide_4_miso.png)
+
+- The second market agrees: no consistent widening. Pooling narrows the interval to about ±$6.5.
+- Delays of 0 to 6 hours, including each trip's own NRC notification delay, are also not significant. One Louisiana trip (Waterford, 2024-06-16) creates a +$99 outlier at delays of 3 hours or more.
+- Limits: only 11 trips, no MISO weather or load matching, no MISO placebo test, hub-average price.
+
+## 9. Caveats
 
 - **Small sample.** 36 trips over six years. This is the main limit.
 - **Hindsight onset.** Real notice timing is unknown, which is why section 6 exists.
@@ -115,12 +131,14 @@ A trader reacts only once the trip is public. I delayed the start of the 6-hour 
 - **Lag tests are exploratory** (12 comparisons, no correction).
 - **Fixed 6-hour window.** Other window lengths were not tried.
 
-## 9. Reproduce
+## 10. Reproduce
 
 ```sh
 # Python 3.12 with numpy, pandas, scipy, matplotlib; no API key needed
 python research/signal_stats.py     # tests, placebo, power, figures
 python research/lag_strategy.py     # delay sensitivity and load split
+python research/miso_collect.py     # MISO trips and prices (downloads; no key needed)
+python research/miso_study.py       # MISO analysis, pooled with PJM
 ```
 
 Both are seeded (`20261212`) and read the committed panels. Outputs: `reports/signal_stats.json`, `reports/lag_strategy.json`, `reports/placebo_events.csv`, `reports/figures/`. A plain-English walkthrough of the whole repo is in `reports/explainer.html`.
@@ -131,7 +149,7 @@ Both are seeded (`20261212`) and read the committed panels. Outputs: `reports/si
 
 1. **(30 s) Question.** "If a reactor suddenly trips, can we trade the price move?"
 2. **(45 s) Simplest first.** Show the 3-link chain, say we only test the last link with perfect knowledge.
-3. **(45 s) Data and clocks.** Onset vs notice vs price posting. Mention the next-day notice pages.
+3. **(45 s) Data and clocks.** Onset vs notice vs price posting. Mention that the NRC itself is notified about 3 hours after a trip.
 4. **(90 s) Result.** The strip chart. "One storm trip drives the whole average. Without it the mean is $0."
 5. **(60 s) Is it noise?** The placebo chart: "A real trip looks like a random hour."
 6. **(45 s) Confounders and delay.** Weather matching, load split, 0 to 12 h delay table: all null.
