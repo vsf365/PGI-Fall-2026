@@ -70,6 +70,21 @@ The one big winner was Dec 24, 2022 (Winter Storm Elliott). The whole grid was i
 
 ---
 
+## Result 4: we tried different timings too
+
+We tested 60 versions of the trade:
+- Getting in 0, 1, 2, 4 or 8 hours after the trip (since in real life we'd find out late)
+- Holding for 3, 6 or 24 hours
+- All trips, only big trips, only high-demand days
+
+**Betting on the gap going up never reliably worked** (once we leave out the Elliott storm day). Getting in right away and holding 3 hours averaged +$7, but the range includes zero.
+
+One odd pattern: after **big trips**, the gap actually went *down* 1 to 4 hours later, by about $5 more than normal.
+But it mostly comes from 2018 to 2022, and after trying 60 things, something will look good by luck.
+So it's a lead to test on new data, not a result.
+
+---
+
 ## What about weather causing both?
 
 A heatwave or cold snap could raise prices *and* cause trips.
@@ -98,6 +113,7 @@ So weather isn't hiding a real effect. There just isn't one.
 If we keep going:
 - Look at prices **near the plant**, not the whole region
 - Look only at **days when the grid is already tight**
+- Check the "gap goes down after big trips" pattern on 2024 to 2025 data
 
 Limits: only 40 trips, and only 6 in the test year.
 

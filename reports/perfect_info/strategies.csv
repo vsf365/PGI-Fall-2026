@@ -1,0 +1,61 @@
+filter,entry_lag_h,hold_h,trips,mean_pnl,median_pnl,win_rate,ci_low,ci_high,ci_excludes_zero
+all trips,0,3,39,7.164,1.376,0.692,-1.136,18.547,False
+all trips,0,6,39,1.877,0.02,0.513,-4.374,9.112,False
+all trips,0,24,39,0.191,1.65,0.564,-3.085,3.09,False
+all trips,1,3,39,1.797,-0.04,0.487,-5.983,13.157,False
+all trips,1,6,39,-0.752,-1.428,0.385,-6.605,6.09,False
+all trips,1,24,39,-0.233,1.082,0.538,-3.433,2.723,False
+all trips,2,3,39,0.894,-1.953,0.308,-7.608,12.43,False
+all trips,2,6,39,-0.808,-1.265,0.41,-6.688,5.671,False
+all trips,2,24,39,-0.141,0.859,0.538,-3.285,2.834,False
+all trips,4,3,39,-3.301,-1.303,0.41,-8.59,1.366,False
+all trips,4,6,39,-2.486,-0.073,0.487,-7.351,1.608,False
+all trips,4,24,39,-0.298,0.334,0.538,-3.162,2.513,False
+all trips,8,3,39,-2.694,0.492,0.513,-9.27,2.004,False
+all trips,8,6,39,-1.84,0.584,0.538,-6.0,1.982,False
+all trips,8,24,39,-0.342,0.77,0.564,-3.151,2.404,False
+bigger trips (above median MW),0,3,19,0.605,1.519,0.737,-9.634,9.792,False
+bigger trips (above median MW),0,6,19,-4.618,-2.469,0.474,-14.881,2.638,False
+bigger trips (above median MW),0,24,19,-0.699,1.944,0.526,-6.795,3.53,False
+bigger trips (above median MW),1,3,19,-7.881,-1.983,0.421,-17.016,-1.828,True
+bigger trips (above median MW),1,6,19,-7.691,-3.922,0.263,-17.154,-1.639,True
+bigger trips (above median MW),1,24,19,-1.331,-0.187,0.474,-7.026,2.755,False
+bigger trips (above median MW),2,3,19,-10.14,-5.053,0.211,-20.473,-3.444,True
+bigger trips (above median MW),2,6,19,-7.517,-3.741,0.263,-16.269,-1.891,True
+bigger trips (above median MW),2,24,19,-1.028,-0.256,0.474,-6.394,2.819,False
+bigger trips (above median MW),4,3,19,-7.501,-2.785,0.316,-17.46,-0.725,True
+bigger trips (above median MW),4,6,19,-4.153,-1.519,0.368,-11.279,0.411,False
+bigger trips (above median MW),4,24,19,-0.102,0.334,0.526,-4.927,3.728,False
+bigger trips (above median MW),8,3,19,-0.283,0.61,0.579,-5.532,3.232,False
+bigger trips (above median MW),8,6,19,-0.651,-0.098,0.474,-5.774,3.844,False
+bigger trips (above median MW),8,24,19,1.052,1.409,0.632,-2.779,4.773,False
+high-demand days (load above normal),0,3,16,-1.788,2.255,0.688,-11.253,4.941,False
+high-demand days (load above normal),0,6,16,-5.625,-0.601,0.438,-16.708,2.574,False
+high-demand days (load above normal),0,24,16,-3.106,0.497,0.5,-9.35,2.04,False
+high-demand days (load above normal),1,3,16,-7.83,-1.77,0.375,-17.727,-0.022,True
+high-demand days (load above normal),1,6,16,-8.834,-7.612,0.25,-19.16,-0.739,True
+high-demand days (load above normal),1,24,16,-3.216,-0.667,0.5,-9.152,1.881,False
+high-demand days (load above normal),2,3,16,-8.348,-8.425,0.25,-21.037,3.815,False
+high-demand days (load above normal),2,6,16,-8.04,-4.009,0.375,-18.761,0.161,False
+high-demand days (load above normal),2,24,16,-2.763,-0.345,0.5,-8.532,2.394,False
+high-demand days (load above normal),4,3,16,-9.839,-4.835,0.25,-20.972,-0.406,True
+high-demand days (load above normal),4,6,16,-6.912,-0.639,0.438,-18.998,2.144,False
+high-demand days (load above normal),4,24,16,-1.77,0.129,0.5,-7.261,3.465,False
+high-demand days (load above normal),8,3,16,-6.659,0.057,0.5,-23.047,3.76,False
+high-demand days (load above normal),8,6,16,-6.135,-0.175,0.5,-15.385,0.583,False
+high-demand days (load above normal),8,24,16,-1.044,-0.179,0.438,-6.082,4.187,False
+all trips incl. Elliott,0,3,40,82.081,1.447,0.7,0.46,240.659,True
+all trips incl. Elliott,0,6,40,60.651,0.024,0.525,-3.205,184.299,False
+all trips incl. Elliott,0,24,40,20.12,1.797,0.575,-2.52,62.286,False
+all trips incl. Elliott,1,3,40,77.019,0.11,0.5,-4.914,237.701,False
+all trips incl. Elliott,1,6,40,54.825,-1.31,0.4,-5.46,172.13,False
+all trips incl. Elliott,1,24,40,16.841,1.1,0.55,-2.8,53.412,False
+all trips incl. Elliott,2,3,40,59.196,-1.732,0.325,-6.519,185.967,False
+all trips incl. Elliott,2,6,40,46.957,-1.239,0.425,-5.697,148.875,False
+all trips incl. Elliott,2,24,40,13.652,0.876,0.55,-2.711,43.608,False
+all trips incl. Elliott,4,3,40,32.63,-1.266,0.425,-7.275,107.905,False
+all trips incl. Elliott,4,6,40,25.86,0.02,0.5,-6.12,86.224,False
+all trips incl. Elliott,4,24,40,6.757,0.359,0.55,-2.535,22.755,False
+all trips incl. Elliott,8,3,40,11.867,0.551,0.525,-6.833,44.854,False
+all trips incl. Elliott,8,6,40,6.282,0.837,0.55,-4.749,25.154,False
+all trips incl. Elliott,8,24,40,0.056,1.039,0.575,-2.69,2.808,False

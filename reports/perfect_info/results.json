@@ -191,5 +191,118 @@
     "mean_abs_spread_all_hours": 8.762810231610375,
     "median_abs_spread_all_hours": 3.6941215000000005,
     "pjm_mean_load_gw": 89.36538478710254
+  },
+  "strategies": {
+    "variants_tested": 60,
+    "ci_excludes_zero": [
+      {
+        "filter": "bigger trips (above median MW)",
+        "entry_lag_h": 1,
+        "hold_h": 3,
+        "trips": 19,
+        "mean_pnl": -7.881,
+        "median_pnl": -1.983,
+        "win_rate": 0.421,
+        "ci_low": -17.016,
+        "ci_high": -1.828,
+        "ci_excludes_zero": true
+      },
+      {
+        "filter": "bigger trips (above median MW)",
+        "entry_lag_h": 1,
+        "hold_h": 6,
+        "trips": 19,
+        "mean_pnl": -7.691,
+        "median_pnl": -3.922,
+        "win_rate": 0.263,
+        "ci_low": -17.154,
+        "ci_high": -1.639,
+        "ci_excludes_zero": true
+      },
+      {
+        "filter": "bigger trips (above median MW)",
+        "entry_lag_h": 2,
+        "hold_h": 3,
+        "trips": 19,
+        "mean_pnl": -10.14,
+        "median_pnl": -5.053,
+        "win_rate": 0.211,
+        "ci_low": -20.473,
+        "ci_high": -3.444,
+        "ci_excludes_zero": true
+      },
+      {
+        "filter": "bigger trips (above median MW)",
+        "entry_lag_h": 2,
+        "hold_h": 6,
+        "trips": 19,
+        "mean_pnl": -7.517,
+        "median_pnl": -3.741,
+        "win_rate": 0.263,
+        "ci_low": -16.269,
+        "ci_high": -1.891,
+        "ci_excludes_zero": true
+      },
+      {
+        "filter": "bigger trips (above median MW)",
+        "entry_lag_h": 4,
+        "hold_h": 3,
+        "trips": 19,
+        "mean_pnl": -7.501,
+        "median_pnl": -2.785,
+        "win_rate": 0.316,
+        "ci_low": -17.46,
+        "ci_high": -0.725,
+        "ci_excludes_zero": true
+      },
+      {
+        "filter": "high-demand days (load above normal)",
+        "entry_lag_h": 1,
+        "hold_h": 3,
+        "trips": 16,
+        "mean_pnl": -7.83,
+        "median_pnl": -1.77,
+        "win_rate": 0.375,
+        "ci_low": -17.727,
+        "ci_high": -0.022,
+        "ci_excludes_zero": true
+      },
+      {
+        "filter": "high-demand days (load above normal)",
+        "entry_lag_h": 1,
+        "hold_h": 6,
+        "trips": 16,
+        "mean_pnl": -8.834,
+        "median_pnl": -7.612,
+        "win_rate": 0.25,
+        "ci_low": -19.16,
+        "ci_high": -0.739,
+        "ci_excludes_zero": true
+      },
+      {
+        "filter": "high-demand days (load above normal)",
+        "entry_lag_h": 4,
+        "hold_h": 3,
+        "trips": 16,
+        "mean_pnl": -9.839,
+        "median_pnl": -4.835,
+        "win_rate": 0.25,
+        "ci_low": -20.972,
+        "ci_high": -0.406,
+        "ci_excludes_zero": true
+      },
+      {
+        "filter": "all trips incl. Elliott",
+        "entry_lag_h": 0,
+        "hold_h": 3,
+        "trips": 40,
+        "mean_pnl": 82.081,
+        "median_pnl": 1.447,
+        "win_rate": 0.7,
+        "ci_low": 0.46,
+        "ci_high": 240.659,
+        "ci_excludes_zero": true
+      }
+    ]
   }
 }

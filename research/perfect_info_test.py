@@ -188,6 +188,50 @@ def oracle_trade(panel: pd.DataFrame) -> dict:
     return {"all": stats(daily), "excluding Elliott": stats(no_elliott)}
 
 
+def strategy_grid(panel: pd.DataFrame, ev: pd.DataFrame) -> pd.DataFrame:
+    """Try simple trade variants: long RT - DA, entering `lag` hours after the hour
+    the trip happened in, holding for `hold` hours. P&L per trip = average raw
+    spread over the held hours ($/MWh). Also filters: bigger trips, high-demand days.
+
+    Still optimistic: perfect trip timing, no costs, and in practice a DA position
+    has to be placed the day before, so same-day entries are not executable as
+    PJM virtual bids. If these don't work, a realistic version won't either.
+    """
+    s = panel.set_index("interval_start_utc")
+    spread = s.spread_rt_da
+    grp = panel.groupby(["month", "local_hour"]).load_gw
+    load_z = pd.Series(((panel.load_gw - grp.transform("mean")) / grp.transform("std")).values,
+                       index=panel.interval_start_utc)
+    trips = ev.copy()
+    trips["trip_hour"] = trips.onset_utc.dt.floor("h")
+    trips["elliott"] = trips.event_date.between(*ELLIOTT)
+    trips["pre_load_z"] = [load_z.reindex(pd.date_range(end=t - pd.Timedelta(hours=1), periods=6, freq="h")).mean()
+                           for t in trips.trip_hour]
+    big = trips.estimated_lost_mw > trips.estimated_lost_mw.median()
+    filters = {"all trips": ~trips.elliott,
+               "bigger trips (above median MW)": ~trips.elliott & big,
+               "high-demand days (load above normal)": ~trips.elliott & (trips.pre_load_z > 0),
+               "all trips incl. Elliott": trips.elliott | ~trips.elliott}
+    rows = []
+    for fname, mask in filters.items():
+        for lag in (0, 1, 2, 4, 8):
+            for hold in (3, 6, 24):
+                pnl = []
+                for t in trips.loc[mask, "trip_hour"]:
+                    hours = pd.date_range(t + pd.Timedelta(hours=lag), periods=hold, freq="h")
+                    vals = spread.reindex(hours)
+                    if vals.notna().all():
+                        pnl.append(vals.mean())
+                pnl = pd.Series(pnl)
+                boot = [pnl.sample(len(pnl), replace=True, random_state=i).mean() for i in range(1000)]
+                lo, hi = np.percentile(boot, [2.5, 97.5])
+                rows.append({"filter": fname, "entry_lag_h": lag, "hold_h": hold, "trips": len(pnl),
+                             "mean_pnl": pnl.mean(), "median_pnl": pnl.median(),
+                             "win_rate": (pnl > 0).mean(), "ci_low": lo, "ci_high": hi,
+                             "ci_excludes_zero": bool(lo > 0 or hi < 0)})
+    return pd.DataFrame(rows)
+
+
 def event_profile(panel: pd.DataFrame) -> None:
     """Chart: average spread by hours since trip onset, vs. typical spread for that hour/month."""
     df = panel[~panel.elliott].copy()
@@ -225,6 +269,10 @@ def main() -> None:
                     "pjm_mean_load_gw": panel.load_gw.mean()},
     }
     event_profile(panel)
+    grid = strategy_grid(panel, ev)
+    grid.round(3).to_csv(OUT / "strategies.csv", index=False)
+    results["strategies"] = {"variants_tested": len(grid),
+                             "ci_excludes_zero": grid[grid.ci_excludes_zero].round(3).to_dict("records")}
     (OUT / "results.json").write_text(json.dumps(results, indent=2, default=float))
     print(json.dumps(results, indent=2, default=lambda x: round(float(x), 3)))
 
