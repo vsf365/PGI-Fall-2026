@@ -44,3 +44,6 @@ venv/
 
 # Notebooks
 .ipynb_checkpoints/
+
+# Roboto fonts (auto-downloaded by research/make_figures.py)
+research/fonts/

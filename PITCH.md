@@ -45,7 +45,9 @@ Because the notice timing is uncertain, section 6 re-runs everything with a dela
 
 (Wilcoxon, t-test and sign test agree: p = 0.94, 0.91, 0.87. Real-time price level alone is also null: mean +$2.5, p = 0.60.)
 
-![Individual trips](reports/figures/trip_events.png)
+![Individual trips](reports/figures/slide_1_trips.png)
+
+![Winter Storm Elliott](reports/figures/slide_5_elliott.png)
 
 - Even **with** Elliott the result is not significant (p ≈ 0.5). The +$29 average is one data point.
 - Without it the mean is about zero and trips split roughly half and half.
@@ -55,7 +57,7 @@ Because the notice timing is uncertain, section 6 re-runs everything with a dela
 
 The comparison weeks might be a poor yardstick, so I ran the same estimator on **210 random non-trip hours**, at least 3 days from any real trip candidate.
 
-![Placebo null](reports/figures/placebo_null.png)
+![Placebo null](reports/figures/slide_2_placebo.png)
 
 - A real trip beats a random hour only **56%** of the time (50% means no signal).
 - The 36 trips' median sits well inside the random-hour distribution (p = 0.73).
@@ -86,6 +88,8 @@ A trader reacts only once the trip is public. I delayed the start of the 6-hour 
 | 3 h | −1.12 | +1.70 | +2.72 | +2.86 | 21/36 | 0.26 |
 | 6 h | −1.87 | +0.39 | +0.86 | +3.35 | 21/36 | 0.78 |
 | 12 h | +0.02 | −0.53 | −1.60 | +1.86 | 24/36 | 0.82 |
+
+![Delay test](reports/figures/slide_3_delay.png)
 
 **Reading it.** Nothing is significant at any delay. The real-time price median is mildly positive at 1 to 6 hours (+$1 to +$3), but the means are noisy, the best p-value is 0.22, and I ran 12 tests, so a result this size is expected by chance. **A trade also cannot be built on the spread**: day-ahead positions close the day before, so after a trip you can only trade real-time exposure. Even there the evidence is too weak to size a position.
 
