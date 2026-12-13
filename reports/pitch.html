@@ -35,7 +35,7 @@ img{max-width:100%;border:1px solid var(--line);border-radius:8px;background:#ff
 <div class="box plain"><b class="t">Plain words</b>
 <p><b>PJM</b> runs the power grid for 13 states. Electricity is priced twice: the day before (<b>day-ahead</b>) and in the moment (<b>real-time</b>). The <b>spread</b> is real-time minus day-ahead. The idea: a sudden reactor shutdown (a <b>trip</b>) is a surprise, so real-time prices should jump above what day-ahead expected. If that were reliable, a trip notice would be a money-making <b>signal</b>. We checked, and it isn't.</p></div>
 <div class="box slide"><b class="t">Slide idea</b>Title slide with the question, then a one-line answer: "No. A trip looks like a random hour." Lead with the answer, since audiences remember it.</div>
-<p>Data provenance: every number comes from the team's published, hand-reviewed trip estimates and hourly panels (repo commit <code>44e02e5</code>). Nothing was re-downloaded, which is why no API key was needed.</p>
+<p>Data provenance: every number comes from the team's published trip estimates (each trip checked against its official NRC notice by an AI reviewer, recorded as "Codex" in the ledger; no human sign-off is recorded) and hourly panels (repo commit <code>44e02e5</code>). Nothing was re-downloaded, which is why no API key was needed.</p>
 
 <h2 id="s1">1. Start with the simplest hypothesis</h2>
 <div class="chain">
@@ -49,7 +49,7 @@ img{max-width:100%;border:1px solid var(--line);border-radius:8px;background:#ff
 
 <h2 id="s2">2. How the data is collected, and what "time" means</h2>
 <table><tr><th>Clock</th><th>Source</th><th>Caveat</th></tr>
-<tr><td><b>Trip onset</b></td><td>NRC event notice, reviewed by hand</td><td>Learned after the fact. Notice pages are often dated the <b>next day</b> (a 2023-01-05 12:42 trip sits on the Jan 6 page).</td></tr>
+<tr><td><b>Trip onset</b></td><td>NRC event notice, checked by an AI reviewer (ledger shows "Codex")</td><td>Learned after the fact. Notice pages are often dated the <b>next day</b> (a 2023-01-05 12:42 trip sits on the Jan 6 page).</td></tr>
 <tr><td><b>Real-time price</b></td><td>PJM hourly price, node 1 (whole region)</td><td>Can be revised later. A "settled prices" check barely changes 2023 (−3.58 vs −3.42).</td></tr>
 <tr><td><b>Day-ahead price</b></td><td>PJM hourly price, node 1</td><td>Exact posting times for past days are <b>unverified</b>, which blocks a true forecast test.</td></tr></table>
 <div class="box plain"><b class="t">Plain words</b>
@@ -142,7 +142,7 @@ img{max-width:100%;border:1px solid var(--line);border-radius:8px;background:#ff
 <dt><b>"Could the weather be hiding an effect?"</b></dt><dd>We compared to weeks with matching weather and load and split by load. Nothing changed. Only Elliott can't be separated, and it's a single event.</dd>
 <dt><b>"What is the placebo test?"</b></dt><dd>Same method, run on 210 random hours with no trip, to show what pure noise looks like. Real trips fall inside it.</dd>
 <dt><b>"Did you test an actual trading strategy?"</b></dt><dd>Only price response with entry delays, not profit and loss. Day-ahead positions can't be opened after a trip, so any real strategy would use real-time exposure.</dd>
-<dt><b>"Where does the data come from, and is it final?"</b></dt><dd>The team's committed, hand-reviewed panels (commit <code>44e02e5</code>, Dec 12, 2026). Confirm with the repo owner that it's final, then rerun <code>python research/signal_stats.py</code> if it changes.</dd></dl>
+<dt><b>"Where does the data come from, and is it final?"</b></dt><dd>The team's committed panels, built from a trip ledger reviewed by an AI assistant ("Codex"), with no recorded human sign-off (commit <code>44e02e5</code>, Dec 12, 2026). Confirm with the repo owner that it's final, then rerun <code>python research/signal_stats.py</code> if it changes.</dd></dl>
 
 <h2>Reproduce</h2>
 <pre><code>python research/signal_stats.py     # tests, placebo, power, figures

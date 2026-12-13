@@ -2,7 +2,7 @@
 
 **Answer: no, not as a standalone signal.** After an unplanned reactor trip, the PJM real-time minus day-ahead price spread behaves like it does after a random hour, whether you act instantly or with a delay of up to 12 hours.
 
-*Individual analysis. Data provenance: every number is computed from the team's published, hand-reviewed trip estimates and hourly panels (repo commit `44e02e5`, 2026-12-12). I did not re-download anything.*
+*Individual analysis. Data provenance: every number is computed from the team's published trip estimates (each trip checked against its official NRC notice by an AI reviewer, recorded as "Codex" in the ledger; no human sign-off is recorded) and hourly panels (repo commit `44e02e5`, 2026-12-12). I did not re-download anything.*
 
 ---
 
@@ -24,7 +24,7 @@ A trade can only use information that was public at the time. Three clocks are i
 
 | Clock | Source | Used here | Caveat |
 | --- | --- | --- | --- |
-| **Trip onset** | NRC event notice, reviewed by hand | Yes, to place the event | Learned after the fact. The notice page is often dated the **next day** (e.g. a 2023-01-05 12:42 trip sits on the Jan 6 notice page), so public timing may be later than onset. |
+| **Trip onset** | NRC event notice, checked by an AI reviewer (ledger shows "Codex") | Yes, to place the event | Learned after the fact. The notice page is often dated the **next day** (e.g. a 2023-01-05 12:42 trip sits on the Jan 6 notice page), so public timing may be later than onset. |
 | **Real-time price** | PJM hourly LMP, node 1 (PJM-RTO) | Yes | Revisable. A settled-price check on 2023 changes nothing material (mean −3.58 vs −3.42). |
 | **Day-ahead price** | PJM hourly LMP, node 1 | Yes | Posting times are **not verified** for historical days, so a true forecast test is blocked. |
 
