@@ -201,7 +201,9 @@ def study(development: Path, evaluation: Path, period: str, output: Path, config
             raise ValueError("The development build differs from the frozen input")
     panel = _read_panel(evaluation)
     ledger = pd.read_csv(evaluation / "events.csv", dtype={"event_id": str})
-    for column in ("onset_utc", "post_start_utc"):
+    for column in ("onset_utc", "notification_utc", "window_time_utc", "post_start_utc"):
+        if column not in ledger:
+            ledger[column] = pd.NaT
         ledger[column] = pd.to_datetime(ledger[column], utc=True, format="mixed")
     benchmark = oracle_benchmark(_read_panel(development), panel, config)
     report = {

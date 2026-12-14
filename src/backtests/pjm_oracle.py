@@ -17,6 +17,12 @@ def label_windows(panel: pd.DataFrame, ledger: pd.DataFrame, config: dict) -> tu
     panel, ledger = panel.copy(), ledger.copy()
     study = config["study"]
     pre, post = study["pre_hours"], study["post_hours"]
+    time_mode = study.get("event_window_time", "event")
+    time_column = {"event": "onset_utc", "notification": "notification_utc"}.get(time_mode)
+    if time_column is None:
+        raise ValueError("study.event_window_time must be 'event' or 'notification'")
+    if time_column not in ledger:
+        raise ValueError(f"Event ledger is missing {time_column} required by the configured window mode")
     blocked_days = set()
     event_days = set()
     for row in ledger.itertuples():
@@ -33,16 +39,19 @@ def label_windows(panel: pd.DataFrame, ledger: pd.DataFrame, config: dict) -> tu
                                & panel.da_lmp.notna() & panel.rt_lmp.notna())
     ledger["analysis_exclusion"] = ledger["exclusion"]
     ledger["post_start_utc"] = pd.Series(pd.NaT, index=ledger.index, dtype="datetime64[ns, UTC]")
+    ledger["window_time_utc"] = ledger[time_column]
 
-    qualified = ledger.loc[ledger.eligible.eq(True)].sort_values("onset_utc")
+    missing_time = ledger.eligible.eq(True) & ledger["window_time_utc"].isna()
+    ledger.loc[missing_time, "analysis_exclusion"] = f"{time_column}_missing"
+    qualified = ledger.loc[ledger.eligible.eq(True) & ledger["window_time_utc"].notna()].sort_values("window_time_utc")
     for index, row in qualified.iterrows():
-        onset = row.onset_utc
+        onset = row.window_time_utc
         pre_times = pd.date_range(end=onset.floor("h") - pd.Timedelta(hours=1), periods=pre, freq="h")
         post_times = pd.date_range(start=onset.ceil("h"), periods=post, freq="h")
         times = pre_times.append(post_times)
         seen = panel.index.intersection(times)
         isolated = not ((qualified.index != index) & (
-            (qualified.onset_utc - onset).abs() <= pd.Timedelta(hours=pre + post))).any()
+            (qualified.window_time_utc - onset).abs() <= pd.Timedelta(hours=pre + post))).any()
         if not isolated:
             reason = "overlapping_trip"
         elif len(seen) != len(times) or panel.loc[seen, "split"].nunique() != 1:
@@ -158,7 +167,7 @@ def _windows(panel: pd.DataFrame, ledger: pd.DataFrame, config: dict, *, realize
     windows = {}
     used_controls = set()
     for event in ledger[ledger.post_start_utc.notna()].sort_values("post_start_utc").itertuples():
-        onset, post_start = event.onset_utc, event.post_start_utc
+        onset, post_start = event.window_time_utc, event.post_start_utc
         post_end = post_start + after
         pre_end = onset.floor("h") - pd.Timedelta(hours=1)
         pre_start = onset.floor("h") - before

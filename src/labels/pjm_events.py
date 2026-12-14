@@ -7,6 +7,7 @@ from io import BytesIO
 from pathlib import Path
 import re
 from zipfile import ZipFile
+from zoneinfo import ZoneInfo
 
 from bs4 import BeautifulSoup
 import pandas as pd
@@ -160,6 +161,24 @@ def notification_numbers(raw: bytes) -> set[str]:
     return set(re.findall(r"Event\s+Number\s*:\s*(\d+)", page, re.I))
 
 
+def notice_timestamps(raw: bytes) -> dict[str, pd.Timestamp]:
+    """Extract each notice's NRC notification timestamp as timezone-aware UTC."""
+    text = " ".join(BeautifulSoup(raw, "html.parser").get_text(" ", strip=True).split())
+    blocks = re.split(r"\b(?:Power Reactor|Agreement State|Part 21) Event Number\s*:\s*(\d+)\b", text, flags=re.I)
+    zones = {"ET": "America/New_York", "EST": "America/New_York", "EDT": "America/New_York",
+             "CT": "America/Chicago", "CST": "America/Chicago", "CDT": "America/Chicago",
+             "MT": "America/Denver", "MST": "America/Denver", "MDT": "America/Denver",
+             "PT": "America/Los_Angeles", "PST": "America/Los_Angeles", "PDT": "America/Los_Angeles"}
+    result = {}
+    for number, body in zip(blocks[1::2], blocks[2::2]):
+        day = re.search(r"\bNotification Date\s*:\s*(\d{1,2}/\d{1,2}/\d{4})", body, re.I)
+        clock = re.search(r"\bNotification Time\s*:\s*(\d{1,2}:\d{2})\s*\[([A-Z]{2,4})\]", body, re.I)
+        if day and clock and clock[2].upper() in zones:
+            local = pd.Timestamp(f"{day[1]} {clock[1]}").tz_localize(ZoneInfo(zones[clock[2].upper()]))
+            result[number] = local.tz_convert("UTC")
+    return result
+
+
 def _status_index(root: Path, sources: list[dict]) -> pd.DataFrame:
     rows = []
     for source in sources:
@@ -170,10 +189,12 @@ def _status_index(root: Path, sources: list[dict]) -> pd.DataFrame:
 
 
 def _classification(candidate: dict, review: dict, mapping: pd.DataFrame, generators: pd.DataFrame,
-                    statuses: pd.DataFrame, notices: dict, min_power: int) -> dict:
+                    statuses: pd.DataFrame, notices: dict, min_power: int,
+                    notice_times: dict | None = None) -> dict:
+    notice_times = notice_times or {}
     row = {**candidate, **{field: review.get(field, "") for field in REVIEW_FIELDS if field != "event_id"}}
     row.update(eligible=False, exclusion="", scope="unknown", capacity_mw=None, estimated_lost_mw=None,
-               onset_utc=pd.NaT, status_corroborated=False, status_source_ids="")
+               onset_utc=pd.NaT, notification_utc=pd.NaT, status_corroborated=False, status_source_ids="")
     when = candidate["event_date"]
     docket = candidate["docket"] or review.get("docket", "")
     row["docket"] = docket.zfill(8) if docket else ""
@@ -231,6 +252,7 @@ def _classification(candidate: dict, review: dict, mapping: pd.DataFrame, genera
         elif row["scope"] != "pjm":
             row["exclusion"] = "pjm_mapping_unverified"
         else:
+            row["notification_utc"] = notice_times.get(row["notice_source_id"], {}).get(candidate["notification_number"], pd.NaT)
             row["eligible"] = True
             if row["capacity_mw"] is not None:
                 row["estimated_lost_mw"] = row["capacity_mw"] * float(power) / 100
@@ -276,13 +298,16 @@ def build_ledger(root: Path, by_kind: dict, config: dict, start: date, end: date
                   pd.DataFrame(columns=["year", "plant_code", "generator_id"]))
     statuses = _status_index(root, by_kind.get("nrc_status", []))
     notices = {}
+    notice_times = {}
     for source in by_kind.get("nrc_notice", []):
         raw = (root / source["path"]).read_bytes()
         notices[source["id"]] = notification_numbers(raw)
+        notice_times[source["id"]] = notice_timestamps(raw)
     return pd.DataFrame.from_records([
         _classification(row, reviews.loc[row["event_id"]].to_dict() if row["event_id"] in reviews.index else {},
-                        mapping, generators, statuses, notices, config["study"]["min_initial_power_pct"])
+                        mapping, generators, statuses, notices, config["study"]["min_initial_power_pct"],
+                        notice_times)
         for row in queue.to_dict("records")
     ], columns=[*queue.columns, *[c for c in REVIEW_FIELDS if c != "event_id"], "eligible", "exclusion",
-                "scope", "capacity_mw", "estimated_lost_mw", "onset_utc", "status_corroborated",
+                "scope", "capacity_mw", "estimated_lost_mw", "onset_utc", "notification_utc", "status_corroborated",
                 "status_source_ids", "eia_source_id"])

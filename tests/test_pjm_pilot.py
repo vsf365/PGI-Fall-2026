@@ -11,7 +11,7 @@ from requests import Response
 from src.backtests.pjm_oracle import label_windows, oracle_benchmark, price_response
 from src.ingest import pjm
 from src.ingest.pilot import fetch, load_manifest, market_chunks, missing_notice_pages, pin
-from src.labels.pjm_events import _classification, notice_candidates
+from src.labels.pjm_events import _classification, notice_candidates, notice_timestamps
 from src.normalize.market import normalize_lmps
 from src.normalize.pjm_panel import available_at_cutoff, hourly_panel
 from src.pjm_pilot import DEFAULT_CONFIG, build
@@ -143,6 +143,13 @@ def test_supplement_detects_missing_archive_pages_and_queues_possible_trip(tmp_p
     assert candidate["candidate_source_id"] == notice["id"] and candidate["docket"] == ""
 
 
+def test_notice_parser_extracts_local_notification_timestamp_as_utc():
+    raw = b"""<div>Power Reactor Event Number: 53443 Facility: BRAIDWOOD
+    Notification Date: 06/04/2018 Notification Time: 14:00 [ET]
+    Event Date: 06/04/2018 Event Time: 09:20 [CDT]</div>"""
+    assert notice_timestamps(raw)["53443"] == pd.Timestamp("2018-06-04T18:00:00Z")
+
+
 def test_mixed_prices_use_feed_and_row_specific_values():
     record = {"datetime_beginning_utc": "2023-01-05T12:00:00", "pnode_id": 1}
     prices = normalize_lmps(raw_records=[
@@ -253,6 +260,25 @@ def test_only_six_complete_hours_see_the_oracle(tmp_path, config):
     labeled, excluded = label_windows(panel, ledger, config)
     assert labeled.oracle_event.sum() == 0
     assert excluded.analysis_exclusion.iloc[0] == "day_ahead_availability_not_before_trip"
+
+
+def test_notification_toggle_moves_pilot_window_to_notification_time(tmp_path, config):
+    panel = hourly_panel(tmp_path, {}, config, date(2023, 1, 5), date(2023, 1, 6))
+    panel["da_lmp"] = 25
+    panel["rt_lmp"] = 35
+    panel["event_review_complete"] = True
+    panel["da_available_at"] = pd.Timestamp("2023-01-05T10:00:00Z")
+    onset = pd.Timestamp("2023-01-05T17:42:00Z")
+    notice = pd.Timestamp("2023-01-05T21:00:00Z")
+    ledger = pd.DataFrame([{"event_id": "2023:1", "event_date": date(2023, 1, 5), "eligible": True,
+                            "exclusion": "", "onset_utc": onset, "notification_utc": notice}])
+    event_panel, event_ledger = label_windows(panel, ledger, config)
+    assert event_ledger.loc[0, "window_time_utc"] == onset
+    assert event_panel.loc[event_panel.event_window.eq("2023:1")].index[0] == pd.Timestamp("2023-01-05T18:00:00Z")
+    config["study"]["event_window_time"] = "notification"
+    notice_panel, notice_ledger = label_windows(panel, ledger, config)
+    assert notice_ledger.loc[0, "window_time_utc"] == notice
+    assert notice_panel.loc[notice_panel.event_window.eq("2023:1")].index[0] == pd.Timestamp("2023-01-05T21:00:00Z")
 
 
 def test_pinned_replay_and_holdout_guard(tmp_path, config):

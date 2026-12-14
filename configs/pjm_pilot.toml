@@ -6,6 +6,8 @@ node_type = "ZONE"
 load_area = "RTO"
 pre_hours = 6
 post_hours = 6
+# Timestamp used to anchor event windows: "event" or "notification".
+event_window_time = "notification"
 min_initial_power_pct = 90
 min_weather_stations = 2
 min_holdout_events = 10

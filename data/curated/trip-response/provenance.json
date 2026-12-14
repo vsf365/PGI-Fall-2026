@@ -1,0 +1,8 @@
+{
+  "config_sha256": "9f2835003b4c90c8d475435c64cbc0310f31e81246a59b8ecc9eca857b61b2ed",
+  "reviewed_trips_sha256": "5100a082fb836b259f2abf7f2b4783813b22dbc31631374bf64448a94143e6eb",
+  "source_manifest_sha256": {
+    "development": "ee252f7d4e60453be666a1397f819c3b3d8e66e7481a4fa2069544a483fcb78d",
+    "validation": "535e4ee21c8429b04000523e85e422ed33c07b36eb2392cb7e897a155ad8167f"
+  }
+}

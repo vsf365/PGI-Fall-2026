@@ -1,0 +1,982 @@
+{
+  "development": {
+    "archive": {
+      "events": [
+        {
+          "adjusted_rt": 4.879791166666667,
+          "adjusted_spread": 21.49073535714286,
+          "control_week_offsets": [
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event": "2018:20",
+          "rt_change": 12.624888666666667,
+          "spread_change": 3.152669666666668,
+          "weather_load_spread": 5.794683166666669,
+          "weather_load_weeks": [
+            -2,
+            1
+          ]
+        },
+        {
+          "adjusted_rt": 7.476320690476187,
+          "adjusted_spread": 7.757720238095237,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -1,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event": "2018:29",
+          "rt_change": -0.033725000000004,
+          "spread_change": 5.577974499999998,
+          "weather_load_spread": 13.842333916666666,
+          "weather_load_weeks": [
+            1,
+            -1
+          ]
+        },
+        {
+          "adjusted_rt": 6.057655722222233,
+          "adjusted_spread": 2.5096720833333315,
+          "control_week_offsets": [
+            -3,
+            -1,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event": "2018:32",
+          "rt_change": -12.143375166666658,
+          "spread_change": 7.755860166666665,
+          "weather_load_spread": -3.2750537500000014,
+          "weather_load_weeks": [
+            2,
+            1
+          ]
+        },
+        {
+          "adjusted_rt": 4.4345485624999945,
+          "adjusted_spread": 3.0562136875000014,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event": "2018:33",
+          "rt_change": 13.237567666666664,
+          "spread_change": 3.4571495000000017,
+          "weather_load_spread": 6.424023333333336,
+          "weather_load_weeks": [
+            -1,
+            -3
+          ]
+        },
+        {
+          "adjusted_rt": -8.657840270833338,
+          "adjusted_spread": -48.23077847916666,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event": "2019:3",
+          "rt_change": -0.5073996666666716,
+          "spread_change": -47.860993833333325,
+          "weather_load_spread": -51.32828208333333,
+          "weather_load_weeks": [
+            -3,
+            2
+          ]
+        },
+        {
+          "adjusted_rt": 1.806636604166668,
+          "adjusted_spread": 5.300654791666666,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event": "2019:22",
+          "rt_change": 9.141522833333337,
+          "spread_change": 2.638851166666667,
+          "weather_load_spread": 7.781843333333334,
+          "weather_load_weeks": [
+            2,
+            -1
+          ]
+        },
+        {
+          "adjusted_rt": -7.632121666666663,
+          "adjusted_spread": -11.094750916666666,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            3
+          ],
+          "event": "2019:34",
+          "rt_change": -21.992690999999997,
+          "spread_change": -5.816251166666666,
+          "weather_load_spread": -10.895305666666665,
+          "weather_load_weeks": [
+            -2,
+            3
+          ]
+        },
+        {
+          "adjusted_rt": -9.403948055555563,
+          "adjusted_spread": -6.123187777777781,
+          "control_week_offsets": [
+            -1,
+            1,
+            3
+          ],
+          "event": "2019:40",
+          "rt_change": 3.0171398333333332,
+          "spread_change": -0.4673078333333347,
+          "weather_load_spread": -9.726423916666668,
+          "weather_load_weeks": [
+            1,
+            3
+          ]
+        },
+        {
+          "adjusted_rt": 0.4738002222222204,
+          "adjusted_spread": 2.330580250000002,
+          "control_week_offsets": [
+            -3,
+            -1,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event": "2019:44",
+          "rt_change": 2.6565443333333327,
+          "spread_change": -0.7641423333333321,
+          "weather_load_spread": 1.1657156666666686,
+          "weather_load_weeks": [
+            1,
+            -1
+          ]
+        },
+        {
+          "adjusted_rt": 2.7175366904761855,
+          "adjusted_spread": -6.178106714285717,
+          "control_week_offsets": [
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event": "2019:46",
+          "rt_change": 10.850074333333328,
+          "spread_change": -6.978438833333336,
+          "weather_load_spread": -3.38164391666667,
+          "weather_load_weeks": [
+            -1,
+            -2
+          ]
+        },
+        {
+          "adjusted_rt": -2.9637094583333305,
+          "adjusted_spread": -1.5891991666666672,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event": "2020:35",
+          "rt_change": -6.838129833333332,
+          "spread_change": -1.3243430000000003,
+          "weather_load_spread": 1.505204333333333,
+          "weather_load_weeks": [
+            1,
+            3
+          ]
+        },
+        {
+          "adjusted_rt": -30.302399333333334,
+          "adjusted_spread": -28.28608347222222,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2
+          ],
+          "event": "2020:38",
+          "rt_change": -25.88754516666667,
+          "spread_change": -28.898997666666663,
+          "weather_load_spread": -28.477469916666664,
+          "weather_load_weeks": [
+            -2,
+            -4
+          ]
+        },
+        {
+          "adjusted_rt": 3.633663233333335,
+          "adjusted_spread": 2.212555066666667,
+          "control_week_offsets": [
+            -1,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event": "2020:43",
+          "rt_change": 8.907009000000002,
+          "spread_change": -0.39112366666666687,
+          "weather_load_spread": -1.1893447499999992,
+          "weather_load_weeks": [
+            -1,
+            2
+          ]
+        },
+        {
+          "adjusted_rt": -2.493516187499998,
+          "adjusted_spread": -3.1343574583333336,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event": "2021:16",
+          "rt_change": -4.776204666666665,
+          "spread_change": -2.8787175,
+          "weather_load_spread": -3.361380250000001,
+          "weather_load_weeks": [
+            -2,
+            1
+          ]
+        },
+        {
+          "adjusted_rt": 11.521886194444443,
+          "adjusted_spread": 4.546557888888887,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            3
+          ],
+          "event": "2021:17",
+          "rt_change": -1.595891833333333,
+          "spread_change": 3.4536878333333316,
+          "weather_load_spread": 9.499333166666664,
+          "weather_load_weeks": [
+            -3,
+            -1
+          ]
+        },
+        {
+          "adjusted_rt": 7.9440290000000005,
+          "adjusted_spread": 4.681369642857141,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            3,
+            4
+          ],
+          "event": "2021:18",
+          "rt_change": -6.546602833333335,
+          "spread_change": 6.661753666666665,
+          "weather_load_spread": 0.10943791666666502,
+          "weather_load_weeks": [
+            -1,
+            -4
+          ]
+        },
+        {
+          "adjusted_rt": 4.713337500000009,
+          "adjusted_spread": -5.636075694444446,
+          "control_week_offsets": [
+            -3,
+            -1,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event": "2021:19",
+          "rt_change": -15.533523666666657,
+          "spread_change": 6.935932666666665,
+          "weather_load_spread": -2.5980095000000007,
+          "weather_load_weeks": [
+            2,
+            4
+          ]
+        },
+        {
+          "adjusted_rt": 11.94142611904762,
+          "adjusted_spread": 2.141509952380951,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            -1,
+            2,
+            3,
+            4
+          ],
+          "event": "2021:23",
+          "rt_change": 32.85267483333333,
+          "spread_change": 7.472830333333333,
+          "weather_load_spread": 11.565948333333333,
+          "weather_load_weeks": [
+            -2,
+            -1
+          ]
+        },
+        {
+          "adjusted_rt": -4.759466805555544,
+          "adjusted_spread": -3.294079611111112,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            1,
+            2,
+            3
+          ],
+          "event": "2021:24",
+          "rt_change": -3.2291959999999875,
+          "spread_change": 2.614039833333333,
+          "weather_load_spread": -6.3554450833333345,
+          "weather_load_weeks": [
+            -2,
+            -3
+          ]
+        },
+        {
+          "adjusted_rt": 4.317154309523815,
+          "adjusted_spread": 6.574005428571433,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3
+          ],
+          "event": "2021:26",
+          "rt_change": 14.756037000000006,
+          "spread_change": 3.9975643333333366,
+          "weather_load_spread": 9.819699583333335,
+          "weather_load_weeks": [
+            -1,
+            2
+          ]
+        },
+        {
+          "adjusted_rt": 22.990233999999997,
+          "adjusted_spread": 30.511234208333327,
+          "control_week_offsets": [
+            -1,
+            2,
+            3,
+            4
+          ],
+          "event": "2021:28",
+          "rt_change": 8.170087499999994,
+          "spread_change": 17.588078999999997,
+          "weather_load_spread": 26.89438991666666,
+          "weather_load_weeks": [
+            2,
+            -1
+          ]
+        },
+        {
+          "adjusted_rt": 11.477198416666672,
+          "adjusted_spread": 15.958126166666668,
+          "control_week_offsets": [
+            -1,
+            1,
+            3,
+            4
+          ],
+          "event": "2021:30",
+          "rt_change": 19.63074016666667,
+          "spread_change": 13.543851666666669,
+          "weather_load_spread": 19.813443416666665,
+          "weather_load_weeks": [
+            -1,
+            4
+          ]
+        },
+        {
+          "adjusted_rt": -14.244368699999994,
+          "adjusted_spread": -5.327351366666665,
+          "control_week_offsets": [
+            -2,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event": "2021:31",
+          "rt_change": -1.5101443333333293,
+          "spread_change": -2.7303753333333325,
+          "weather_load_spread": -4.803702416666665,
+          "weather_load_weeks": [
+            -2,
+            1
+          ]
+        },
+        {
+          "adjusted_rt": -9.536932479166662,
+          "adjusted_spread": -6.736143624999998,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event": "2022:1",
+          "rt_change": 5.519802833333337,
+          "spread_change": -3.229171666666666,
+          "weather_load_spread": -32.80235449999999,
+          "weather_load_weeks": [
+            3,
+            4
+          ]
+        },
+        {
+          "adjusted_rt": -3.2773158749999958,
+          "adjusted_spread": -6.649783333333332,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event": "2022:8",
+          "rt_change": 7.234200333333334,
+          "spread_change": 0.4403568333333352,
+          "weather_load_spread": 5.0501037500000034,
+          "weather_load_weeks": [
+            -2,
+            3
+          ]
+        },
+        {
+          "adjusted_rt": 4.518774194444465,
+          "adjusted_spread": 11.948650750000006,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            -1,
+            2,
+            3
+          ],
+          "event": "2022:12",
+          "rt_change": -25.86624999999998,
+          "spread_change": 2.570036833333339,
+          "weather_load_spread": -7.371140666666661,
+          "weather_load_weeks": [
+            3,
+            -3
+          ]
+        },
+        {
+          "adjusted_rt": 19.68469025000001,
+          "adjusted_spread": -53.17947677777778,
+          "control_week_offsets": [
+            -4,
+            -2,
+            -1,
+            1,
+            2,
+            3
+          ],
+          "event": "2022:15",
+          "rt_change": 83.31279050000002,
+          "spread_change": -52.43920116666667,
+          "weather_load_spread": -34.56281541666667,
+          "weather_load_weeks": [
+            -2,
+            3
+          ]
+        },
+        {
+          "adjusted_rt": -28.048541190476183,
+          "adjusted_spread": -11.607853857142857,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            -1,
+            2,
+            3,
+            4
+          ],
+          "event": "2022:19",
+          "rt_change": 0.5817176666666697,
+          "spread_change": -4.183784333333334,
+          "weather_load_spread": -30.927045333333332,
+          "weather_load_weeks": [
+            -3,
+            -1
+          ]
+        },
+        {
+          "adjusted_rt": 27.69511378571429,
+          "adjusted_spread": 15.842914547619054,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3
+          ],
+          "event": "2022:25",
+          "rt_change": 64.46444683333334,
+          "spread_change": 25.706563000000006,
+          "weather_load_spread": 9.703428166666672,
+          "weather_load_weeks": [
+            -3,
+            1
+          ]
+        },
+        {
+          "adjusted_rt": -11.771851595238093,
+          "adjusted_spread": 0.7773766190476206,
+          "control_week_offsets": [
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event": "2022:29",
+          "rt_change": 18.63688816666667,
+          "spread_change": 1.1620131666666673,
+          "weather_load_spread": -0.8932023333333323,
+          "weather_load_weeks": [
+            4,
+            3
+          ]
+        },
+        {
+          "adjusted_rt": -7.8655112916666585,
+          "adjusted_spread": -0.0050558750000027075,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            -1
+          ],
+          "event": "2022:32",
+          "rt_change": -5.181357999999996,
+          "spread_change": -3.7934946666666693,
+          "weather_load_spread": -0.8219020833333368,
+          "weather_load_weeks": [
+            -4,
+            -1
+          ]
+        },
+        {
+          "adjusted_rt": -890.6426814666668,
+          "adjusted_spread": -885.0474571333336,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            -1,
+            1
+          ],
+          "event": "2022:37",
+          "rt_change": -883.5010253333335,
+          "spread_change": -885.240592666667,
+          "weather_load_spread": -886.664972416667,
+          "weather_load_weeks": [
+            -1,
+            -2
+          ]
+        }
+      ],
+      "exclusions": {
+        "2018:15": "near another excluded candidate",
+        "2022:13": "near another excluded candidate"
+      },
+      "measured": 32,
+      "qualified": 34,
+      "summary": {
+        "adjusted_rt": {
+          "leave_one_out_mean_range": [
+            -29.064887790316185,
+            0.5589120565348183
+          ],
+          "mean": -27.29113774106523,
+          "median": 2.2620866473214267,
+          "positive": 18
+        },
+        "adjusted_spread": {
+          "leave_one_out_mean_range": [
+            -31.451325767370722,
+            -1.9171744337685626
+          ],
+          "mean": -29.51499576812997,
+          "median": 0.38616037202380893,
+          "positive": 16
+        },
+        "weather_load_spread": {
+          "events": 32,
+          "mean": -30.952059562500008,
+          "median": -1.0412735416666656
+        }
+      }
+    },
+    "event_window_time": "notification"
+  },
+  "validation": {
+    "archive": {
+      "events": [
+        {
+          "adjusted_rt": -0.49849545833333053,
+          "adjusted_spread": -7.877816833333333,
+          "control_week_offsets": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "event": "2023:1",
+          "rt_change": 0.9886503333333394,
+          "spread_change": -7.125547833333334,
+          "weather_load_spread": -7.607213166666667,
+          "weather_load_weeks": [
+            1,
+            2
+          ]
+        },
+        {
+          "adjusted_rt": 1.7509316250000064,
+          "adjusted_spread": 0.7115823958333345,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event": "2023:24",
+          "rt_change": 4.492126500000005,
+          "spread_change": 0.023613833333334,
+          "weather_load_spread": 0.480828583333334,
+          "weather_load_weeks": [
+            1,
+            -3
+          ]
+        },
+        {
+          "adjusted_rt": -3.7005067708333392,
+          "adjusted_spread": 1.973051750000002,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event": "2023:25",
+          "rt_change": 11.985742166666665,
+          "spread_change": -3.6844809999999986,
+          "weather_load_spread": -0.8336798333333317,
+          "weather_load_weeks": [
+            -1,
+            1
+          ]
+        },
+        {
+          "adjusted_rt": -42.937961888888886,
+          "adjusted_spread": -35.151102277777774,
+          "control_week_offsets": [
+            2,
+            3,
+            4
+          ],
+          "event": "2023:36",
+          "rt_change": -48.36160483333333,
+          "spread_change": -40.35553349999999,
+          "weather_load_spread": -37.48329933333333,
+          "weather_load_weeks": [
+            2,
+            4
+          ]
+        },
+        {
+          "adjusted_rt": 2.746172777777776,
+          "adjusted_spread": -2.058382000000001,
+          "control_week_offsets": [
+            2,
+            3,
+            4
+          ],
+          "event": "2023:37",
+          "rt_change": 9.302701499999998,
+          "spread_change": -3.098707000000002,
+          "weather_load_spread": -6.214319416666667,
+          "weather_load_weeks": [
+            2,
+            3
+          ]
+        },
+        {
+          "adjusted_rt": 2.9145071666666653,
+          "adjusted_spread": -2.723275055555553,
+          "control_week_offsets": [
+            1,
+            2,
+            3
+          ],
+          "event": "2023:39",
+          "rt_change": 5.706466166666669,
+          "spread_change": -9.504715666666666,
+          "weather_load_spread": -7.057528916666666,
+          "weather_load_weeks": [
+            1,
+            3
+          ]
+        }
+      ],
+      "exclusions": {},
+      "measured": 6,
+      "qualified": 6,
+      "summary": {
+        "adjusted_rt": {
+          "leave_one_out_mean_range": [
+            -8.527971943055556,
+            0.6425218680555546
+          ],
+          "mean": -6.620892091435185,
+          "median": 0.626218083333338,
+          "positive": 3
+        },
+        "adjusted_spread": {
+          "leave_one_out_mean_range": [
+            -9.419798754166667,
+            -1.994967948611111
+          ],
+          "mean": -7.520990336805554,
+          "median": -2.390828527777777,
+          "positive": 2
+        },
+        "weather_load_spread": {
+          "events": 6,
+          "mean": -9.785868680555554,
+          "median": -6.635924166666666
+        }
+      }
+    },
+    "event_window_time": "notification",
+    "settled": {
+      "events": [
+        {
+          "adjusted_rt": -0.49920095833332834,
+          "adjusted_spread": -7.877572333333332,
+          "control_week_offsets": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "event": "2023:1",
+          "rt_change": 0.9891405000000049,
+          "spread_change": -7.163987333333331,
+          "weather_load_spread": -7.332507833333332,
+          "weather_load_weeks": [
+            1,
+            2
+          ]
+        },
+        {
+          "adjusted_rt": 1.7488374791666756,
+          "adjusted_spread": 1.2547860833333315,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event": "2023:24",
+          "rt_change": 4.481910166666676,
+          "spread_change": 0.6369619999999987,
+          "weather_load_spread": 0.701710416666665,
+          "weather_load_weeks": [
+            1,
+            -3
+          ]
+        },
+        {
+          "adjusted_rt": -3.702255020833338,
+          "adjusted_spread": 1.7663113333333327,
+          "control_week_offsets": [
+            -4,
+            -3,
+            -2,
+            -1,
+            1,
+            2,
+            3,
+            4
+          ],
+          "event": "2023:25",
+          "rt_change": 11.983317166666659,
+          "spread_change": -1.6937176666666678,
+          "weather_load_spread": 0.16531358333333235,
+          "weather_load_weeks": [
+            -1,
+            1
+          ]
+        },
+        {
+          "adjusted_rt": -43.17120449999999,
+          "adjusted_spread": -32.50859033333333,
+          "control_week_offsets": [
+            2,
+            3,
+            4
+          ],
+          "event": "2023:36",
+          "rt_change": -48.59321349999999,
+          "spread_change": -36.426623,
+          "weather_load_spread": -33.18273308333333,
+          "weather_load_weeks": [
+            2,
+            4
+          ]
+        },
+        {
+          "adjusted_rt": 2.7492838888888897,
+          "adjusted_spread": -3.7890477222222216,
+          "control_week_offsets": [
+            2,
+            3,
+            4
+          ],
+          "event": "2023:37",
+          "rt_change": 9.302243333333333,
+          "spread_change": -2.4560811666666655,
+          "weather_load_spread": -6.681594833333333,
+          "weather_load_weeks": [
+            2,
+            3
+          ]
+        },
+        {
+          "adjusted_rt": 2.9182637222222247,
+          "adjusted_spread": -0.00850772222222318,
+          "control_week_offsets": [
+            1,
+            2,
+            3
+          ],
+          "event": "2023:39",
+          "rt_change": 5.708000833333333,
+          "spread_change": -6.303696833333333,
+          "weather_load_spread": -4.663972666666668,
+          "weather_load_weeks": [
+            1,
+            3
+          ]
+        }
+      ],
+      "exclusions": {},
+      "measured": 6,
+      "qualified": 6,
+      "summary": {
+        "adjusted_rt": {
+          "leave_one_out_mean_range": [
+            -8.574907822222219,
+            0.6429858222222237
+          ],
+          "mean": -6.659379231481478,
+          "median": 0.6248182604166737,
+          "positive": 3
+        },
+        "adjusted_spread": {
+          "leave_one_out_mean_range": [
+            -8.585786405555556,
+            -1.7308060722222223
+          ],
+          "mean": -6.860436782407407,
+          "median": -1.8987777222222224,
+          "positive": 2
+        },
+        "weather_load_spread": {
+          "events": 6,
+          "mean": -8.498964069444446,
+          "median": -5.672783750000001
+        }
+      }
+    }
+  }
+}

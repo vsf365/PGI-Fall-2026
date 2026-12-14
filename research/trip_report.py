@@ -10,6 +10,7 @@ STORM = "2022:37"
 
 
 def render(results):
+    window_time = results.get("development", {}).get("event_window_time", "event")
     dev = results["development"]["archive"]["events"]
     val = results["validation"]["archive"]["events"]
     settled = results["validation"]["settled"]["events"]
@@ -42,9 +43,9 @@ The 2023 mean stayed negative with settled prices, with weather and load matchin
 
 All changes are comparison-adjusted, in USD/MWh. On December 24, 2022 the adjusted spread widened by **${storm:.2f}/MWh**. PJM documented a maximum generation emergency that morning. This simultaneous grid stress complicates attribution to the trip. [PJM storm analysis, pp. 32 and 79](https://www.pjm.com/-/media/DotCom/library/reports-notices/special-reports/2023/20230717-winter-storm-elliott-event-analysis-and-recommendation-report.pdf)
 
-**How the test works.** NRC event notices establish trip onset. For each qualifying trip, subtract the mean in the six complete hours before onset from the mean in the six complete hours after onset, skipping any partial hour. Subtract the average change at the same local hours and weekday up to four weeks either side. The last column uses the two comparison weeks closest in pre-trip temperature, dew point and load. [Methods and event estimates](reports/pjm_trip_response.md)
+**How the test works.** Event windows are anchored to the NRC **{('physical event' if window_time == 'event' else 'notification')} time** selected in `configs/pjm_pilot.toml`. For each qualifying trip, subtract the mean in the six complete hours before that timestamp from the mean in the six complete hours after it, skipping any partial hour. Subtract the average change at the same local hours and weekday up to four weeks either side. The last column uses the two comparison weeks closest in pre-window temperature, dew point and load. Notification-time mode requires a reviewed notification timestamp for every included event; it does not substitute event time when notification time is missing. [Methods and event estimates](reports/pjm_trip_response.md)
 
-**What would qualify as a signal?** At the forecast cutoff, compare a baseline using calendar and available market data with the same model plus outage information. Measure the change in spread forecast error on unseen dates. The current study uses physical onset learned retrospectively and comparison weeks on both sides of each trip. It measures historical price response. Public notice availability, executable entry prices, costs and trading returns have yet to be tested. The 2024–2025 forecast test still needs verified day-ahead price posting times and versions. [Posting audit](reports/pjm_2023_posting_audit.md)
+**What would qualify as a signal?** At the forecast cutoff, compare a baseline using calendar and available market data with the same model plus outage information. Measure the change in spread forecast error on unseen dates. This study uses the selected {('physical onset' if window_time == 'event' else 'NRC notification time')} retrospectively and comparison weeks on both sides of each trip. It measures historical price response. Public notice availability beyond the recorded notification time, executable entry prices, costs and trading returns have yet to be tested. The 2024–2025 forecast test still needs verified day-ahead price posting times and versions. [Posting audit](reports/pjm_2023_posting_audit.md)
 
 **Reproduce.** From the repository root, run `python3 research/trip_report.py` to regenerate this file or add `--check` to verify it. The script recalculates the table from the committed individual trip estimates. [Event data](reports/pjm_trip_response.json) · [Hourly source rebuild](README.md#reproduce-the-signal-study)
 """

@@ -46,15 +46,27 @@ def pre_conditions(panel, hours):
 
 
 def measure(panel, ledger, prices):
-    qualified = ledger.loc[ledger.eligible].sort_values("onset_utc")
+    time_column = ledger.attrs.get("event_window_time", "event")
+    timestamp_column = {
+        "event": "event_time_utc",
+        "notification": "notification_time_utc",
+    }.get(time_column)
+    if timestamp_column is None:
+        raise ValueError("event_window_time must be 'event' or 'notification'")
+    if timestamp_column not in ledger:
+        raise ValueError(f"Ledger is missing {timestamp_column}")
+    eligible = ledger["eligible"].astype(bool)
+    qualified = ledger.loc[eligible & ledger[timestamp_column].notna()].sort_values(timestamp_column)
+    qualified = qualified.copy()
+    qualified["window_time_utc"] = qualified[timestamp_column]
     relevant = ledger.loc[~ledger.exclusion.isin(["outside_pjm", "nrc_retracted", "not_a_trip"])]
     blocked_controls = event_days(relevant)
-    blocked_cases = event_days(relevant.loc[~relevant.eligible])
+    blocked_cases = event_days(relevant.loc[~eligible | ledger[timestamp_column].isna()])
     rows, skipped = [], {}
     for event in qualified.itertuples():
-        hours = window(event.onset_utc)
+        hours = window(event.window_time_utc)
         local = hours.tz_convert(ZONE)
-        nearby = (qualified.onset_utc - event.onset_utc).abs() <= pd.Timedelta(hours=12)
+        nearby = (qualified.window_time_utc - event.window_time_utc).abs() <= pd.Timedelta(hours=12)
         case = changes(panel, hours, prices)
         if nearby.sum() > 1:
             skipped[event.event_id] = "overlapping trips"
