@@ -1,0 +1,555 @@
+{
+  "design": {
+    "forecast_cutoff": "16:00 America/New_York on the day before each delivery date",
+    "oracle_window": "fraction of onset hour plus six complete post-trip hours",
+    "oracle_features": [
+      "trip onset indicator",
+      "estimated lost GW from EIA capacity and initial power percent"
+    ],
+    "training_period": "2018-2022",
+    "evaluation_period": "2023",
+    "archived_DA_publication_verified": false,
+    "exact_outage_size_and_duration_known": false
+  },
+  "provenance": {
+    "raw_input_manifest_sha256": {
+      "development": "a0203a79654396103045d37ba18ef209977b32487f329e522b118b2848203fd8",
+      "validation": "4ec08a26ae1893f9f90c67ff6a1888c0ea7b2dde8a7bfdc02ae1b4c9ff101c54"
+    },
+    "estimated_mw_events_sha256": {
+      "development": "476763482d7eaa4bb8faa01a6e66501fda1f77019f94abd43275793235cd071f",
+      "validation": "276ea1ee510cc58774f3aef06b4794912c9460a1df83571be1ad5da0ee753e5e"
+    },
+    "reviewed_trips_sha256": "5100a082fb836b259f2abf7f2b4783813b22dbc31631374bf64448a94143e6eb"
+  },
+  "models": [
+    {
+      "model": "calendar_only|all_train|trip_onset|rt_lmp",
+      "include_archived_da": false,
+      "exclude_elliott_from_training": false,
+      "oracle_feature": "trip_onset",
+      "target": "rt_lmp",
+      "train_hours": 43725,
+      "train_events": 34,
+      "evaluation_events": 6,
+      "oracle_coefficient_usd_per_mwh": 85.92828986556563,
+      "all_hours": {
+        "hours": 8759,
+        "baseline_mae": 14.280107150305954,
+        "oracle_mae": 14.324959558569574,
+        "mae_improvement": -0.044852408263622245
+      },
+      "event_and_post_hours": {
+        "hours": 42,
+        "baseline_mae": 15.28199357529813,
+        "oracle_mae": 89.26521361717326,
+        "mae_improvement": -73.98322004187514
+      },
+      "six_full_post_hours": {
+        "hours": 36,
+        "baseline_mae": 14.558215520039559,
+        "oracle_mae": 97.34780362725462,
+        "mae_improvement": -82.78958810721507
+      },
+      "event_improvement_ci95": [
+        -78.79931531056214,
+        -68.15269206713657
+      ]
+    },
+    {
+      "model": "calendar_only|all_train|trip_onset|archive_spread",
+      "include_archived_da": false,
+      "exclude_elliott_from_training": false,
+      "oracle_feature": "trip_onset",
+      "target": "archive_spread",
+      "train_hours": 43725,
+      "train_events": 34,
+      "evaluation_events": 6,
+      "oracle_coefficient_usd_per_mwh": 70.90822958578705,
+      "all_hours": {
+        "hours": 8759,
+        "baseline_mae": 8.01057573493355,
+        "oracle_mae": 8.170527817071674,
+        "mae_improvement": -0.15995208213812384
+      },
+      "event_and_post_hours": {
+        "hours": 42,
+        "baseline_mae": 8.5571894072849,
+        "oracle_mae": 63.72746808422074,
+        "mae_improvement": -55.17027867693582
+      },
+      "six_full_post_hours": {
+        "hours": 36,
+        "baseline_mae": 6.744700840308714,
+        "oracle_mae": 70.7855648939222,
+        "mae_improvement": -64.04086405361348
+      },
+      "event_improvement_ci95": [
+        -62.23805655771779,
+        -45.3892624086024
+      ]
+    },
+    {
+      "model": "calendar_only|all_train|estimated_GW|rt_lmp",
+      "include_archived_da": false,
+      "exclude_elliott_from_training": false,
+      "oracle_feature": "estimated_GW",
+      "target": "rt_lmp",
+      "train_hours": 43725,
+      "train_events": 34,
+      "evaluation_events": 6,
+      "oracle_coefficient_usd_per_mwh": 85.05964466961034,
+      "all_hours": {
+        "hours": 8759,
+        "baseline_mae": 14.280107150305954,
+        "oracle_mae": 14.322358018696088,
+        "mae_improvement": -0.04225086839013597
+      },
+      "event_and_post_hours": {
+        "hours": 42,
+        "baseline_mae": 15.28199357529813,
+        "oracle_mae": 91.7107633140851,
+        "mae_improvement": -76.42876973878697
+      },
+      "six_full_post_hours": {
+        "hours": 36,
+        "baseline_mae": 14.558215520039559,
+        "oracle_mae": 100.13889837761714,
+        "mae_improvement": -85.58068285757757
+      },
+      "event_improvement_ci95": [
+        -91.1746321336687,
+        -60.56862664892821
+      ]
+    },
+    {
+      "model": "calendar_only|all_train|estimated_GW|archive_spread",
+      "include_archived_da": false,
+      "exclude_elliott_from_training": false,
+      "oracle_feature": "estimated_GW",
+      "target": "archive_spread",
+      "train_hours": 43725,
+      "train_events": 34,
+      "evaluation_events": 6,
+      "oracle_coefficient_usd_per_mwh": 70.60084607880049,
+      "all_hours": {
+        "hours": 8759,
+        "baseline_mae": 8.01057573493355,
+        "oracle_mae": 8.179950830733354,
+        "mae_improvement": -0.16937509579980448
+      },
+      "event_and_post_hours": {
+        "hours": 42,
+        "baseline_mae": 8.5571894072849,
+        "oracle_mae": 66.72041970506305,
+        "mae_improvement": -58.16323029777814
+      },
+      "six_full_post_hours": {
+        "hours": 36,
+        "baseline_mae": 6.744700840308714,
+        "oracle_mae": 73.51368622173749,
+        "mae_improvement": -66.76898538142876
+      },
+      "event_improvement_ci95": [
+        -71.87738255998056,
+        -42.42800552367212
+      ]
+    },
+    {
+      "model": "calendar_only|exclude_Elliott|trip_onset|rt_lmp",
+      "include_archived_da": false,
+      "exclude_elliott_from_training": true,
+      "oracle_feature": "trip_onset",
+      "target": "rt_lmp",
+      "train_hours": 43701,
+      "train_events": 33,
+      "evaluation_events": 6,
+      "oracle_coefficient_usd_per_mwh": 9.78430613796673,
+      "all_hours": {
+        "hours": 8759,
+        "baseline_mae": 13.780356270186278,
+        "oracle_mae": 13.78201893655408,
+        "mae_improvement": -0.0016626663678022701
+      },
+      "event_and_post_hours": {
+        "hours": 42,
+        "baseline_mae": 15.457569959810703,
+        "oracle_mae": 23.02537550197801,
+        "mae_improvement": -7.567805542167307
+      },
+      "six_full_post_hours": {
+        "hours": 36,
+        "baseline_mae": 14.7810707491213,
+        "oracle_mae": 23.823823359082528,
+        "mae_improvement": -9.042752609961225
+      },
+      "event_improvement_ci95": [
+        -8.717015572647112,
+        -6.200101716130046
+      ]
+    },
+    {
+      "model": "calendar_only|exclude_Elliott|trip_onset|archive_spread",
+      "include_archived_da": false,
+      "exclude_elliott_from_training": true,
+      "oracle_feature": "trip_onset",
+      "target": "archive_spread",
+      "train_hours": 43701,
+      "train_events": 33,
+      "evaluation_events": 6,
+      "oracle_coefficient_usd_per_mwh": 0.9796027249483379,
+      "all_hours": {
+        "hours": 8759,
+        "baseline_mae": 7.567915468292128,
+        "oracle_mae": 7.567499953829531,
+        "mae_improvement": 0.0004155144625964992
+      },
+      "event_and_post_hours": {
+        "hours": 42,
+        "baseline_mae": 8.683830583728756,
+        "oracle_mae": 8.906591870245371,
+        "mae_improvement": -0.2227612865166153
+      },
+      "six_full_post_hours": {
+        "hours": 36,
+        "baseline_mae": 6.9117495263880055,
+        "oracle_mae": 7.193027902144814,
+        "mae_improvement": -0.28127837575680803
+      },
+      "event_improvement_ci95": [
+        -0.6418159607387858,
+        0.27031867441489527
+      ]
+    },
+    {
+      "model": "calendar_only|exclude_Elliott|estimated_GW|rt_lmp",
+      "include_archived_da": false,
+      "exclude_elliott_from_training": true,
+      "oracle_feature": "estimated_GW",
+      "target": "rt_lmp",
+      "train_hours": 43701,
+      "train_events": 33,
+      "evaluation_events": 6,
+      "oracle_coefficient_usd_per_mwh": 8.19593729457172,
+      "all_hours": {
+        "hours": 8759,
+        "baseline_mae": 13.780356270186278,
+        "oracle_mae": 13.781853271449966,
+        "mae_improvement": -0.0014970012636877344
+      },
+      "event_and_post_hours": {
+        "hours": 42,
+        "baseline_mae": 15.457569959810703,
+        "oracle_mae": 22.157368189275523,
+        "mae_improvement": -6.699798229464816
+      },
+      "six_full_post_hours": {
+        "hours": 36,
+        "baseline_mae": 14.7810707491213,
+        "oracle_mae": 22.746672695692425,
+        "mae_improvement": -7.965601946571117
+      },
+      "event_improvement_ci95": [
+        -8.416288453860615,
+        -4.971931835712355
+      ]
+    },
+    {
+      "model": "calendar_only|exclude_Elliott|estimated_GW|archive_spread",
+      "include_archived_da": false,
+      "exclude_elliott_from_training": true,
+      "oracle_feature": "estimated_GW",
+      "target": "archive_spread",
+      "train_hours": 43701,
+      "train_events": 33,
+      "evaluation_events": 6,
+      "oracle_coefficient_usd_per_mwh": -0.004637430485832166,
+      "all_hours": {
+        "hours": 8759,
+        "baseline_mae": 7.567915468292128,
+        "oracle_mae": 7.5679198817436175,
+        "mae_improvement": -4.4134514903686035e-06
+      },
+      "event_and_post_hours": {
+        "hours": 42,
+        "baseline_mae": 8.683830583728756,
+        "oracle_mae": 8.683196909722826,
+        "mae_improvement": 0.000633674005931358
+      },
+      "six_full_post_hours": {
+        "hours": 36,
+        "baseline_mae": 6.9117495263880055,
+        "oracle_mae": 6.9109170439297545,
+        "mae_improvement": 0.0008324824582516574
+      },
+      "event_improvement_ci95": [
+        -0.002043532622747321,
+        0.0029514984031326647
+      ]
+    },
+    {
+      "model": "calendar+archived_DA|all_train|trip_onset|rt_lmp",
+      "include_archived_da": true,
+      "exclude_elliott_from_training": false,
+      "oracle_feature": "trip_onset",
+      "target": "rt_lmp",
+      "train_hours": 43725,
+      "train_events": 34,
+      "evaluation_events": 6,
+      "oracle_coefficient_usd_per_mwh": 69.16715291050153,
+      "all_hours": {
+        "hours": 8759,
+        "baseline_mae": 7.995445197976213,
+        "oracle_mae": 8.203707918029073,
+        "mae_improvement": -0.20826272005286
+      },
+      "event_and_post_hours": {
+        "hours": 42,
+        "baseline_mae": 8.817637795942492,
+        "oracle_mae": 60.983412739987045,
+        "mae_improvement": -52.16577494404458
+      },
+      "six_full_post_hours": {
+        "hours": 36,
+        "baseline_mae": 6.975038177419104,
+        "oracle_mae": 67.7065563253459,
+        "mae_improvement": -60.73151814792681
+      },
+      "event_improvement_ci95": [
+        -59.55589371848086,
+        -42.37197710744529
+      ]
+    },
+    {
+      "model": "calendar+archived_DA|all_train|trip_onset|archive_spread",
+      "include_archived_da": true,
+      "exclude_elliott_from_training": false,
+      "oracle_feature": "trip_onset",
+      "target": "archive_spread",
+      "train_hours": 43725,
+      "train_events": 34,
+      "evaluation_events": 6,
+      "oracle_coefficient_usd_per_mwh": 69.16715291050154,
+      "all_hours": {
+        "hours": 8759,
+        "baseline_mae": 7.99544519797621,
+        "oracle_mae": 8.20370791802907,
+        "mae_improvement": -0.20826272005285892
+      },
+      "event_and_post_hours": {
+        "hours": 42,
+        "baseline_mae": 8.817637795942488,
+        "oracle_mae": 60.983412739987045,
+        "mae_improvement": -52.165774944044564
+      },
+      "six_full_post_hours": {
+        "hours": 36,
+        "baseline_mae": 6.9750381774190995,
+        "oracle_mae": 67.70655632534589,
+        "mae_improvement": -60.7315181479268
+      },
+      "event_improvement_ci95": [
+        -59.55589371848086,
+        -42.37197710744529
+      ]
+    },
+    {
+      "model": "calendar+archived_DA|all_train|estimated_GW|rt_lmp",
+      "include_archived_da": true,
+      "exclude_elliott_from_training": false,
+      "oracle_feature": "estimated_GW",
+      "target": "rt_lmp",
+      "train_hours": 43725,
+      "train_events": 34,
+      "evaluation_events": 6,
+      "oracle_coefficient_usd_per_mwh": 68.93294140804859,
+      "all_hours": {
+        "hours": 8759,
+        "baseline_mae": 7.995445197976213,
+        "oracle_mae": 8.21640981438992,
+        "mae_improvement": -0.22096461641370704
+      },
+      "event_and_post_hours": {
+        "hours": 42,
+        "baseline_mae": 8.817637795942492,
+        "oracle_mae": 63.996080763302956,
+        "mae_improvement": -55.178442967360446
+      },
+      "six_full_post_hours": {
+        "hours": 36,
+        "baseline_mae": 6.975038177419104,
+        "oracle_mae": 70.44231653388665,
+        "mae_improvement": -63.46727835646756
+      },
+      "event_improvement_ci95": [
+        -68.82132839404663,
+        -39.91612157861759
+      ]
+    },
+    {
+      "model": "calendar+archived_DA|all_train|estimated_GW|archive_spread",
+      "include_archived_da": true,
+      "exclude_elliott_from_training": false,
+      "oracle_feature": "estimated_GW",
+      "target": "archive_spread",
+      "train_hours": 43725,
+      "train_events": 34,
+      "evaluation_events": 6,
+      "oracle_coefficient_usd_per_mwh": 68.93294140804856,
+      "all_hours": {
+        "hours": 8759,
+        "baseline_mae": 7.99544519797621,
+        "oracle_mae": 8.216409814389923,
+        "mae_improvement": -0.22096461641371246
+      },
+      "event_and_post_hours": {
+        "hours": 42,
+        "baseline_mae": 8.817637795942488,
+        "oracle_mae": 63.996080763302935,
+        "mae_improvement": -55.178442967360446
+      },
+      "six_full_post_hours": {
+        "hours": 36,
+        "baseline_mae": 6.9750381774190995,
+        "oracle_mae": 70.44231653388665,
+        "mae_improvement": -63.467278356467546
+      },
+      "event_improvement_ci95": [
+        -68.82132839404662,
+        -39.916121578617584
+      ]
+    },
+    {
+      "model": "calendar+archived_DA|exclude_Elliott|trip_onset|rt_lmp",
+      "include_archived_da": true,
+      "exclude_elliott_from_training": true,
+      "oracle_feature": "trip_onset",
+      "target": "rt_lmp",
+      "train_hours": 43701,
+      "train_events": 33,
+      "evaluation_events": 6,
+      "oracle_coefficient_usd_per_mwh": 1.1070781006198642,
+      "all_hours": {
+        "hours": 8759,
+        "baseline_mae": 7.58655081265292,
+        "oracle_mae": 7.586147917919584,
+        "mae_improvement": 0.00040289473333513025
+      },
+      "event_and_post_hours": {
+        "hours": 42,
+        "baseline_mae": 8.702002368437743,
+        "oracle_mae": 8.973646015636252,
+        "mae_improvement": -0.2716436471985099
+      },
+      "six_full_post_hours": {
+        "hours": 36,
+        "baseline_mae": 6.932468851123182,
+        "oracle_mae": 7.273558036609602,
+        "mae_improvement": -0.3410891854864208
+      },
+      "event_improvement_ci95": [
+        -0.7492395176677457,
+        0.2778094776741393
+      ]
+    },
+    {
+      "model": "calendar+archived_DA|exclude_Elliott|trip_onset|archive_spread",
+      "include_archived_da": true,
+      "exclude_elliott_from_training": true,
+      "oracle_feature": "trip_onset",
+      "target": "archive_spread",
+      "train_hours": 43701,
+      "train_events": 33,
+      "evaluation_events": 6,
+      "oracle_coefficient_usd_per_mwh": 1.1070781006198613,
+      "all_hours": {
+        "hours": 8759,
+        "baseline_mae": 7.586550812652924,
+        "oracle_mae": 7.586147917919576,
+        "mae_improvement": 0.0004028947333490927
+      },
+      "event_and_post_hours": {
+        "hours": 42,
+        "baseline_mae": 8.702002368437748,
+        "oracle_mae": 8.973646015636243,
+        "mae_improvement": -0.27164364719849515
+      },
+      "six_full_post_hours": {
+        "hours": 36,
+        "baseline_mae": 6.932468851123188,
+        "oracle_mae": 7.273558036609594,
+        "mae_improvement": -0.3410891854864036
+      },
+      "event_improvement_ci95": [
+        -0.7492395176677112,
+        0.27780947767413094
+      ]
+    },
+    {
+      "model": "calendar+archived_DA|exclude_Elliott|estimated_GW|rt_lmp",
+      "include_archived_da": true,
+      "exclude_elliott_from_training": true,
+      "oracle_feature": "estimated_GW",
+      "target": "rt_lmp",
+      "train_hours": 43701,
+      "train_events": 33,
+      "evaluation_events": 6,
+      "oracle_coefficient_usd_per_mwh": 0.11362815464426325,
+      "all_hours": {
+        "hours": 8759,
+        "baseline_mae": 7.58655081265292,
+        "oracle_mae": 7.586460946022525,
+        "mae_improvement": 8.986663039633857e-05
+      },
+      "event_and_post_hours": {
+        "hours": 42,
+        "baseline_mae": 8.702002368437743,
+        "oracle_mae": 8.721960646362701,
+        "mae_improvement": -0.019958277924959623
+      },
+      "six_full_post_hours": {
+        "hours": 36,
+        "baseline_mae": 6.932468851123182,
+        "oracle_mae": 6.958036810054932,
+        "mae_improvement": -0.025567958931751553
+      },
+      "event_improvement_ci95": [
+        -0.07698606938788655,
+        0.04873381102840179
+      ]
+    },
+    {
+      "model": "calendar+archived_DA|exclude_Elliott|estimated_GW|archive_spread",
+      "include_archived_da": true,
+      "exclude_elliott_from_training": true,
+      "oracle_feature": "estimated_GW",
+      "target": "archive_spread",
+      "train_hours": 43701,
+      "train_events": 33,
+      "evaluation_events": 6,
+      "oracle_coefficient_usd_per_mwh": 0.11362815464426623,
+      "all_hours": {
+        "hours": 8759,
+        "baseline_mae": 7.586550812652924,
+        "oracle_mae": 7.586460946022518,
+        "mae_improvement": 8.986663040578848e-05
+      },
+      "event_and_post_hours": {
+        "hours": 42,
+        "baseline_mae": 8.702002368437748,
+        "oracle_mae": 8.7219606463627,
+        "mae_improvement": -0.019958277924952375
+      },
+      "six_full_post_hours": {
+        "hours": 36,
+        "baseline_mae": 6.932468851123188,
+        "oracle_mae": 6.9580368100549315,
+        "mae_improvement": -0.025567958931743517
+      },
+      "event_improvement_ci95": [
+        -0.07698606938787177,
+        0.04873381102839689
+      ]
+    }
+  ]
+}
