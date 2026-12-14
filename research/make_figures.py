@@ -178,9 +178,58 @@ def fig_elliott():
     finish(fig, "slide_5_elliott.png", left=0.07)
 
 
+def fig_derating_hours():
+    d = pd.read_csv(ROOT / "data/curated/derating/nuclear_hourly.csv", parse_dates=["interval_start_utc"])
+    p = d[d.ba == "PJM"].set_index("interval_start_utc").nuclear_mw
+    p = p.reindex(pd.date_range(p.index.min(), p.index.max(), freq="h"))
+    step = p.shift(-1) - p.shift(1)
+    hours = p.index.tz_convert("America/New_York").hour
+    down = pd.Series(hours[(step <= -500).fillna(False).values]).value_counts().reindex(range(24), fill_value=0)
+    up = pd.Series(hours[(step >= 500).fillna(False).values]).value_counts().reindex(range(24), fill_value=0)
+    fig, ax = new_fig()
+    callout(fig, "Big steps in nuclear output cluster at midnight and 10 pm, so we filter them",
+            "Source: EIA hourly PJM nuclear generation, mid-2018 to 2026. Step = change of 500 MW or more across one hour. Local (Eastern) time.")
+    x = np.arange(24)
+    ax.bar(x - .2, down.values, width=.4, color=RED, label="drops")
+    ax.bar(x + .2, up.values, width=.4, color=NAVY, label="rises")
+    ax.set_xticks(x); ax.set_xticklabels([f"{h}" for h in x]); ax.set_xlabel("Hour of day (local, 0 = midnight)")
+    ax.set_ylabel("Number of steps")
+    other = int(down.loc[2:18].median())
+    ax.text(1.0, up.values[0] * .98, f"Midnight: {down.values[0]} drops and {up.values[0]} rises, about half persist;\nwe set non-trip midnight steps aside", ha="left", va="top", fontsize=13, color=INK, fontweight="bold")
+    ax.text(1.0, up.values[0] * .78, f"10 pm: {down.values[22]} drops, but ~90% reverse within 8 hours,\nso the sustained-drop rule already ignores them", ha="left", va="top", fontsize=13, color=INK, fontweight="bold")
+    ax.text(1.0, up.values[0] * .58, f"Other hours: about {other} drops each", ha="left", va="top", fontsize=13, color=GRAY, fontweight="bold")
+    ax.text(23.6, up.values[0] * .98, "drops", ha="right", va="top", color=RED, fontsize=13, fontweight="bold")
+    ax.text(23.6, up.values[0] * .88, "rises", ha="right", va="top", color=NAVY, fontsize=13, fontweight="bold")
+    finish(fig, "slide_6_derating_hours.png", left=0.07)
+
+
+def fig_derating_results():
+    d = json.loads((ROOT / "reports/derating_signal.json").read_text())["thresholds"]
+    rows = [("derates_non_midnight", "Unexplained derates"), ("nrc_trips", "Known NRC trips"), ("ex_midnight", "All events (midnight steps removed)")]
+    fig, axes = plt.subplots(1, 2, figsize=(12.5, 5.6), sharey=True)
+    callout(fig, "More events, same answer: no consistent price move after a derating",
+            "Dot = mean spread change vs. normal weeks; bar = 95% bootstrap interval. n = events. PJM 2018–2023, storm week excluded.")
+    for ax, thr in zip(axes, ("500", "1000")):
+        for i, (key, label) in enumerate(rows):
+            q = d[thr][key]["spread"]
+            lo, hi = q["boot_mean_ci95"]
+            ax.plot([lo, hi], [i, i], color=NAVY, lw=3.2, solid_capstyle="round")
+            ax.scatter([q["mean"]], [i], s=110, color=RED, zorder=3, edgecolor="white", linewidth=1.2)
+            ax.text(hi + 0.8, i - .02, f"n={q['n']}", va="center", fontsize=12, color=GRAY)
+        ax.axvline(0, color=GRAY, lw=1.3)
+        ax.set_yticks(range(len(rows))); ax.set_yticklabels([r[1] for r in rows], fontsize=13)
+        ax.set_ylim(len(rows) - .4, -.6)
+        ax.set_xlim(-24, 14)
+        ax.set_title(f"Drop of {thr} MW or more", loc="left", fontsize=14, fontweight="bold", color=NAVY, pad=8)
+        ax.set_xlabel("Spread change ($/MWh)")
+    finish(fig, "slide_7_derating_results.png", top=0.78, bottom=0.17, left=0.27)
+
+
 if __name__ == "__main__":
     OUT.mkdir(parents=True, exist_ok=True)
     setup_fonts()
     dev, val, ev = events()
     fig_trips(dev, val, ev); fig_placebo(dev, val); fig_lag(); fig_miso(dev, val); fig_elliott()
+    if (ROOT / "data/curated/derating/nuclear_hourly.csv").exists() and (ROOT / "reports/derating_signal.json").exists():
+        fig_derating_hours(); fig_derating_results()
     print("wrote", sorted(p.name for p in OUT.glob("slide_*.png")))

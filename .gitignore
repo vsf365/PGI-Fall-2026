@@ -47,3 +47,6 @@ venv/
 
 # Roboto fonts (auto-downloaded by research/make_figures.py)
 research/fonts/
+
+# Derating signal inputs and outputs (small; rebuilt by research/derating_*.py)
+!data/curated/derating/
