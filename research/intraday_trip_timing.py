@@ -20,8 +20,14 @@ OFFSETS = range(-3, 9)
 CONTROL_WEEKS = (-4, -3, -2, -1, 1, 2, 3, 4)
 
 
-def shift_local_week(timestamp: pd.Timestamp, weeks: int) -> pd.Timestamp:
-    return (timestamp.tz_convert(TZ) + pd.DateOffset(weeks=weeks)).tz_convert("UTC")
+def shift_local_week(timestamp: pd.Timestamp, weeks: int) -> pd.Timestamp | None:
+    shifted = timestamp + pd.Timedelta(days=7 * weeks)
+    original_local = timestamp.tz_convert(TZ)
+    shifted_local = shifted.tz_convert(TZ)
+    if (shifted_local.hour != original_local.hour
+            or shifted_local.weekday() != original_local.weekday()):
+        return None
+    return shifted
 
 
 def event_days(candidates: list[dict]) -> set[date]:
@@ -41,7 +47,7 @@ def hourly_anomaly(panel: pd.DataFrame, target: pd.Timestamp, blocked: set[date]
     controls = []
     for week in CONTROL_WEEKS:
         timestamp = shift_local_week(target, week)
-        if timestamp not in panel.index:
+        if timestamp is None or timestamp not in panel.index:
             continue
         local_date = timestamp.tz_convert(TZ).date()
         if local_date in blocked:
