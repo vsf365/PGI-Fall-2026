@@ -1,0 +1,374 @@
+{
+  "design": "Descriptive close-to-close equity returns aligned to NRC agency receipt; public posting unknown",
+  "price_source_manifest": "data/raw/equity-prices/manifest.json",
+  "price_snapshot_sha256": "1862e5630d223d48128e6736be279a39f6a953aed4268cb7a5d1c7e15f8454e0",
+  "mapping_sha256": "b3b169d8dadcd00a6681d4fabb7808a3ed39d4051b1b22afe594768edd66aa41",
+  "notices_sha256": "ef1e5f99de23a171aa0cd5b52873838d7e7f46c3ce9ce9f3e7c5650217df6878",
+  "eligible_outages": 40,
+  "mapped_outages": 29,
+  "unmapped_outages": 11,
+  "issuer_event_observations": 41,
+  "distinct_tickers": [
+    "AEP",
+    "BRK.B",
+    "CEG",
+    "D",
+    "EXC",
+    "PEG",
+    "TLNE"
+  ],
+  "verified_public_postings": 0,
+  "same_onset_receipt_session_outages": 26,
+  "prior_window_contains_onset_outages": 3,
+  "receipt_phase_outages": {
+    "preopen": 11,
+    "nontrading_day": 9,
+    "after_close": 5,
+    "during_session": 4
+  },
+  "explicitly_flagged_outages": 3,
+  "zero_volume_issuer_observations": 0,
+  "same_ticker_receipt_session_duplicates": 0,
+  "groups": {
+    "all_mapped": {
+      "prior_1d_abnormal_spy_pct": {
+        "issuer_observations": 41,
+        "distinct_outages": 29,
+        "event_equal_mean_pct": -0.39083829018975946,
+        "event_median_pct": -0.4504782745690994,
+        "outages_with_negative_mean_pct": 62.06896551724138,
+        "bootstrap_95pct_ci_for_mean_pct": [
+          -0.9439126266786686,
+          0.14167171023324204
+        ]
+      },
+      "aligned_1d_abnormal_spy_pct": {
+        "issuer_observations": 41,
+        "distinct_outages": 29,
+        "event_equal_mean_pct": 0.16842656821288388,
+        "event_median_pct": 0.26211064904617665,
+        "outages_with_negative_mean_pct": 48.275862068965516,
+        "bootstrap_95pct_ci_for_mean_pct": [
+          -0.26457394573015225,
+          0.580896665994925
+        ]
+      },
+      "next_1d_abnormal_spy_pct": {
+        "issuer_observations": 41,
+        "distinct_outages": 29,
+        "event_equal_mean_pct": -0.05135413372018281,
+        "event_median_pct": -0.10794075780098389,
+        "outages_with_negative_mean_pct": 55.172413793103445,
+        "bootstrap_95pct_ci_for_mean_pct": [
+          -0.46303677935906723,
+          0.3448014015223824
+        ]
+      },
+      "full_1d_abnormal_spy_pct": {
+        "issuer_observations": 41,
+        "distinct_outages": 29,
+        "event_equal_mean_pct": 0.2655276992563966,
+        "event_median_pct": 0.26211064904617665,
+        "outages_with_negative_mean_pct": 48.275862068965516,
+        "bootstrap_95pct_ci_for_mean_pct": [
+          -0.14087020246474682,
+          0.65789610678068
+        ]
+      },
+      "full_1d_abnormal_xlu_pct": {
+        "issuer_observations": 41,
+        "distinct_outages": 29,
+        "event_equal_mean_pct": 0.4404207600412745,
+        "event_median_pct": 0.3292142591930114,
+        "outages_with_negative_mean_pct": 27.586206896551722,
+        "bootstrap_95pct_ci_for_mean_pct": [
+          0.19934747879865208,
+          0.6935053435063667
+        ]
+      }
+    },
+    "excluding_berkshire": {
+      "prior_1d_abnormal_spy_pct": {
+        "issuer_observations": 36,
+        "distinct_outages": 29,
+        "event_equal_mean_pct": -0.4087762665880885,
+        "event_median_pct": -0.4638755893399571,
+        "outages_with_negative_mean_pct": 65.51724137931035,
+        "bootstrap_95pct_ci_for_mean_pct": [
+          -0.9635145418274158,
+          0.13314674073970842
+        ]
+      },
+      "aligned_1d_abnormal_spy_pct": {
+        "issuer_observations": 36,
+        "distinct_outages": 29,
+        "event_equal_mean_pct": 0.10484360973199963,
+        "event_median_pct": 0.26211064904617665,
+        "outages_with_negative_mean_pct": 48.275862068965516,
+        "bootstrap_95pct_ci_for_mean_pct": [
+          -0.4474905021641312,
+          0.5902852252354847
+        ]
+      },
+      "next_1d_abnormal_spy_pct": {
+        "issuer_observations": 36,
+        "distinct_outages": 29,
+        "event_equal_mean_pct": -0.019866349678722927,
+        "event_median_pct": -0.10794075780098389,
+        "outages_with_negative_mean_pct": 55.172413793103445,
+        "bootstrap_95pct_ci_for_mean_pct": [
+          -0.701418114207064,
+          0.5491879644531007
+        ]
+      },
+      "full_1d_abnormal_spy_pct": {
+        "issuer_observations": 36,
+        "distinct_outages": 29,
+        "event_equal_mean_pct": 0.20194474077551233,
+        "event_median_pct": 0.26211064904617665,
+        "outages_with_negative_mean_pct": 48.275862068965516,
+        "bootstrap_95pct_ci_for_mean_pct": [
+          -0.33387878163725715,
+          0.6707155319049515
+        ]
+      },
+      "full_1d_abnormal_xlu_pct": {
+        "issuer_observations": 36,
+        "distinct_outages": 29,
+        "event_equal_mean_pct": 0.3768378015603903,
+        "event_median_pct": 0.36076997726233184,
+        "outages_with_negative_mean_pct": 27.586206896551722,
+        "bootstrap_95pct_ci_for_mean_pct": [
+          0.12793958689916798,
+          0.6255470797519141
+        ]
+      }
+    },
+    "excluding_berkshire_and_identified_confounders": {
+      "prior_1d_abnormal_spy_pct": {
+        "issuer_observations": 31,
+        "distinct_outages": 26,
+        "event_equal_mean_pct": -0.40231697167270536,
+        "event_median_pct": -0.45717693195452824,
+        "outages_with_negative_mean_pct": 65.38461538461539,
+        "bootstrap_95pct_ci_for_mean_pct": [
+          -1.0102180328979289,
+          0.18463582158324743
+        ]
+      },
+      "aligned_1d_abnormal_spy_pct": {
+        "issuer_observations": 31,
+        "distinct_outages": 26,
+        "event_equal_mean_pct": -0.028554821927978535,
+        "event_median_pct": -0.07511369005121504,
+        "outages_with_negative_mean_pct": 53.84615384615385,
+        "bootstrap_95pct_ci_for_mean_pct": [
+          -0.6036719496672673,
+          0.5007793958116535
+        ]
+      },
+      "next_1d_abnormal_spy_pct": {
+        "issuer_observations": 31,
+        "distinct_outages": 26,
+        "event_equal_mean_pct": 0.010828230483988212,
+        "event_median_pct": -0.08978377330555731,
+        "outages_with_negative_mean_pct": 53.84615384615385,
+        "bootstrap_95pct_ci_for_mean_pct": [
+          -0.7416076564643126,
+          0.6523522299329462
+        ]
+      },
+      "full_1d_abnormal_spy_pct": {
+        "issuer_observations": 31,
+        "distinct_outages": 26,
+        "event_equal_mean_pct": 0.16356916264443658,
+        "event_median_pct": 0.115861951849483,
+        "outages_with_negative_mean_pct": 50.0,
+        "bootstrap_95pct_ci_for_mean_pct": [
+          -0.4055971430974158,
+          0.666042617905193
+        ]
+      },
+      "full_1d_abnormal_xlu_pct": {
+        "issuer_observations": 31,
+        "distinct_outages": 26,
+        "event_equal_mean_pct": 0.422626541923269,
+        "event_median_pct": 0.38893387223119524,
+        "outages_with_negative_mean_pct": 23.076923076923077,
+        "bootstrap_95pct_ci_for_mean_pct": [
+          0.14545326219967492,
+          0.6959008932580408
+        ]
+      }
+    }
+  },
+  "by_ticker_full_1d_spy": {
+    "AEP": {
+      "issuer_observations": 4,
+      "distinct_outages": 4,
+      "event_equal_mean_pct": 0.7272815650923414,
+      "event_median_pct": 0.5696309494079677,
+      "outages_with_negative_mean_pct": 50.0,
+      "bootstrap_95pct_ci_for_mean_pct": [
+        -0.7430128639662303,
+        2.197575994150913
+      ]
+    },
+    "BRK.B": {
+      "issuer_observations": 5,
+      "distinct_outages": 5,
+      "event_equal_mean_pct": 0.004053506290915276,
+      "event_median_pct": -0.006398624008352449,
+      "outages_with_negative_mean_pct": 60.0,
+      "bootstrap_95pct_ci_for_mean_pct": [
+        -0.4195292559673569,
+        0.35039204681233116
+      ]
+    },
+    "CEG": {
+      "issuer_observations": 8,
+      "distinct_outages": 8,
+      "event_equal_mean_pct": -0.2571185844763929,
+      "event_median_pct": -0.08991102033278908,
+      "outages_with_negative_mean_pct": 62.5,
+      "bootstrap_95pct_ci_for_mean_pct": [
+        -1.793226620913678,
+        1.0622101678892033
+      ]
+    },
+    "D": {
+      "issuer_observations": 1,
+      "distinct_outages": 1,
+      "event_equal_mean_pct": -0.6932574325601348,
+      "event_median_pct": -0.6932574325601348,
+      "outages_with_negative_mean_pct": 100.0,
+      "bootstrap_95pct_ci_for_mean_pct": [
+        -0.6932574325601348,
+        -0.6932574325601348
+      ]
+    },
+    "EXC": {
+      "issuer_observations": 15,
+      "distinct_outages": 15,
+      "event_equal_mean_pct": 0.42891490660641834,
+      "event_median_pct": 0.6459377020907153,
+      "outages_with_negative_mean_pct": 40.0,
+      "bootstrap_95pct_ci_for_mean_pct": [
+        0.007095780771704299,
+        0.8492807293477193
+      ]
+    },
+    "PEG": {
+      "issuer_observations": 7,
+      "distinct_outages": 7,
+      "event_equal_mean_pct": 0.5069922313464307,
+      "event_median_pct": 1.0362302467941786,
+      "outages_with_negative_mean_pct": 42.857142857142854,
+      "bootstrap_95pct_ci_for_mean_pct": [
+        -0.38539784043874403,
+        1.3324836127844364
+      ]
+    },
+    "TLNE": {
+      "issuer_observations": 1,
+      "distinct_outages": 1,
+      "event_equal_mean_pct": 0.26211064904617665,
+      "event_median_pct": 0.26211064904617665,
+      "outages_with_negative_mean_pct": 0.0,
+      "bootstrap_95pct_ci_for_mean_pct": [
+        0.26211064904617665,
+        0.26211064904617665
+      ]
+    }
+  },
+  "matched_day_placebo_excluding_berkshire": {
+    "full_1d_abnormal_spy_pct": {
+      "outages": 29,
+      "candidate_sessions_min": 20,
+      "candidate_sessions_median": 42.0,
+      "observed_event_equal_mean_pct": 0.20194474077551233,
+      "matched_day_null_mean_pct": 0.09624229107304944,
+      "matched_day_null_95pct_interval_pct": [
+        -0.4031264050897236,
+        0.6932073701831253
+      ],
+      "two_sided_randomization_p": 0.6830658467076646,
+      "draws": 20000,
+      "weekday_matched": false
+    },
+    "full_1d_abnormal_xlu_pct": {
+      "outages": 29,
+      "candidate_sessions_min": 20,
+      "candidate_sessions_median": 42.0,
+      "observed_event_equal_mean_pct": 0.3768378015603903,
+      "matched_day_null_mean_pct": 0.05660635639617211,
+      "matched_day_null_95pct_interval_pct": [
+        -0.33756017295676527,
+        0.555636816086291
+      ],
+      "two_sided_randomization_p": 0.13949302534873256,
+      "draws": 20000,
+      "weekday_matched": false
+    }
+  },
+  "matched_day_weekday_placebo_excluding_berkshire": {
+    "full_1d_abnormal_spy_pct": {
+      "outages": 29,
+      "candidate_sessions_min": 4,
+      "candidate_sessions_median": 8.0,
+      "observed_event_equal_mean_pct": 0.20194474077551233,
+      "matched_day_null_mean_pct": 0.14671445354694132,
+      "matched_day_null_95pct_interval_pct": [
+        -0.26693721179927016,
+        0.5682470480654931
+      ],
+      "two_sided_randomization_p": 0.7971601419929003,
+      "draws": 20000,
+      "weekday_matched": true
+    },
+    "full_1d_abnormal_xlu_pct": {
+      "outages": 29,
+      "candidate_sessions_min": 4,
+      "candidate_sessions_median": 8.0,
+      "observed_event_equal_mean_pct": 0.3768378015603903,
+      "matched_day_null_mean_pct": -0.018285273823902024,
+      "matched_day_null_95pct_interval_pct": [
+        -0.33550474571201533,
+        0.29204132132912863
+      ],
+      "two_sided_randomization_p": 0.012599370031498426,
+      "draws": 20000,
+      "weekday_matched": true
+    }
+  },
+  "matched_day_weekday_placebo_excluding_berkshire_and_identified_confounders": {
+    "full_1d_abnormal_spy_pct": {
+      "outages": 26,
+      "candidate_sessions_min": 4,
+      "candidate_sessions_median": 8.0,
+      "observed_event_equal_mean_pct": 0.16356916264443658,
+      "matched_day_null_mean_pct": 0.14955400691425497,
+      "matched_day_null_95pct_interval_pct": [
+        -0.2814785439099578,
+        0.5784448451784504
+      ],
+      "two_sided_randomization_p": 0.9539023048847558,
+      "draws": 20000,
+      "weekday_matched": true
+    },
+    "full_1d_abnormal_xlu_pct": {
+      "outages": 26,
+      "candidate_sessions_min": 4,
+      "candidate_sessions_median": 8.0,
+      "observed_event_equal_mean_pct": 0.422626541923269,
+      "matched_day_null_mean_pct": -0.02224323163868861,
+      "matched_day_null_95pct_interval_pct": [
+        -0.3625106819248238,
+        0.3197963396380234
+      ],
+      "two_sided_randomization_p": 0.011099445027748612,
+      "draws": 20000,
+      "weekday_matched": true
+    }
+  }
+}

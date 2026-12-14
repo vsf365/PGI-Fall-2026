@@ -1,0 +1,9 @@
+{
+  "reviewed_trips_sha256": "5100a082fb836b259f2abf7f2b4783813b22dbc31631374bf64448a94143e6eb",
+  "curated_events_sha256": {
+    "development": "476763482d7eaa4bb8faa01a6e66501fda1f77019f94abd43275793235cd071f",
+    "validation": "276ea1ee510cc58774f3aef06b4794912c9460a1df83571be1ad5da0ee753e5e"
+  },
+  "event_count": 40,
+  "reactor_count": 20
+}

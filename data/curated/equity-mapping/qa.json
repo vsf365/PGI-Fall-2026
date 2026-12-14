@@ -1,0 +1,11 @@
+{
+  "mapping_rows": 121,
+  "reviewed_rows": 121,
+  "mapped_reactors": 20,
+  "universe_reactors": 20,
+  "validation_exceptions": 0,
+  "event_status_counts": {
+    "public_mapped": 29,
+    "no_public_security": 11
+  }
+}

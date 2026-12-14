@@ -1,0 +1,10 @@
+{
+  "events": 40,
+  "nrc_receipt_times_parsed": 40,
+  "public_posting_or_other_source_verified": 0,
+  "report_date_before_receipt_date": 3,
+  "ledger_url_date_disagrees_with_audited_page": 17,
+  "receipt_delay_hours_median": 2.9833333333333334,
+  "receipt_delay_hours_min": 1.25,
+  "receipt_delay_hours_max": 3.9833333333333334
+}

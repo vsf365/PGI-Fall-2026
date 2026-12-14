@@ -1,0 +1,21 @@
+reactor_id,reactor,event_count,first_event_date,last_event_date,estimated_lost_mw_min,estimated_lost_mw_max,event_ids
+05000237,"Dresden Nuclear Power Station, Unit 2",1,2019-05-09,2019-05-09,902.0,902.0,2019:22
+05000249,"Dresden Nuclear Power Station, Unit 3",1,2021-10-16,2021-10-16,895.0,895.0,2021:26
+05000254,"Quad Cities Nuclear Power Station, Unit 1",2,2018-09-26,2019-08-25,908.0,908.0,2018:32;2019:40
+05000265,"Quad Cities Nuclear Power Station, Unit 2",3,2022-07-04,2023-08-11,819.9,911.0,2022:19;2022:32;2023:25
+05000277,"Peach Bottom Atomic Power Station, Unit 2",2,2021-11-14,2022-05-16,1264.7,1264.7,2021:28;2022:12
+05000278,"Peach Bottom Atomic Power Station, Unit 3",1,2018-09-30,2018-09-30,1226.7,1226.7,2018:33
+05000311,"Salem Nuclear Generating Station, Unit 2",4,2018-05-07,2022-12-24,1042.2,1158.0,2018:15;2018:29;2019:3;2022:37
+05000315,"Donald C. Cook Nuclear Plant, Unit 1",1,2022-08-28,2022-08-28,1009.0,1009.0,2022:25
+05000316,"Donald C. Cook Nuclear Plant, Unit 2",3,2020-09-04,2021-06-22,1074.56,1168.0,2020:35;2020:38;2021:17
+05000318,"Calvert Cliffs Nuclear Power Plant, Unit 2",4,2021-11-21,2023-11-16,841.8,861.0,2021:31;2022:1;2023:36;2023:39
+05000334,"Beaver Valley Power Station, Unit 1",1,2022-06-15,2022-06-15,907.0,907.0,2022:15
+05000338,"North Anna Power Station, Unit 1",1,2022-04-14,2022-04-14,948.0,948.0,2022:8
+05000346,"Davis-Besse Nuclear Power Station, Unit 1",2,2019-09-07,2021-07-08,849.3,894.0,2019:44;2021:18
+05000352,"Limerick Generating Station, Unit 1",1,2020-11-13,2020-11-13,1119.7,1119.7,2020:43
+05000374,"LaSalle County Station, Unit  2",1,2022-09-26,2022-09-26,1133.9,1133.9,2022:29
+05000387,"Susquehanna Steam Electric Station, Unit 1",3,2021-07-21,2023-11-10,1247.0,1247.0,2021:19;2022:13;2023:37
+05000388,"Susquehanna Steam Electric Station, Unit 2",1,2021-10-11,2021-10-11,1184.65,1184.65,2021:24
+05000412,"Beaver Valley Power Station, Unit 2",2,2021-10-05,2021-11-17,810.9,901.0,2021:23;2021:30
+05000440,"Perry Nuclear Power Plant, Unit 1",3,2019-07-27,2023-08-10,1215.2,1240.0,2019:34;2023:1;2023:24
+05000456,"Braidwood Station, Unit 1",3,2018-06-04,2021-06-21,1183.0,1183.0,2018:20;2019:46;2021:16
