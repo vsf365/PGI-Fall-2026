@@ -1,0 +1,60 @@
+{
+  "source": "NRC annual Power Reactor Status Reports, current archive retrieval vintage",
+  "observation_timestamp_known": false,
+  "publication_timestamp_known": false,
+  "planned_or_forced_known_from_status": false,
+  "status_sources": {
+    "2018": {
+      "path": "data/raw/nrc/annual/nrc_power_status_2018_20261217T051915820949.d2c0a676305c.txt",
+      "sha256": "d2c0a676305c22f05641914f8e4d27cf856072e6f02d71a93eee9eddd20a0bdf",
+      "rows": 36135,
+      "units": 99,
+      "report_dates": 365
+    },
+    "2019": {
+      "path": "data/raw/nrc/annual/nrc_power_status_2019_20261217T051919735185.63204085e4ff.txt",
+      "sha256": "63204085e4ff386112a636cf41f4a4ebd7353b12e3c06db1644767b5e409e2ac",
+      "rows": 35720,
+      "units": 100,
+      "report_dates": 365
+    },
+    "2020": {
+      "path": "data/raw/nrc/annual/nrc_power_status_2020_20261217T051923670607.00426c0a25c5.txt",
+      "sha256": "00426c0a25c598b3fce716712d3ceaff25451a8bccec0786f6d643ff7c7d9cd2",
+      "rows": 35502,
+      "units": 97,
+      "report_dates": 366
+    },
+    "2021": {
+      "path": "data/raw/nrc/annual/nrc_power_status_2021_20261217T051929031507.7499fc956a90.txt",
+      "sha256": "7499fc956a9089fbbd2847ded3d1b01ec9017c2f564d52b3002e90385644e1cb",
+      "rows": 34649,
+      "units": 97,
+      "report_dates": 365
+    },
+    "2022": {
+      "path": "data/raw/nrc/annual/nrc_power_status_2022_20261217T051932915484.586214b1c55e.txt",
+      "sha256": "586214b1c55ef3adba215764368070d2e9ccf17bc5a5d837621fd70ad4483b85",
+      "rows": 33828,
+      "units": 94,
+      "report_dates": 365
+    },
+    "2023": {
+      "path": "data/raw/nrc/annual/nrc_power_status_2023_20261217T051937517504.3843bd8d6f00.txt",
+      "sha256": "3843bd8d6f00baf0a671f75299cbd4d3c2f17ccc191f551feeb10436eb7f8443",
+      "rows": 34078,
+      "units": 94,
+      "report_dates": 365
+    }
+  },
+  "daily_unit_observations": 209912,
+  "distinct_reported_unit_names": 102,
+  "abrupt_90_to_50_candidate_days": 618,
+  "abrupt_90_to_20_candidate_days": 440,
+  "low_power_episodes": 769,
+  "scram_candidates_in_existing_ledger": 260,
+  "distinct_scram_candidate_dockets": 89,
+  "scram_candidate_dockets_in_existing_equity_map": 20,
+  "scram_candidate_dockets_to_map": 69,
+  "existing_pjm_eligible_scrams": 40
+}

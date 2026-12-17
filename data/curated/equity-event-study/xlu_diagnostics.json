@@ -1,0 +1,497 @@
+{
+  "price_snapshot_sha256": "1862e5630d223d48128e6736be279a39f6a953aed4268cb7a5d1c7e15f8454e0",
+  "events_sha256": "ff40403075db74c5e853646856dcf510aa353363484adfc1e7c232ca3870b185",
+  "outages": 29,
+  "issuer_observations": 36,
+  "trip_universe_census": {
+    "source": "research/reviewed_trips.json",
+    "source_sha256": "5100a082fb836b259f2abf7f2b4783813b22dbc31631374bf64448a94143e6eb",
+    "candidate_count": 260,
+    "eligible_count": 40,
+    "excluded_by_reason": {
+      "ambiguous": 3,
+      "initial_power_below_threshold_or_unknown": 18,
+      "nrc_retracted": 5,
+      "outside_pjm": 193,
+      "planned": 1
+    },
+    "by_period": {
+      "development": {
+        "candidates": 217,
+        "eligible": 34
+      },
+      "validation": {
+        "candidates": 43,
+        "eligible": 6
+      }
+    }
+  },
+  "event_equal_decomposition": {
+    "full_1d_stock_pct": {
+      "outages": 29,
+      "mean_pct_points": 0.40501191419833515,
+      "median_pct_points": 0.3705194108946319,
+      "bootstrap_95pct_ci_pct_points": [
+        -0.1182206837800334,
+        0.8637387912928871
+      ]
+    },
+    "full_1d_spy_pct": {
+      "outages": 29,
+      "mean_pct_points": 0.20306717342282293,
+      "median_pct_points": 0.0732419859303945,
+      "bootstrap_95pct_ci_pct_points": [
+        -0.15050804815006408,
+        0.5351619618818062
+      ]
+    },
+    "full_1d_xlu_pct": {
+      "outages": 29,
+      "mean_pct_points": 0.028174112637944917,
+      "median_pct_points": 0.3315179062340689,
+      "bootstrap_95pct_ci_pct_points": [
+        -0.4286095863564626,
+        0.44317915912953876
+      ]
+    },
+    "full_1d_abnormal_spy_pct": {
+      "outages": 29,
+      "mean_pct_points": 0.20194474077551225,
+      "median_pct_points": 0.2621106490461766,
+      "bootstrap_95pct_ci_pct_points": [
+        -0.3338787816372571,
+        0.6707155319049515
+      ]
+    },
+    "full_1d_abnormal_xlu_pct": {
+      "outages": 29,
+      "mean_pct_points": 0.3768378015603903,
+      "median_pct_points": 0.3607699772623318,
+      "bootstrap_95pct_ci_pct_points": [
+        0.12793958689916798,
+        0.6255470797519141
+      ]
+    },
+    "prior_1d_abnormal_xlu_pct": {
+      "outages": 29,
+      "mean_pct_points": -0.17913605593279003,
+      "median_pct_points": 0.054766260413763306,
+      "bootstrap_95pct_ci_pct_points": [
+        -0.5823000863907335,
+        0.1679896003693831
+      ]
+    },
+    "aligned_1d_abnormal_xlu_pct": {
+      "outages": 29,
+      "mean_pct_points": 0.3491437746154299,
+      "median_pct_points": 0.3607699772623318,
+      "bootstrap_95pct_ci_pct_points": [
+        0.09344158984877103,
+        0.6042759332914365
+      ]
+    },
+    "next_1d_abnormal_xlu_pct": {
+      "outages": 29,
+      "mean_pct_points": 0.04884554545380209,
+      "median_pct_points": -0.055219421607144444,
+      "bootstrap_95pct_ci_pct_points": [
+        -0.6095936611141684,
+        0.5795402752653754
+      ]
+    }
+  },
+  "by_ticker": {
+    "AEP": {
+      "spy": {
+        "outages": 4,
+        "mean_pct_points": 0.7272815650923414,
+        "median_pct_points": 0.5696309494079677,
+        "bootstrap_95pct_ci_pct_points": [
+          -0.7430128639662303,
+          2.197575994150913
+        ]
+      },
+      "xlu": {
+        "outages": 4,
+        "mean_pct_points": 0.42190143389239654,
+        "median_pct_points": 0.3982634860212442,
+        "bootstrap_95pct_ci_pct_points": [
+          0.19536792387046528,
+          0.6720728917854801
+        ]
+      }
+    },
+    "CEG": {
+      "spy": {
+        "outages": 8,
+        "mean_pct_points": -0.2571185844763929,
+        "median_pct_points": -0.08991102033278905,
+        "bootstrap_95pct_ci_pct_points": [
+          -1.793226620913678,
+          1.0622101678892033
+        ]
+      },
+      "xlu": {
+        "outages": 8,
+        "mean_pct_points": 0.7037489268446551,
+        "median_pct_points": 0.7788227315387419,
+        "bootstrap_95pct_ci_pct_points": [
+          -0.31813326166484907,
+          1.8262255963725105
+        ]
+      }
+    },
+    "D": {
+      "spy": {
+        "outages": 1,
+        "mean_pct_points": -0.6932574325601348,
+        "median_pct_points": -0.6932574325601348,
+        "bootstrap_95pct_ci_pct_points": [
+          -0.6932574325601348,
+          -0.6932574325601348
+        ]
+      },
+      "xlu": {
+        "outages": 1,
+        "mean_pct_points": -0.1132987492145853,
+        "median_pct_points": -0.1132987492145853,
+        "bootstrap_95pct_ci_pct_points": [
+          -0.1132987492145853,
+          -0.1132987492145853
+        ]
+      }
+    },
+    "EXC": {
+      "spy": {
+        "outages": 15,
+        "mean_pct_points": 0.42891490660641834,
+        "median_pct_points": 0.6459377020907153,
+        "bootstrap_95pct_ci_pct_points": [
+          0.007095780771704298,
+          0.8492807293477193
+        ]
+      },
+      "xlu": {
+        "outages": 15,
+        "mean_pct_points": 0.2288743646402843,
+        "median_pct_points": 0.272431083653446,
+        "bootstrap_95pct_ci_pct_points": [
+          -0.050290097641955814,
+          0.4944749446260183
+        ]
+      }
+    },
+    "PEG": {
+      "spy": {
+        "outages": 7,
+        "mean_pct_points": 0.5069922313464307,
+        "median_pct_points": 1.0362302467941786,
+        "bootstrap_95pct_ci_pct_points": [
+          -0.38539784043874403,
+          1.3324836127844364
+        ]
+      },
+      "xlu": {
+        "outages": 7,
+        "mean_pct_points": 0.24775725122316053,
+        "median_pct_points": 0.1752953490389508,
+        "bootstrap_95pct_ci_pct_points": [
+          0.06579094504436703,
+          0.42250171370103057
+        ]
+      }
+    },
+    "TLNE": {
+      "spy": {
+        "outages": 1,
+        "mean_pct_points": 0.2621106490461766,
+        "median_pct_points": 0.2621106490461766,
+        "bootstrap_95pct_ci_pct_points": [
+          0.2621106490461766,
+          0.2621106490461766
+        ]
+      },
+      "xlu": {
+        "outages": 1,
+        "mean_pct_points": 1.2892392921854956,
+        "median_pct_points": 1.2892392921854956,
+        "bootstrap_95pct_ci_pct_points": [
+          1.2892392921854956,
+          1.2892392921854956
+        ]
+      }
+    }
+  },
+  "by_year": {
+    "2018": {
+      "outages": 5,
+      "mean_pct_points": 0.31402323487983885,
+      "median_pct_points": 0.3642629721254731,
+      "bootstrap_95pct_ci_pct_points": [
+        0.13206787469629444,
+        0.4804723942888045
+      ]
+    },
+    "2019": {
+      "outages": 4,
+      "mean_pct_points": 0.3161530275236163,
+      "median_pct_points": 0.39833665658186024,
+      "bootstrap_95pct_ci_pct_points": [
+        0.0034830342859782093,
+        0.5605192495751532
+      ]
+    },
+    "2020": {
+      "outages": 3,
+      "mean_pct_points": 0.3109341169964233,
+      "median_pct_points": 0.3607699772623318,
+      "bootstrap_95pct_ci_pct_points": [
+        0.10471966087746139,
+        0.4673127128494769
+      ]
+    },
+    "2021": {
+      "outages": 5,
+      "mean_pct_points": 0.10341061830839271,
+      "median_pct_points": 0.0436559887584842,
+      "bootstrap_95pct_ci_pct_points": [
+        -0.5038235349380571,
+        0.6893400442020625
+      ]
+    },
+    "2022": {
+      "outages": 8,
+      "mean_pct_points": 0.4466324263724557,
+      "median_pct_points": 0.49584124448139866,
+      "bootstrap_95pct_ci_pct_points": [
+        -0.20362158704576763,
+        1.058041082219832
+      ]
+    },
+    "2023": {
+      "outages": 4,
+      "mean_pct_points": 0.7676632768116948,
+      "median_pct_points": 0.9041857831330935,
+      "bootstrap_95pct_ci_pct_points": [
+        -0.10163681677617109,
+        1.5583915097980738
+      ]
+    }
+  },
+  "by_receipt_phase": {
+    "after_close": {
+      "outages": 5,
+      "mean_pct_points": 1.0913341292718504,
+      "median_pct_points": 1.0385131889967925,
+      "bootstrap_95pct_ci_pct_points": [
+        0.5188497355843147,
+        1.6638185229593858
+      ]
+    },
+    "during_session": {
+      "outages": 4,
+      "mean_pct_points": 0.04572086805253452,
+      "median_pct_points": 0.046012318549287806,
+      "bootstrap_95pct_ci_pct_points": [
+        -0.13654532024174876,
+        0.22798705634681782
+      ]
+    },
+    "nontrading_day": {
+      "outages": 9,
+      "mean_pct_points": 0.1675758051148625,
+      "median_pct_points": 0.0436559887584842,
+      "bootstrap_95pct_ci_pct_points": [
+        -0.2728412815146971,
+        0.5706464992329968
+      ]
+    },
+    "preopen": {
+      "outages": 11,
+      "mean_pct_points": 0.34368726187710597,
+      "median_pct_points": 0.3607699772623318,
+      "bootstrap_95pct_ci_pct_points": [
+        -0.044039906722568724,
+        0.7142041273117319
+      ]
+    }
+  },
+  "factor_models": {
+    "xlu": {
+      "outages": 29,
+      "mean_pct_points": 0.3610500897265333,
+      "median_pct_points": 0.36605350699218975,
+      "bootstrap_95pct_ci_pct_points": [
+        0.10372273618354161,
+        0.6299736569338739
+      ]
+    },
+    "spy_xlu": {
+      "outages": 29,
+      "mean_pct_points": 0.28843958158295463,
+      "median_pct_points": 0.35566886859945784,
+      "bootstrap_95pct_ci_pct_points": [
+        0.019958540760093613,
+        0.5473274026093152
+      ]
+    }
+  },
+  "factor_placebos": {
+    "xlu_quarter": {
+      "outages": 29,
+      "weekday_matched": false,
+      "candidate_sessions_min": 20,
+      "candidate_sessions_median": 42.0,
+      "observed_pct_points": 0.3610500897265333,
+      "null_mean_pct_points": -0.029436936554101328,
+      "null_95pct_interval_pct_points": [
+        -0.40869727066171735,
+        0.45269251473344463
+      ],
+      "two_sided_randomization_p": 0.0679466026698665,
+      "draws": 20000
+    },
+    "xlu_weekday": {
+      "outages": 29,
+      "weekday_matched": true,
+      "candidate_sessions_min": 4,
+      "candidate_sessions_median": 8.0,
+      "observed_pct_points": 0.3610500897265333,
+      "null_mean_pct_points": -0.1151739119535127,
+      "null_95pct_interval_pct_points": [
+        -0.42009297701924847,
+        0.18775977811975658
+      ],
+      "two_sided_randomization_p": 0.0025498725063746812,
+      "draws": 20000
+    },
+    "spy_xlu_quarter": {
+      "outages": 29,
+      "weekday_matched": false,
+      "candidate_sessions_min": 20,
+      "candidate_sessions_median": 42.0,
+      "observed_pct_points": 0.28843958158295463,
+      "null_mean_pct_points": -0.03410119444912851,
+      "null_95pct_interval_pct_points": [
+        -0.4012365314390767,
+        0.44349244487277795
+      ],
+      "two_sided_randomization_p": 0.11479426028698565,
+      "draws": 20000
+    },
+    "spy_xlu_weekday": {
+      "outages": 29,
+      "weekday_matched": true,
+      "candidate_sessions_min": 4,
+      "candidate_sessions_median": 8.0,
+      "observed_pct_points": 0.28843958158295463,
+      "null_mean_pct_points": -0.1042003186467935,
+      "null_95pct_interval_pct_points": [
+        -0.39846657537584185,
+        0.19189175312950188
+      ],
+      "two_sided_randomization_p": 0.009799510024498775,
+      "draws": 20000
+    }
+  },
+  "excluding_after_close": {
+    "outages": 24,
+    "mean_pct_points": 0.2279843999538361,
+    "median_pct_points": 0.27700811429677286,
+    "bootstrap_95pct_ci_pct_points": [
+      -0.015900686155700037,
+      0.4654617623531994
+    ]
+  },
+  "mean_pre_event_xlu_beta": 0.9447158072489386,
+  "training_sessions_min": 55,
+  "training_sessions_median": 88.0,
+  "leave_one_out_xlu_mean_range": [
+    0.3250268756371667,
+    0.4334456415002668
+  ],
+  "top_positive_outages": [
+    {
+      "event_id": "2023:36",
+      "date": "2023-11-08",
+      "tickers": "CEG",
+      "abnormal_xlu": 1.827543727410652,
+      "abnormal_spy": 1.0196132459560303,
+      "xlu_return": -0.7346884955242272
+    },
+    {
+      "event_id": "2022:12",
+      "date": "2022-05-17",
+      "tickers": "CEG;PEG",
+      "abnormal_xlu": 1.8127459854894168,
+      "abnormal_spy": 0.7885171710326766,
+      "xlu_return": 1.0328045740457092
+    },
+    {
+      "event_id": "2022:29",
+      "date": "2022-09-26",
+      "tickers": "CEG",
+      "abnormal_xlu": 1.3016588112535366,
+      "abnormal_spy": -0.1198406347552194,
+      "xlu_return": -2.410783375449521
+    },
+    {
+      "event_id": "2023:37",
+      "date": "2023-11-10",
+      "tickers": "TLNE",
+      "abnormal_xlu": 1.2892392921854956,
+      "abnormal_spy": 0.2621106490461766,
+      "xlu_return": 0.5333374864889162
+    },
+    {
+      "event_id": "2021:26",
+      "date": "2021-10-18",
+      "tickers": "EXC",
+      "abnormal_xlu": 1.119796081164448,
+      "abnormal_spy": -0.1354369080587725,
+      "xlu_return": -0.9591851239438508
+    }
+  ],
+  "top_negative_outages": [
+    {
+      "event_id": "2022:19",
+      "date": "2022-07-05",
+      "tickers": "CEG",
+      "abnormal_xlu": -1.2081817167561515,
+      "abnormal_spy": -4.806920874652354,
+      "xlu_return": -3.4098802663621863
+    },
+    {
+      "event_id": "2021:16",
+      "date": "2021-06-21",
+      "tickers": "EXC",
+      "abnormal_xlu": -0.9363593481546584,
+      "abnormal_spy": -1.0724665158188706,
+      "xlu_return": 1.2954885708481134
+    },
+    {
+      "event_id": "2023:39",
+      "date": "2023-11-16",
+      "tickers": "CEG",
+      "abnormal_xlu": -0.56526218643006,
+      "abnormal_spy": -0.1535227753529544,
+      "xlu_return": 0.5340567784121619
+    },
+    {
+      "event_id": "2022:37",
+      "date": "2022-12-27",
+      "tickers": "CEG;PEG",
+      "abnormal_xlu": -0.25006059775216083,
+      "abnormal_spy": 0.7647630646297421,
+      "xlu_return": 0.620470759190006
+    },
+    {
+      "event_id": "2019:46",
+      "date": "2019-09-24",
+      "tickers": "EXC",
+      "abnormal_xlu": -0.1597918912689122,
+      "abnormal_spy": 1.799001726169713,
+      "xlu_return": 1.1740829716428092
+    }
+  ]
+}

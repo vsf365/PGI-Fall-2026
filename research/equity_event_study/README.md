@@ -16,6 +16,7 @@ python -m research.equity_event_study.audit_exelon_notices
 python -m research.equity_event_study.build_notices_other
 python -m research.equity_event_study.assemble_notices
 python -m research.equity_event_study.study
+python -m research.equity_event_study.diagnose_xlu
 ```
 
 The notice audit scripts read the pinned NRC HTML and source manifests under
@@ -43,3 +44,5 @@ save the manifest and snapshot together when sharing results.
 - `data/curated/equity-event-study/summary.json`: event-equal summaries,
   bootstrap intervals, and matched-day placebo calculations.
 - `data/curated/equity-event-study/report.md`: interpretation and limits.
+- `data/curated/equity-event-study/xlu_investigation.md`: notification-time
+  evidence, the 40-trip selection funnel, and XLU robustness diagnostics.

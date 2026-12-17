@@ -1,0 +1,261 @@
+event_id,event_date,docket,reactor,notification_number,notice_url,scope,eligible,exclusion
+2018:1,2018-01-04,05000293,Pilgrim Nuclear Power Station,53147,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180105en.html#en53147,outside_pjm,False,outside_pjm
+2018:2,2018-01-10,05000296,"Browns Ferry Nuclear Plant, Unit 3",53162,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180111en.html#en53162,outside_pjm,False,outside_pjm
+2018:3,2018-01-30,05000416,"Grand Gulf Nuclear Station, Unit 1",53188,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180131en.html#en53188,outside_pjm,False,outside_pjm
+2018:4,2018-02-01,05000458,"River Bend Station, Unit 1",53192,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180202en.html#en53192,outside_pjm,False,outside_pjm
+2018:5,2018-02-15,05000528,"Palo Verde Nuclear Generating Station, Unit 1",53215,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180216en.html#en53215,outside_pjm,False,outside_pjm
+2018:6,2018-02-16,05000286,"Indian Point Nuclear Generating, Unit 3",53216,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180216en.html#en53216,outside_pjm,False,outside_pjm
+2018:7,2018-02-16,05000369,"McGuire Nuclear Station, Unit 1",53217,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180220en.html#en53217,outside_pjm,False,outside_pjm
+2018:8,2018-03-18,05000259,"Browns Ferry Nuclear Plant, Unit 1",53269,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180319en.html#en53269,outside_pjm,False,outside_pjm
+2018:9,2018-04-07,05000325,"Brunswick Steam Electric Plant, Unit 1",53319,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180409en.html#en53319,outside_pjm,False,outside_pjm
+2018:10,2018-04-12,05000391,"Watts Bar Nuclear Plant, Unit 2",53327,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180413en.html#en53327,outside_pjm,False,outside_pjm
+2018:11,2018-04-13,05000269,"Oconee Nuclear Station, Unit 1",53329,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180416en.html#en53329,outside_pjm,False,outside_pjm
+2018:12,2018-04-14,05000341,"Fermi, Unit 2",53336,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180416en.html#en53336,outside_pjm,False,outside_pjm
+2018:13,2018-04-19,05000247,"Indian Point Nuclear Generating, Unit 2",53348,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180420en.html#en53348,outside_pjm,False,outside_pjm
+2018:14,2018-04-30,05000456,"Braidwood Station, Unit 1",53371,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180501en.html#en53371,pjm,False,initial_power_below_threshold_or_unknown
+2018:15,2018-05-07,05000311,"Salem Nuclear Generating Station, Unit 2",53386,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180507en.html#en53386,pjm,True,
+2018:16,2018-05-07,05000316,"Donald C. Cook Nuclear Plant, Unit 2",53387,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180507en.html#en53387,pjm,False,initial_power_below_threshold_or_unknown
+2018:17,2018-05-16,05000313,"Arkansas Nuclear One, Unit 1",53404,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180516en.html#en53404,outside_pjm,False,outside_pjm
+2018:18,2018-05-18,05000397,Columbia Generating Station,53410,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180518en.html#en53410,outside_pjm,False,outside_pjm
+2018:19,2018-05-23,05000529,"Palo Verde Nuclear Generating Station, Unit 2",53424,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180523en.html#en53424,outside_pjm,False,outside_pjm
+2018:20,2018-06-04,05000456,"Braidwood Station, Unit 1",53443,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180604en.html#en53443,pjm,True,
+2018:21,2018-06-16,05000313,"Arkansas Nuclear One, Unit 1",53459,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180618en.html#en53459,outside_pjm,False,outside_pjm
+2018:22,2018-06-22,05000391,"Watts Bar Nuclear Plant, Unit 2",53467,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180622en.html#en53467,outside_pjm,False,outside_pjm
+2018:23,2018-06-27,05000530,"Palo Verde Nuclear Generating Station, Unit 3",53477,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180628en.html#en53477,outside_pjm,False,outside_pjm
+2018:24,2018-07-03,05000424,"Vogtle Electric Generating Plant, Unit 1",53484,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180703en.html#en53484,outside_pjm,False,outside_pjm
+2018:25,2018-08-13,05000446,"Comanche Peak Nuclear Power Plant, Unit 2",53550,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180814en.html#en53550,outside_pjm,False,outside_pjm
+2018:26,2018-08-22,05000391,"Watts Bar Nuclear Plant, Unit 2",53557,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180822en.html#en53557,outside_pjm,False,outside_pjm
+2018:27,2018-08-27,05000410,"Nine Mile Point Nuclear Station, Unit 2",53565,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180827en.html#en53565,outside_pjm,False,outside_pjm
+2018:28,2018-08-31,05000374,"LaSalle County Station, Unit  2",53576,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180831en.html#en53576,pjm,False,initial_power_below_threshold_or_unknown
+2018:29,2018-09-14,05000311,"Salem Nuclear Generating Station, Unit 2",53606,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180914en.html#en53606,pjm,True,
+2018:30,2018-09-14,05000416,"Grand Gulf Nuclear Station, Unit 1",53608,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180914en.html#en53608,outside_pjm,False,outside_pjm
+2018:31,2018-09-18,05000286,"Indian Point Nuclear Generating, Unit 3",53611,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180918en.html#en53611,outside_pjm,False,outside_pjm
+2018:32,2018-09-26,05000254,"Quad Cities Nuclear Power Station, Unit 1",53626,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20180926en.html#en53626,pjm,True,
+2018:33,2018-09-30,05000278,"Peach Bottom Atomic Power Station, Unit 3",53630,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181001en.html#en53630,pjm,True,
+2018:34,2018-10-04,05000424,"Vogtle Electric Generating Plant, Unit 1",53643,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181004en.html#en53643,outside_pjm,False,nrc_retracted
+2018:35,2018-10-05,05000293,Pilgrim Nuclear Power Station,53648,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181005en.html#en53648,outside_pjm,False,outside_pjm
+2018:36,2018-10-12,05000389,"St. Lucie Plant, Unit 2",53665,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181012en.html#en53665,outside_pjm,False,outside_pjm
+2018:37,2018-10-19,05000331,Duane Arnold Energy Center,53676,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181019en.html#en53676,outside_pjm,False,outside_pjm
+2018:38,2018-10-19,05000269,"Oconee Nuclear Station, Unit 1",53677,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181022en.html#en53677,outside_pjm,False,outside_pjm
+2018:39,2018-10-27,05000390,"Watts Bar Nuclear Plant, Unit 1",53697,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181027en.html#en53697,outside_pjm,False,outside_pjm
+2018:40,2018-10-28,05000461,"Clinton Power Station, Unit 1",53698,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181029en.html#en53698,outside_pjm,False,outside_pjm
+2018:41,2018-10-29,05000335,"St. Lucie Plant, Unit 1",53703,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181029en.html#en53703,outside_pjm,False,outside_pjm
+2018:42,2018-11-10,05000458,"River Bend Station, Unit 1",53732,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181112en.html#en53732,outside_pjm,False,outside_pjm
+2018:43,2018-12-01,05000323,"Diablo Canyon Nuclear Power Plant, Unit 2",53764,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181203en.html#en53764,outside_pjm,False,outside_pjm
+2018:44,2018-12-05,05000266,"Point Beach Nuclear Plant, Unit 1",53779,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181205en.html#en53779,outside_pjm,False,outside_pjm
+2018:45,2018-12-12,05000416,"Grand Gulf Nuclear Station, Unit 1",53788,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181212en.html#en53788,outside_pjm,False,outside_pjm
+2018:46,2018-12-18,05000313,"Arkansas Nuclear One, Unit 1",53793,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2018/20181218en.html#en53793,outside_pjm,False,outside_pjm
+2019:1,2019-01-03,05000255,Palisades Nuclear Plant,53813,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190104en.html#en53813,outside_pjm,False,outside_pjm
+2019:2,2019-01-09,05000255,Palisades Nuclear Plant,53819,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190109en.html#en53819,outside_pjm,False,outside_pjm
+2019:3,2019-01-31,05000311,"Salem Nuclear Generating Station, Unit 2",53852,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190131en.html#en53852,pjm,True,
+2019:4,2019-02-23,05000416,"Grand Gulf Nuclear Station, Unit 1",53894,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190225en.html#en53894,outside_pjm,False,outside_pjm
+2019:5,2019-02-25,05000440,"Perry Nuclear Power Plant, Unit 1",53896,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190225en.html#en53896,pjm,False,initial_power_below_threshold_or_unknown
+2019:6,2019-03-02,05000446,"Comanche Peak Nuclear Power Plant, Unit 2",53906,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190304en.html#en53906,outside_pjm,False,outside_pjm
+2019:7,2019-03-02,05000339,"North Anna Power Station, Unit 2",53908,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190304en.html#en53908,pjm,False,planned
+2019:8,2019-03-09,05000296,"Browns Ferry Nuclear Plant, Unit 3",53923,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190311en.html#en53923,outside_pjm,False,outside_pjm
+2019:9,2019-03-15,05000247,"Indian Point Nuclear Generating, Unit 2",53937,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190318en.html#en53937,outside_pjm,False,outside_pjm
+2019:10,2019-03-24,05000366,"Edwin I. Hatch Nuclear Plant, Unit 2",53953,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190325en.html#en53953,outside_pjm,False,outside_pjm
+2019:11,2019-03-24,05000247,"Indian Point Nuclear Generating, Unit 2",53954,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190325en.html#en53954,outside_pjm,False,outside_pjm
+2019:12,2019-03-28,05000325,"Brunswick Steam Electric Plant, Unit 1",53961,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190329en.html#en53961,outside_pjm,False,nrc_retracted
+2019:13,2019-03-30,05000324,"Brunswick Steam Electric Plant, Unit 2",53966,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190401en.html#en53966,outside_pjm,False,outside_pjm
+2019:14,2019-03-30,05000425,"Vogtle Electric Generating Plant, Unit 2",53967,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190401en.html#en53967,outside_pjm,False,outside_pjm
+2019:15,2019-04-14,05000220,"Nine Mile Point Nuclear Station, Unit 1",53998,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190415en.html#en53998,outside_pjm,False,outside_pjm
+2019:16,2019-04-14,05000327,"Sequoyah Nuclear Plant, Unit 1",53999,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190415en.html#en53999,outside_pjm,False,outside_pjm
+2019:17,2019-04-20,05000331,Duane Arnold Energy Center,54012,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190422en.html#en54012,outside_pjm,False,outside_pjm
+2019:18,2019-04-21,05000325,"Brunswick Steam Electric Plant, Unit 1",54016,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190422en.html#en54016,outside_pjm,False,outside_pjm
+2019:19,2019-04-25,05000335,"St. Lucie Plant, Unit 1",54027,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190426en.html#en54027,outside_pjm,False,outside_pjm
+2019:20,2019-04-29,05000220,"Nine Mile Point Nuclear Station, Unit 1",54035,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190430en.html#en54035,outside_pjm,False,outside_pjm
+2019:21,2019-05-03,05000369,"McGuire Nuclear Station, Unit 1",54047,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190506en.html#en54047,outside_pjm,False,outside_pjm
+2019:22,2019-05-09,05000237,"Dresden Nuclear Power Station, Unit 2",54054,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190510en.html#en54054,pjm,True,
+2019:23,2019-05-12,05000416,"Grand Gulf Nuclear Station, Unit 1",54062,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190513en.html#en54062,outside_pjm,False,outside_pjm
+2019:24,2019-05-16,05000382,"Waterford Steam Electric Station, Unit 3",54068,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190517en.html#en54068,outside_pjm,False,outside_pjm
+2019:25,2019-05-17,05000293,Pilgrim Nuclear Power Station,54071,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190520en.html#en54071,outside_pjm,False,outside_pjm
+2019:27,2019-05-17,05000483,Callaway Plant,54069,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190517en.html#en54069,outside_pjm,False,nrc_retracted
+2019:26,2019-05-18,05000250,"Turkey Point Nuclear Generating Station, Unit 3",54072,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190520en.html#en54072,outside_pjm,False,outside_pjm
+2019:28,2019-05-22,05000391,"Watts Bar Nuclear Plant, Unit 2",54077,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190522en.html#en54077,outside_pjm,False,outside_pjm
+2019:29,2019-05-26,05000368,"Arkansas Nuclear One, Unit 2",54091,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190528en.html#en54091,outside_pjm,False,outside_pjm
+2019:30,2019-05-31,05000458,"River Bend Station, Unit 1",54096,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190603en.html#en54096,outside_pjm,False,outside_pjm
+2019:31,2019-06-04,05000353,"Limerick Generating Station, Unit 2",54098,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190604en.html#en54098,pjm,False,ambiguous
+2019:32,2019-07-19,05000425,"Vogtle Electric Generating Plant, Unit 2",54175,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190722en.html#en54175,outside_pjm,False,outside_pjm
+2019:33,2019-07-21,05000316,"Donald C. Cook Nuclear Plant, Unit 2",54176,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190722en.html#en54176,pjm,False,initial_power_below_threshold_or_unknown
+2019:34,2019-07-27,05000440,"Perry Nuclear Power Plant, Unit 1",54185,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190729en.html#en54185,pjm,True,
+2019:35,2019-08-03,05000461,"Clinton Power Station, Unit 1",54197,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190805en.html#en54197,outside_pjm,False,outside_pjm
+2019:36,2019-08-03,05000354,"Hope Creek Generating Station, Unit 1",54198,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190805en.html#en54198,pjm,False,initial_power_below_threshold_or_unknown
+2019:37,2019-08-11,05000311,"Salem Nuclear Generating Station, Unit 2",54211,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190812en.html#en54211,pjm,False,initial_power_below_threshold_or_unknown
+2019:38,2019-08-11,05000261,"H. B. Robinson Steam Electric Plant, Unit 2",54212,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190812en.html#en54212,outside_pjm,False,outside_pjm
+2019:39,2019-08-16,05000529,"Palo Verde Nuclear Generating Station, Unit 2",54224,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190819en.html#en54224,outside_pjm,False,outside_pjm
+2019:40,2019-08-25,05000254,"Quad Cities Nuclear Power Station, Unit 1",54239,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190826en.html#en54239,pjm,True,
+2019:41,2019-08-27,05000327,"Sequoyah Nuclear Plant, Unit 1",54242,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190827en.html#en54242,outside_pjm,False,outside_pjm
+2019:42,2019-08-31,05000390,"Watts Bar Nuclear Plant, Unit 1",54252,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190903en.html#en54252,outside_pjm,False,outside_pjm
+2019:43,2019-09-07,05000335,"St. Lucie Plant, Unit 1",54262,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190908en.html#en54262,outside_pjm,False,outside_pjm
+2019:44,2019-09-07,05000346,"Davis-Besse Nuclear Power Station, Unit 1",54263,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190908en.html#en54263,pjm,True,
+2019:45,2019-09-21,05000364,"Joseph M. Farley Nuclear Plant, Unit 2",54287,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190923en.html#en54287,outside_pjm,False,outside_pjm
+2019:46,2019-09-23,05000456,"Braidwood Station, Unit 1",54289,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20190924en.html#en54289,pjm,True,
+2019:47,2019-10-01,05000260,"Browns Ferry Nuclear Plant, Unit 2",54302,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191001en.html#en54302,outside_pjm,False,outside_pjm
+2019:48,2019-11-04,05000334,"Beaver Valley Power Station, Unit 1",54369,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191105en.html#en54369,pjm,False,initial_power_below_threshold_or_unknown
+2019:49,2019-12-12,05000328,"Sequoyah Nuclear Plant, Unit 2",54438,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200304en.html#en54438,outside_pjm,False,outside_pjm
+2019:50,2019-12-27,05000336,"Millstone Power Station, Unit 2",54457,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2019/20191230en.html#en54457,outside_pjm,False,outside_pjm
+2020:1,2020-01-01,05000446,"Comanche Peak Nuclear Power Plant, Unit 2",54460,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200102en.html#en54460,outside_pjm,False,outside_pjm
+2020:2,2020-01-31,05000333,James A. FitzPatrick Nuclear Power Plant,54503,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200203en.html#en54503,outside_pjm,False,outside_pjm
+2020:3,2020-02-12,05000413,"Catawba Nuclear Station, Unit 1",54523,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200213en.html#en54523,outside_pjm,False,outside_pjm
+2020:4,2020-02-14,05000388,"Susquehanna Steam Electric Station, Unit 2",54525,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200214en.html#en54525,pjm,False,ambiguous
+2020:5,2020-02-19,05000390,"Watts Bar Nuclear Plant, Unit 1",54532,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200220en.html#en54532,outside_pjm,False,outside_pjm
+2020:6,2020-03-03,05000529,"Palo Verde Nuclear Generating Station, Unit 2",54560,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200304en.html#en54560,outside_pjm,False,outside_pjm
+2020:7,2020-03-04,05000410,"Nine Mile Point Nuclear Station, Unit 2",54562,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200305en.html#en54562,outside_pjm,False,outside_pjm
+2020:8,2020-03-22,05000325,"Brunswick Steam Electric Plant, Unit 1",54597,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200323en.html#en54597,outside_pjm,False,outside_pjm
+2020:9,2020-03-23,05000400,"Shearon Harris Nuclear Power Plant, Unit 1",54599,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200324en.html#en54599,outside_pjm,False,outside_pjm
+2020:10,2020-03-25,05000272,"Salem Nuclear Generating Station, Unit 1",54607,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200325en.html#en54607,pjm,False,initial_power_below_threshold_or_unknown
+2020:11,2020-03-25,05000346,"Davis-Besse Nuclear Power Station, Unit 1",54611,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200326en.html#en54611,pjm,False,initial_power_below_threshold_or_unknown
+2020:12,2020-04-01,05000423,"Millstone Power Station, Unit 3",54631,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200402en.html#en54631,outside_pjm,False,outside_pjm
+2020:13,2020-04-04,05000483,Callaway Plant,54639,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200406en.html#en54639,outside_pjm,False,outside_pjm
+2020:14,2020-04-10,05000287,"Oconee Nuclear Station, Unit 3",54661,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200413en.html#en54661,outside_pjm,False,outside_pjm
+2020:15,2020-04-13,05000423,"Millstone Power Station, Unit 3",54663,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200414en.html#en54663,outside_pjm,False,outside_pjm
+2020:16,2020-05-03,05000387,"Susquehanna Steam Electric Station, Unit 1",54691,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200504en.html#en54691,pjm,False,initial_power_below_threshold_or_unknown
+2020:17,2020-05-13,05000327,"Sequoyah Nuclear Plant, Unit 1",54708,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200513en.html#en54708,outside_pjm,False,outside_pjm
+2020:18,2020-05-25,05000416,"Grand Gulf Nuclear Station, Unit 1",54725,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200525en.html#en54725,outside_pjm,False,outside_pjm
+2020:19,2020-05-29,05000443,"Seabrook Station, Unit 1",54731,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200529en.html#en54731,outside_pjm,False,outside_pjm
+2020:20,2020-06-06,05000443,"Seabrook Station, Unit 1",54740,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200608en.html#en54740,outside_pjm,False,outside_pjm
+2020:21,2020-07-05,05000251,"Turkey Point Nuclear Generating Station, Unit 4",54762,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200706en.html#en54762,outside_pjm,False,outside_pjm
+2020:22,2020-07-17,05000323,"Diablo Canyon Nuclear Power Plant, Unit 2",54789,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200720en.html#en54789,outside_pjm,False,outside_pjm
+2020:23,2020-07-20,05000260,"Browns Ferry Nuclear Plant, Unit 2",54794,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200721en.html#en54794,outside_pjm,False,outside_pjm
+2020:24,2020-07-21,05000259,"Browns Ferry Nuclear Plant, Unit 1",54795,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200722en.html#en54795,outside_pjm,False,outside_pjm
+2020:25,2020-08-03,05000325,"Brunswick Steam Electric Plant, Unit 1",54812,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200804en.html#en54812,outside_pjm,False,outside_pjm
+2020:26,2020-08-08,05000416,"Grand Gulf Nuclear Station, Unit 1",54824,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200810en.html#en54824,outside_pjm,False,outside_pjm
+2020:27,2020-08-10,05000331,Duane Arnold Energy Center,54826,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200811en.html#en54826,outside_pjm,False,outside_pjm
+2020:28,2020-08-13,05000400,"Shearon Harris Nuclear Power Plant, Unit 1",54834,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200814en.html#en54834,outside_pjm,False,outside_pjm
+2020:29,2020-08-17,05000250,"Turkey Point Nuclear Generating Station, Unit 3",54839,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200818en.html#en54839,outside_pjm,False,outside_pjm
+2020:30,2020-08-19,05000250,"Turkey Point Nuclear Generating Station, Unit 3",54844,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200820en.html#en54844,outside_pjm,False,outside_pjm
+2020:31,2020-08-20,05000250,"Turkey Point Nuclear Generating Station, Unit 3",54847,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200821en.html#en54847,outside_pjm,False,outside_pjm
+2020:32,2020-08-21,05000458,"River Bend Station, Unit 1",54849,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200824en.html#en54849,outside_pjm,False,outside_pjm
+2020:33,2020-08-24,05000416,"Grand Gulf Nuclear Station, Unit 1",54855,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200825en.html#en54855,outside_pjm,False,outside_pjm
+2020:34,2020-08-26,05000282,"Prairie Island Nuclear Generating Plant, Unit 1",54859,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200827en.html#en54859,outside_pjm,False,outside_pjm
+2020:35,2020-09-04,05000316,"Donald C. Cook Nuclear Plant, Unit 2",54885,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200907en.html#en54885,pjm,True,
+2020:36,2020-09-08,05000413,"Catawba Nuclear Station, Unit 1",54888,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200909en.html#en54888,outside_pjm,False,outside_pjm
+2020:37,2020-09-27,05000483,Callaway Plant,54916,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20200928en.html#en54916,outside_pjm,False,outside_pjm
+2020:38,2020-10-12,05000316,"Donald C. Cook Nuclear Plant, Unit 2",54944,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201012en.html#en54944,pjm,True,
+2020:39,2020-11-01,05000298,Cooper Nuclear Station ,54976,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201102en.html#en54976,outside_pjm,False,outside_pjm
+2020:40,2020-11-02,05000382,"Waterford Steam Electric Station, Unit 3",54978,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201103en.html#en54978,outside_pjm,False,outside_pjm
+2020:41,2020-11-06,05000416,"Grand Gulf Nuclear Station, Unit 1",54986,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201106en.html#en54986,outside_pjm,False,outside_pjm
+2020:42,2020-11-12,05000425,"Vogtle Electric Generating Plant, Unit 2",54995,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201112en.html#en54995,outside_pjm,False,outside_pjm
+2020:43,2020-11-13,05000352,"Limerick Generating Station, Unit 1",54996,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201113en.html#en54996,pjm,True,
+2020:44,2020-12-10,05000368,"Arkansas Nuclear One, Unit 2",55028,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201211en.html#en55028,outside_pjm,False,outside_pjm
+2020:45,2020-12-11,05000416,"Grand Gulf Nuclear Station, Unit 1",55030,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201214en.html#en55030,outside_pjm,False,outside_pjm
+2020:46,2020-12-16,05000400,"Shearon Harris Nuclear Power Plant, Unit 1",55038,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201217en.html#en55038,outside_pjm,False,outside_pjm
+2020:47,2020-12-24,05000483,Callaway Plant,55049,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2020/20201225en.html#en55049,outside_pjm,False,outside_pjm
+2021:1,2021-01-20,05000389,"St. Lucie Plant, Unit 2",55078,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210121en.html#en55078,outside_pjm,False,outside_pjm
+2021:2,2021-02-15,05000498,"South Texas Project, Unit 1",55104,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210216en.html#en55104,outside_pjm,False,outside_pjm
+2021:3,2021-02-26,05000529,"Palo Verde Nuclear Generating Station, Unit 2",55114,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210301en.html#en55114,outside_pjm,False,outside_pjm
+2021:4,2021-03-01,05000250,"Turkey Point Nuclear Generating Station, Unit 3",55117,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210302en.html#en55117,outside_pjm,False,outside_pjm
+2021:5,2021-03-14,05000313,"Arkansas Nuclear One, Unit 1",55138,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210315en.html#en55138,outside_pjm,False,outside_pjm
+2021:6,2021-03-17,05000391,"Watts Bar Nuclear Plant, Unit 2",55143,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210318en.html#en55143,outside_pjm,False,outside_pjm
+2021:7,2021-03-21,05000318,"Calvert Cliffs Nuclear Power Plant, Unit 2",55147,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210323en.html#en55147,pjm,False,initial_power_below_threshold_or_unknown
+2021:8,2021-03-25,05000458,"River Bend Station, Unit 1",55154,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210326en.html#en55154,outside_pjm,False,outside_pjm
+2021:9,2021-04-02,05000458,"River Bend Station, Unit 1",55169,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210405en.html#en55169,outside_pjm,False,outside_pjm
+2021:10,2021-04-22,05000348,"Joseph M. Farley Nuclear Plant, Unit 1",55206,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210423en.html#en55206,outside_pjm,False,outside_pjm
+2021:11,2021-05-06,05000338,"North Anna Power Station, Unit 1",55239,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210507en.html#en55239,pjm,False,initial_power_below_threshold_or_unknown
+2021:12,2021-05-12,05000482,"Wolf Creek Generating Station, Unit 1",55252,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210513en.html#en55252,outside_pjm,False,outside_pjm
+2021:13,2021-05-19,05000529,"Palo Verde Nuclear Generating Station, Unit 2",55265,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210520en.html#en55265,outside_pjm,False,outside_pjm
+2021:14,2021-05-24,05000327,"Sequoyah Nuclear Plant, Unit 1",55272,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210525en.html#en55272,outside_pjm,False,outside_pjm
+2021:15,2021-06-07,05000446,"Comanche Peak Nuclear Power Plant, Unit 2",55295,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210608en.html#en55295,outside_pjm,False,outside_pjm
+2021:16,2021-06-21,05000456,"Braidwood Station, Unit 1",55320,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210622en.html#en55320,pjm,True,
+2021:17,2021-06-22,05000316,"Donald C. Cook Nuclear Plant, Unit 2",55322,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210624en.html#en55322,pjm,True,
+2021:18,2021-07-08,05000346,"Davis-Besse Nuclear Power Station, Unit 1",55346,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210712en.html#en55346,pjm,True,
+2021:19,2021-07-21,05000387,"Susquehanna Steam Electric Station, Unit 1",55370,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210722en.html#en55370,pjm,True,
+2021:20,2021-07-31,05000266,"Point Beach Nuclear Plant, Unit 1",55390,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210802en.html#en55390,outside_pjm,False,outside_pjm
+2021:21,2021-08-03,05000321,"Edwin I. Hatch Nuclear Plant, Unit 1",55394,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210804en.html#en55394,outside_pjm,False,outside_pjm
+2021:22,2021-08-18,05000482,"Wolf Creek Generating Station, Unit 1",55416,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20210819en.html#en55416,outside_pjm,False,outside_pjm
+2021:23,2021-10-05,05000412,"Beaver Valley Power Station, Unit 2",55507,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211006en.html#en55507,pjm,True,
+2021:24,2021-10-11,05000388,"Susquehanna Steam Electric Station, Unit 2",55514,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211013en.html#en55514,pjm,True,
+2021:25,2021-10-15,05000323,"Diablo Canyon Nuclear Power Plant, Unit 2",55526,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211018en.html#en55526,outside_pjm,False,outside_pjm
+2021:26,2021-10-16,05000249,"Dresden Nuclear Power Station, Unit 3",55527,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211018en.html#en55527,pjm,True,
+2021:27,2021-11-12,05000412,"Beaver Valley Power Station, Unit 2",55572,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211115en.html#en55572,pjm,False,initial_power_below_threshold_or_unknown
+2021:28,2021-11-14,05000277,"Peach Bottom Atomic Power Station, Unit 2",55575,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211115en.html#en55575,pjm,True,
+2021:29,2021-11-15,05000395,"Virgil C. Summer Nuclear Station, Unit 1",55580,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211116en.html#en55580,outside_pjm,False,outside_pjm
+2021:30,2021-11-17,05000412,"Beaver Valley Power Station, Unit 2",55586,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211118en.html#en55586,pjm,True,
+2021:31,2021-11-21,05000318,"Calvert Cliffs Nuclear Power Plant, Unit 2",55597,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211122en.html#en55597,pjm,True,
+2021:32,2021-11-29,05000313,"Arkansas Nuclear One, Unit 1",55614,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211130en.html#en55614,outside_pjm,False,outside_pjm
+2021:33,2021-11-30,05000387,"Susquehanna Steam Electric Station, Unit 1",55616,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211201en.html#en55616,pjm,False,initial_power_below_threshold_or_unknown
+2021:34,2021-12-06,05000530,"Palo Verde Nuclear Generating Station, Unit 3",55626,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211207en.html#en55626,outside_pjm,False,outside_pjm
+2021:35,2021-12-10,05000270,"Oconee Nuclear Station, Unit 2",55638,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211213en.html#en55638,outside_pjm,False,outside_pjm
+2021:36,2021-12-10,05000335,"St. Lucie Plant, Unit 1",55641,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211213en.html#en55641,outside_pjm,False,outside_pjm
+2021:37,2021-12-29,05000321,"Edwin I. Hatch Nuclear Plant, Unit 1",55679,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2021/20211230en.html#en55679,outside_pjm,False,outside_pjm
+2022:1,2022-01-03,05000318,"Calvert Cliffs Nuclear Power Plant, Unit 2",55684,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220104en.html#en55684,pjm,True,
+2022:2,2022-01-07,05000483,Callaway Plant,55698,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220110en.html#en55698,outside_pjm,False,outside_pjm
+2022:3,2022-02-04,05000341,"Fermi, Unit 2",55732,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220207en.html#en55732,outside_pjm,False,outside_pjm
+2022:4,2022-02-05,05000270,"Oconee Nuclear Station, Unit 2",55733,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220207en.html#en55733,outside_pjm,False,outside_pjm
+2022:5,2022-02-18,05000370,"McGuire Nuclear Station, Unit 2",55748,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220222en.html#en55748,outside_pjm,False,outside_pjm
+2022:6,2022-02-21,05000270,"Oconee Nuclear Station, Unit 2",55750,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220223en.html#en55750,outside_pjm,False,outside_pjm
+2022:7,2022-04-05,05000410,"Nine Mile Point Nuclear Station, Unit 2",55821,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220406en.html#en55821,outside_pjm,False,outside_pjm
+2022:8,2022-04-14,05000338,"North Anna Power Station, Unit 1",55843,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220415en.html#en55843,pjm,True,
+2022:9,2022-04-23,05000414,"Catawba Nuclear Station, Unit 2",55856,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220425en.html#en55856,outside_pjm,False,outside_pjm
+2022:10,2022-04-29,05000400,"Shearon Harris Nuclear Power Plant, Unit 1",55868,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220502en.html#en55868,outside_pjm,False,outside_pjm
+2022:11,2022-05-03,05000424,"Vogtle Electric Generating Plant, Unit 1",55875,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220504en.html#en55875,outside_pjm,False,outside_pjm
+2022:12,2022-05-16,05000277,"Peach Bottom Atomic Power Station, Unit 2",55899,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220517en.html#en55899,pjm,True,
+2022:13,2022-05-23,05000387,"Susquehanna Steam Electric Station, Unit 1",55909,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220524en.html#en55909,pjm,True,
+2022:14,2022-05-24,05000315,"Donald C. Cook Nuclear Plant, Unit 1",55910,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220525en.html#en55910,pjm,False,initial_power_below_threshold_or_unknown
+2022:15,2022-06-15,05000334,"Beaver Valley Power Station, Unit 1",55943,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220616en.html#en55943,pjm,True,
+2022:16,2022-06-24,05000382,"Waterford Steam Electric Station, Unit 3",55963,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220627en.html#en55963,outside_pjm,False,outside_pjm
+2022:17,2022-06-24,05000341,"Fermi, Unit 2",55964,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220627en.html#en55964,outside_pjm,False,outside_pjm
+2022:18,2022-06-30,05000416,"Grand Gulf Nuclear Station, Unit 1",55973,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220701en.html#en55973,outside_pjm,False,outside_pjm
+2022:19,2022-07-04,05000265,"Quad Cities Nuclear Power Station, Unit 2",55975,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220705en.html#en55975,pjm,True,
+2022:20,2022-07-12,05000237,"Dresden Nuclear Power Station, Unit 2",55988,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220713en.html#en55988,pjm,False,ambiguous
+2022:21,2022-07-18,05000482,"Wolf Creek Generating Station, Unit 1",56005,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220719en.html#en56005,outside_pjm,False,outside_pjm
+2022:22,2022-08-03,05000348,"Joseph M. Farley Nuclear Plant, Unit 1",56028,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220804en.html#en56028,outside_pjm,False,outside_pjm
+2022:23,2022-08-27,05000339,"North Anna Power Station, Unit 2",56073,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220829en.html#en56073,pjm,False,nrc_retracted
+2022:24,2022-08-28,05000400,"Shearon Harris Nuclear Power Plant, Unit 1",56075,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220829en.html#en56075,outside_pjm,False,outside_pjm
+2022:25,2022-08-28,05000315,"Donald C. Cook Nuclear Plant, Unit 1",56076,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220829en.html#en56076,pjm,True,
+2022:26,2022-09-02,05000335,"St. Lucie Plant, Unit 1",56087,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220906en.html#en56087,outside_pjm,False,outside_pjm
+2022:27,2022-09-05,05000445,"Comanche Peak Nuclear Power Plant, Unit 1",56091,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220907en.html#en56091,outside_pjm,False,outside_pjm
+2022:28,2022-09-26,05000333,James A. FitzPatrick Nuclear Power Plant,56119,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220927en.html#en56119,outside_pjm,False,nrc_retracted
+2022:29,2022-09-26,05000374,"LaSalle County Station, Unit  2",56120,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20220927en.html#en56120,pjm,True,
+2022:30,2022-10-24,05000414,"Catawba Nuclear Station, Unit 2",56177,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221025en.html#en56177,outside_pjm,False,outside_pjm
+2022:31,2022-10-30,05000400,"Shearon Harris Nuclear Power Plant, Unit 1",56189,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221031en.html#en56189,outside_pjm,False,outside_pjm
+2022:32,2022-11-04,05000265,"Quad Cities Nuclear Power Station, Unit 2",56210,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221107en.html#en56210,pjm,True,
+2022:33,2022-11-10,05000316,"Donald C. Cook Nuclear Plant, Unit 2",56216,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221114en.html#en56216,pjm,False,initial_power_below_threshold_or_unknown
+2022:34,2022-11-12,05000298,Cooper Nuclear Station ,56220,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221114en.html#en56220,outside_pjm,False,outside_pjm
+2022:35,2022-12-16,05000298,Cooper Nuclear Station ,56278,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221219en.html#en56278,outside_pjm,False,outside_pjm
+2022:36,2022-12-19,05000416,"Grand Gulf Nuclear Station, Unit 1",56282,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221221en.html#en56282,outside_pjm,False,outside_pjm
+2022:37,2022-12-24,05000311,"Salem Nuclear Generating Station, Unit 2",56286,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2022/20221227en.html#en56286,pjm,True,
+2023:1,2023-01-05,05000440,"Perry Nuclear Power Plant, Unit 1",56298,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230106en.html#en56298,pjm,True,
+2023:2,2023-01-31,05000461,"Clinton Power Station, Unit 1",56328,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230202en.html#en56328,outside_pjm,False,outside_pjm
+2023:3,2023-02-01,05000348,"Joseph M. Farley Nuclear Plant, Unit 1",56329,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230202en.html#en56329,outside_pjm,False,outside_pjm
+2023:4,2023-02-14,05000313,"Arkansas Nuclear One, Unit 1",56351,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230215en.html#en56351,outside_pjm,False,outside_pjm
+2023:5,2023-03-15,05200025,"Vogtle Electric Generating Plant, Unit 3",56414,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230317en.html#en56414,outside_pjm,False,outside_pjm
+2023:6,2023-03-31,05000366,"Edwin I. Hatch Nuclear Plant, Unit 2",56446,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230403en.html#en56446,outside_pjm,False,outside_pjm
+2023:7,2023-04-05,05000395,"Virgil C. Summer Nuclear Station, Unit 1",56453,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230407en.html#en56453,outside_pjm,False,outside_pjm
+2023:8,2023-04-08,05000528,"Palo Verde Nuclear Generating Station, Unit 1",56459,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230410en.html#en56459,outside_pjm,False,outside_pjm
+2023:9,2023-04-10,05200025,"Vogtle Electric Generating Plant, Unit 3",56460,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230411en.html#en56460,outside_pjm,False,outside_pjm
+2023:10,2023-04-20,05000325,"Brunswick Steam Electric Plant, Unit 1",56478,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230421en.html#en56478,outside_pjm,False,outside_pjm
+2023:11,2023-05-02,05200025,"Vogtle Electric Generating Plant, Unit 3",56497,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230503en.html#en56497,outside_pjm,False,outside_pjm
+2023:12,2023-05-20,05000259,"Browns Ferry Nuclear Plant, Unit 1",56531,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230522en.html#en56531,outside_pjm,False,outside_pjm
+2023:13,2023-05-27,05000306,"Prairie Island Nuclear Generating Plant, Unit 2",56543,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230530en.html#en56543,outside_pjm,False,outside_pjm
+2023:14,2023-05-30,05000423,"Millstone Power Station, Unit 3",56544,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230531en.html#en56544,outside_pjm,False,outside_pjm
+2023:15,2023-06-02,05000529,"Palo Verde Nuclear Generating Station, Unit 2",56551,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230605en.html#en56551,outside_pjm,False,outside_pjm
+2023:16,2023-06-16,05000445,"Comanche Peak Nuclear Power Plant, Unit 1",56580,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230620en.html#en56580,outside_pjm,False,outside_pjm
+2023:17,2023-06-22,05000261,"H. B. Robinson Steam Electric Plant, Unit 2",56585,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230623en.html#en56585,outside_pjm,False,outside_pjm
+2023:18,2023-06-27,05000391,"Watts Bar Nuclear Plant, Unit 2",56593,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230628en.html#en56593,outside_pjm,False,outside_pjm
+2023:19,2023-07-09,05200025,"Vogtle Electric Generating Plant, Unit 3",56614,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230710en.html#en56614,outside_pjm,False,outside_pjm
+2023:20,2023-07-21,05200025,"Vogtle Electric Generating Plant, Unit 3",56632,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230724en.html#en56632,outside_pjm,False,outside_pjm
+2023:21,2023-07-30,05000443,"Seabrook Station, Unit 1",56645,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230731en.html#en56645,outside_pjm,False,outside_pjm
+2023:22,2023-08-04,05000250,"Turkey Point Nuclear Generating Station, Unit 3",56658,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230807en.html#en56658,outside_pjm,False,outside_pjm
+2023:23,2023-08-04,05000391,"Watts Bar Nuclear Plant, Unit 2",56660,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230807en.html#en56660,outside_pjm,False,outside_pjm
+2023:24,2023-08-10,05000440,"Perry Nuclear Power Plant, Unit 1",56673,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230811en.html#en56673,pjm,True,
+2023:25,2023-08-11,05000265,"Quad Cities Nuclear Power Station, Unit 2",56676,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230814en.html#en56676,pjm,True,
+2023:26,2023-08-22,05000424,"Vogtle Electric Generating Plant, Unit 1",56692,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230823en.html#en56692,outside_pjm,False,outside_pjm
+2023:27,2023-09-02,05000410,"Nine Mile Point Nuclear Station, Unit 2",56710,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230905en.html#en56710,outside_pjm,False,outside_pjm
+2023:28,2023-09-09,05000244,R.E. Ginna Nuclear Power Plant,56731,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230911en.html#en56731,outside_pjm,False,outside_pjm
+2023:29,2023-09-22,05000250,"Turkey Point Nuclear Generating Station, Unit 3",56755,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230925en.html#en56755,outside_pjm,False,outside_pjm
+2023:30,2023-09-27,05000263,"Monticello Nuclear Generating Plant, Unit 1",56759,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20230928en.html#en56759,outside_pjm,False,outside_pjm
+2023:31,2023-09-30,05000275,"Diablo Canyon Nuclear Power Plant, Unit 1",56769,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231002en.html#en56769,outside_pjm,False,outside_pjm
+2023:32,2023-10-12,05000244,R.E. Ginna Nuclear Power Plant,56790,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231013en.html#en56790,outside_pjm,False,outside_pjm
+2023:33,2023-10-19,05000282,"Prairie Island Nuclear Generating Plant, Unit 1",56803,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231020en.html#en56803,outside_pjm,False,outside_pjm
+2023:34,2023-10-24,05000250,"Turkey Point Nuclear Generating Station, Unit 3",56813,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231026en.html#en56813,outside_pjm,False,outside_pjm
+2023:35,2023-11-01,05000366,"Edwin I. Hatch Nuclear Plant, Unit 2",56826,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231102en.html#en56826,outside_pjm,False,outside_pjm
+2023:36,2023-11-07,05000318,"Calvert Cliffs Nuclear Power Plant, Unit 2",56839,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231108en.html#en56839,pjm,True,
+2023:37,2023-11-10,05000387,"Susquehanna Steam Electric Station, Unit 1",56846,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231113en.html#en56846,pjm,True,
+2023:38,2023-11-14,05000364,"Joseph M. Farley Nuclear Plant, Unit 2",56852,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231115en.html#en56852,outside_pjm,False,outside_pjm
+2023:39,2023-11-16,05000318,"Calvert Cliffs Nuclear Power Plant, Unit 2",56856,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231117en.html#en56856,pjm,True,
+2023:40,2023-11-17,05000458,"River Bend Station, Unit 1",56863,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231120en.html#en56863,outside_pjm,False,outside_pjm
+2023:41,2023-12-13,05000458,"River Bend Station, Unit 1",56887,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231214en.html#en56887,outside_pjm,False,outside_pjm
+2023:42,2023-12-14,05000354,"Hope Creek Generating Station, Unit 1",56889,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231215en.html#en56889,pjm,False,initial_power_below_threshold_or_unknown
+2023:43,2023-12-16,05000416,"Grand Gulf Nuclear Station, Unit 1",56894,https://www.nrc.gov/reading-rm/doc-collections/event-status/event/2023/20231218en.html#en56894,outside_pjm,False,outside_pjm

@@ -16,13 +16,22 @@ when its contents first became public.
    public stock. The 29 events create **41 issuer-event observations** across
    EXC, CEG, PEG, BRK.B, AEP, D, and TLNE. Ownership does not measure how
    material one unit is to an issuer's earnings.
+   This is the PJM near-full-power scram subset of **260** reviewed NRC
+   candidates in 2018-2023: 193 were outside PJM and 27 failed other study
+   filters. It is not a census of all reactor outages. See the
+   [sample and XLU investigation](xlu_investigation.md).
 2. The scripts audited the exact [NRC Event Notification Report](https://www.nrc.gov/documents-reports/document-collections/events-reports-associated-with/event-notification-reports)
    HTML pinned in this project's source manifests. They matched each event
    number and parsed the report's `Notification Date` and `Notification Time`.
    All 40 NRC receipt times parsed. The median delay from reviewed trip onset
    to NRC receipt is **2.98 hours** (range 1.25-3.98 hours). The public posting
    time and any earlier independently verified public release remain unknown
-   for **all 40**.
+   for **all 40**. The NRC describes its notification system as tracking
+   [incoming reports internally](https://www.nrc.gov/education-regulatory-research/glossary/event-notification-system),
+   and its [data catalog](https://www.nrc.gov/documents-reports/nrc-data)
+   calls this field when the **NRC** was notified. A 2019
+   [NRC question](https://downloads.regulations.gov/NRC-2018-0201-0009/attachment_1.pdf#page=5)
+   describes public website publication as a separate weekday process.
 3. The audited NRC page's date differs from the older ledger URL's date for
    **17 events**. Three audited page dates precede the notification date, so
    even the audited page date cannot identify first publication. Some archived
@@ -109,6 +118,11 @@ mean of +0.096 (p **0.683**) or a quarter-and-weekday null mean of +0.147
 (p **0.797**). There is no clear SPY-relative effect in these daily data.
 These placebo calculations are diagnostics, not causal estimates or trading
 tests.
+
+The [XLU investigation](xlu_investigation.md) decomposes the +0.377-point
+figure, checks event concentration and pre-event factor betas, and identifies
+historical owner-stock overlap in XLU. The association survives those simple
+checks; the publication clock and company-news confounding remain unresolved.
 
 The first-full-session SPY-relative mean is **+0.429** for 15 EXC events and
 **-0.257** for eight CEG events. These periods, companies, and event mixes
