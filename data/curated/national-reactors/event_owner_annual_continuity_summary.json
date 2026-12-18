@@ -1,0 +1,18 @@
+{
+  "event_owner_rows": 463,
+  "events": 260,
+  "status_counts": {
+    "adjacent_survey_disagrees": 28,
+    "both_adjacent_surveys_agree": 260,
+    "dated_override": 3,
+    "no_adjacent_survey_owner_observation": 20,
+    "one_adjacent_survey_agrees": 152
+  },
+  "provisional_ticker_owner_rows": 147,
+  "provisional_continuity_counts": {
+    "both_adjacent_surveys_agree": 93,
+    "no_adjacent_survey_owner_observation": 5,
+    "one_adjacent_survey_agrees": 49
+  },
+  "method": "Adjacent annual EIA-860 comparison only; not a point-in-time legal owner audit."
+}

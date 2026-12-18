@@ -8,7 +8,7 @@
   "events_with_supported_ticker": 94,
   "events_with_provisional_ticker": 127,
   "events_without_suggested_ticker": 44,
-  "events_with_unresolved_owner": 3,
+  "events_with_unresolved_owner": 2,
   "existing_pjm_events_compared": 40,
   "existing_pjm_supported_ticker_matches": 35,
   "existing_pjm_all_candidate_ticker_matches": 40

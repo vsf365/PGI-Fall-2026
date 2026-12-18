@@ -1,0 +1,18 @@
+{
+  "candidate_count": 260,
+  "matched_notices": 260,
+  "legacy_report_date_wrong": 219,
+  "status_counts": {
+    "ambiguous_reviewed": 3,
+    "below_90_initial_power_requires_review": 63,
+    "confirmed_unplanned_near_full_pjm": 40,
+    "near_full_scram_requires_review": 125,
+    "planned_cue_requires_review": 3,
+    "planned_reviewed": 1,
+    "power_or_unit_ambiguous_requires_review": 1,
+    "retracted": 5,
+    "unplanned_reviewed_other_exclusion": 19
+  },
+  "fetch_errors": {},
+  "method": "NRC event number matched to saved report HTML; outside-PJM classifications are conservative triage, not manual confirmations. Public posting timestamp is unavailable."
+}

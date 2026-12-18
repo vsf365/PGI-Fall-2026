@@ -1,0 +1,12 @@
+{
+  "reviewed_candidates": 125,
+  "decision_counts": {
+    "automatic_trip_plannedness_unverified": 14,
+    "fault_trip_text_supported_candidate": 100,
+    "planned_coastdown_exclude_clean_sample": 1,
+    "retracted_exclude": 1,
+    "unknown_trip_intent_during_planned_activity": 4,
+    "unknown_trip_intent_during_testing": 5
+  },
+  "method": "Heuristic NRC narrative text screen, not human confirmation. Trip and possible causal phrase required. Testing/planned-activity cases with unclear trip intent remain unknown. Header event clock is not physical-onset verified; public posting clock is unknown."
+}

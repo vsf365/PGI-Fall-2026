@@ -1,0 +1,17 @@
+{
+  "national_candidate_events": 260,
+  "candidate_dockets": 89,
+  "owner_share_total_min_pct": 100.0,
+  "owner_share_total_max_pct": 100.0,
+  "event_owner_names_covered_by_research": 70,
+  "events_with_supported_ticker": 94,
+  "events_with_provisional_ticker": 127,
+  "events_without_ticker_candidate": 44,
+  "events_with_unresolved_owner": 2,
+  "provisional_endpoint_owner_names": 17,
+  "provisional_endpoint_owner_rows": 147,
+  "annual_survey_owner_rows_requiring_event_date_review": 460,
+  "ticker_rows_with_blank_exchange": 146,
+  "reviewed_pjm_events_matching_all_candidates": 40,
+  "reviewed_pjm_events": 40
+}

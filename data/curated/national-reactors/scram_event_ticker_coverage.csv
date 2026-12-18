@@ -229,7 +229,7 @@ event_id,event_date,docket,reactor,scope,existing_pjm_eligible,owner_share_total
 2023:11,2023-05-02,05200025,"Vogtle Electric Generating Plant, Unit 3",outside_pjm,False,100.0,,SO,3,0
 2023:12,2023-05-20,05000259,"Browns Ferry Nuclear Plant, Unit 1",outside_pjm,False,100.0,,,1,0
 2023:13,2023-05-27,05000306,"Prairie Island Nuclear Generating Plant, Unit 2",outside_pjm,False,100.0,,XEL,0,0
-2023:14,2023-05-30,05000423,"Millstone Power Station, Unit 3",outside_pjm,False,100.0,,D;ENB,1,1
+2023:14,2023-05-30,05000423,"Millstone Power Station, Unit 3",outside_pjm,False,100.0,,D,2,0
 2023:15,2023-06-02,05000529,"Palo Verde Nuclear Generating Station, Unit 2",outside_pjm,False,100.0,,EIX;PNM;PNW,4,0
 2023:16,2023-06-16,05000445,"Comanche Peak Nuclear Power Plant, Unit 1",outside_pjm,False,100.0,VST,,0,0
 2023:17,2023-06-22,05000261,"H. B. Robinson Steam Electric Plant, Unit 2",outside_pjm,False,100.0,,DUK,0,0

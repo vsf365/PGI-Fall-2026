@@ -1,0 +1,12 @@
+{
+  "candidate_events": 260,
+  "existing_40_receipt_crosschecked": 40,
+  "nrc_receipts_verified": 260,
+  "first_public_timestamps_verified": 0,
+  "report_dates_before_receipt_date": 70,
+  "by_scope_status": {
+    "outside_pjm|receipt_verified_public_unverified": 197,
+    "pjm|receipt_verified_public_unverified": 63
+  },
+  "method": "First public posting is never inferred from NRC receipt, report URL date, or current snapshot retrieval."
+}

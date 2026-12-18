@@ -121,7 +121,7 @@ effective intervals where supported, and evidence status.
 national event-level lookup. Of 260 **candidate** scrams, 94 have at least
 one dated, sourced ticker link, 127 have at least one provisional ticker link,
 and 44 have no suggested ticker; these groups overlap where a unit has
-co-owners. Three candidates still have an unresolved *indirect* Green Mountain
+co-owners. Two candidates still have an unresolved *indirect* Green Mountain
 Power interest. The detailed owner/share rows and source status are in
 [`scram_event_ticker_links.csv`](scram_event_ticker_links.csv).
 The new ticker research is not a validated 260-event equity backtest:
@@ -156,6 +156,33 @@ five AEP/D links are deliberately provisional because the broad review used
 [`ticker_comparison_existing_pjm.csv`](ticker_comparison_existing_pjm.csv).
 The original dated [`exposures.csv`](../equity-mapping/exposures.csv) remains
 the reviewed map for those 40 events.
+
+### Subsequent audits and daily equity screen
+
+The [ticker audit](ticker_audit_report.md) checks all 260 event-owner joins
+and exposes the provisional event-date and unresolved-owner queues. The
+[adjacent-year EIA audit](event_owner_annual_continuity_report.md) checks
+all 463 event-owner rows against neighboring survey years and isolates
+28 name/share disagreement rows in documented transition families. The
+[NRC notice review](../../../research/national_reactors/NOTICE_REVIEW.md)
+matched every candidate's event number to a pinned official report; 219
+inherited URL dates pointed to a different report date. It preserves 40
+previously confirmed near-full, unplanned PJM trips and triages 125
+additional near-full scrams that still require case-level review. The
+[follow-up text screen](national_near_full_case_review.csv) identifies 100
+fault-and-trip candidates, 23 unresolved cases, a planned coastdown, and
+one retraction missing from the old ledger. This remains heuristic evidence,
+not a verified unplanned-event or onset-time label. The
+[publication-clock audit](publication_clock_report.md) verifies NRC receipt
+for all 260 but no historical first-public posting time.
+
+The [national equity screen](national_equity_daily_report.md) prices 252
+event/ticker candidate pairs, representing 216 events. Across 89 events
+with strictly supported ticker links, the event-equal mean stock minus SPY
+return on the physical-date-aligned session is −0.005 percentage points;
+the bootstrap interval spans zero. The study also reports first-complete-
+session outcomes after NRC receipt as a timing sensitivity. These are
+retrospective daily outcomes, not a verified announcement-time trading test.
 
 The next mapping work is:
 

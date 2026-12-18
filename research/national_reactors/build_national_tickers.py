@@ -24,7 +24,8 @@ def read_research() -> pd.DataFrame:
     regulated = regulated.rename(columns={"review_status": "research_status"})
     regulated["research_group"] = "regulated"
     regulated["asset_scope"] = ""
-    regulated["exchange"] = ""
+    if "exchange" not in regulated.columns:
+        regulated["exchange"] = ""
     merchant = pd.read_csv(RESEARCH / "ticker_merchant.csv", keep_default_na=False)
     merchant = merchant.rename(columns={"mapping_status": "research_status"})
     merchant["research_group"] = "merchant"

@@ -46,6 +46,15 @@ file has not received the event-by-event review of the 40-trip equity map.
 | [`scram_event_ticker_links.csv`](data/curated/national-reactors/scram_event_ticker_links.csv) | One event-owner-ticker research link | Owner share, parent, ticker, source, and `ticker_status`. May have more than one candidate for an indirect owner. |
 | [`scram_event_ticker_coverage.csv`](data/curated/national-reactors/scram_event_ticker_coverage.csv) | One national scram candidate | Separate supported and provisional ticker lists plus no-stock and unresolved counts. **Not an unplanned-event or trading sample.** |
 | [`ticker_comparison_existing_pjm.csv`](data/curated/national-reactors/ticker_comparison_existing_pjm.csv) | One of the 40 reviewed PJM trips | Comparison of broad candidate mapping with the existing reviewed `public_tickers`. |
+| [`ticker_audit_report.md`](data/curated/national-reactors/ticker_audit_report.md) | National ticker mapping audit | Consistency results and event-date/unresolved review queues; 127 candidate events still have provisional links. |
+| [`event_owner_annual_continuity.csv`](data/curated/national-reactors/event_owner_annual_continuity.csv) | One event-owner share | Comparison with adjacent annual EIA-860 surveys; annual agreement is not event-time legal proof. |
+| [`provisional_ticker_continuity_queue.csv`](data/curated/national-reactors/provisional_ticker_continuity_queue.csv) | One regulated event-owner ticker needing event-date review | Adjacent annual shares plus SEC endpoint links for the 147 provisional owner rows. |
+| [`publication_clock_audit.csv`](data/curated/national-reactors/publication_clock_audit.csv) | One national scram candidate | Physical event, NRC receipt, source snapshot, and separate first-public field. A blank public field is unknown, not receipt time. |
+| [`national_scram_notice_review.csv`](data/curated/national-reactors/national_scram_notice_review.csv) | One national scram candidate | Matched NRC event-notice evidence and conservative initial-power/plannedness triage. |
+| [`national_near_full_case_review.csv`](data/curated/national-reactors/national_near_full_case_review.csv) | One of 125 near-full notice candidates | Affirmative trip/cause text screen, explicit retractions and planned-activity cases; text-supported still needs human verification. |
+| [`national_price_coverage.json`](data/curated/national-reactors/national_price_coverage.json) | One researched stock symbol | Daily adjusted-close coverage and unavailable or reused historical tickers. |
+| [`national_issuer_daily_returns.csv`](data/curated/national-reactors/national_issuer_daily_returns.csv) | One priced candidate event and owner ticker | Physical-date aligned and following-session stock returns versus SPY/XLU. This is a hindsight screen, not a trading return. |
+| [`national_price_missing.csv`](data/curated/national-reactors/national_price_missing.csv) | One event/ticker with no usable daily bars | Explicit price-history gaps. |
 | [`reactor_universe.csv`](data/curated/equity-mapping/reactor_universe.csv) | One of the 20 PJM reactor dockets with eligible trips | Reactor name, event count, event dates, estimated lost MW. **No ticker column.** |
 | [`events_to_map.csv`](data/curated/equity-mapping/events_to_map.csv) | One eligible PJM trip | Event date, onset, docket, lost MW, notice URL. |
 | [`event_coverage.csv`](data/curated/equity-mapping/event_coverage.csv) | One eligible PJM trip | **Fastest ticker lookup:** `public_tickers`, mapping status, and direct-owner share total. |
@@ -57,6 +66,8 @@ The ticker study has a [mapping report](data/curated/equity-mapping/report.md)
 and an [event-study report](data/curated/equity-event-study/report.md). The
 [national report](data/curated/national-reactors/report.md) explains the
 broader outage candidates and the EIA ownership join. The
+[national equity screen](data/curated/national-reactors/national_equity_daily_report.md)
+explains the broader daily-price results and their timing limits. The
 [`research/equity_mapping/`](research/equity_mapping/README.md),
 [`research/equity_event_study/`](research/equity_event_study/README.md), and
 [`research/national_reactors/`](research/national_reactors/README.md) READMEs

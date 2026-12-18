@@ -1,0 +1,11 @@
+event_id,ticker,reason
+2018:19,EE,symbol_or_session_unavailable
+2018:23,EE,symbol_or_session_unavailable
+2018:27,EDF,symbol_or_session_unavailable
+2018:5,EE,symbol_or_session_unavailable
+2019:15,EDF,symbol_or_session_unavailable
+2019:20,EDF,symbol_or_session_unavailable
+2019:39,EE,symbol_or_session_unavailable
+2020:6,EE,symbol_or_session_unavailable
+2020:7,EDF,symbol_or_session_unavailable
+2021:7,EDF,symbol_or_session_unavailable

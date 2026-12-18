@@ -1,0 +1,202 @@
+{
+  "AEE": {
+    "query_symbol": "AEE",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "AEP": {
+    "query_symbol": "AEP",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "BRK.B": {
+    "query_symbol": "BRK-B",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "CEG": {
+    "query_symbol": "CEG",
+    "bars": 501,
+    "first_date": "2022-02-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "D": {
+    "query_symbol": "D",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "DTE": {
+    "query_symbol": "DTE",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "DUK": {
+    "query_symbol": "DUK",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "EDF": {
+    "query_symbol": "EDF.PA",
+    "status": "unavailable",
+    "reason": "YFTzMissingError: $EDF.PA: possibly delisted; no timezone found"
+  },
+  "EE": {
+    "query_symbol": "EE",
+    "status": "unavailable",
+    "reason": "Historical El Paso Electric EE delisted in 2020; Yahoo EE is a different issuer listed in 2022"
+  },
+  "EIX": {
+    "query_symbol": "EIX",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "ENB": {
+    "query_symbol": "ENB",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "ETR": {
+    "query_symbol": "ETR",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "EVRG": {
+    "query_symbol": "EVRG",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "EXC": {
+    "query_symbol": "EXC",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "FE": {
+    "query_symbol": "FE",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "GXP": {
+    "query_symbol": "GXP",
+    "status": "unavailable",
+    "reason": "YFTzMissingError: $GXP: possibly delisted; no timezone found"
+  },
+  "NEE": {
+    "query_symbol": "NEE",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "NRG": {
+    "query_symbol": "NRG",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "PCG": {
+    "query_symbol": "PCG",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "PEG": {
+    "query_symbol": "PEG",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "PNM": {
+    "query_symbol": "TXNM",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "PNW": {
+    "query_symbol": "PNW",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "SCG": {
+    "query_symbol": "SCG",
+    "status": "unavailable",
+    "reason": "YFTzMissingError: $SCG: possibly delisted; no timezone found"
+  },
+  "SO": {
+    "query_symbol": "SO",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "SPY": {
+    "query_symbol": "SPY",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "TLNE": {
+    "query_symbol": "TLN",
+    "bars": 153,
+    "first_date": "2023-06-23",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "VNR": {
+    "query_symbol": "VNR",
+    "status": "unavailable",
+    "reason": "YFTzMissingError: $VNR: possibly delisted; no timezone found"
+  },
+  "VST": {
+    "query_symbol": "VST",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "XEL": {
+    "query_symbol": "XEL",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  },
+  "XLU": {
+    "query_symbol": "XLU",
+    "bars": 1530,
+    "first_date": "2018-01-02",
+    "last_date": "2024-01-31",
+    "status": "downloaded"
+  }
+}

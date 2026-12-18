@@ -9,6 +9,13 @@ python -m research.national_reactors.build_eia_ownership --fetch
 python -m research.national_reactors.ingest_eia860
 python -m research.national_reactors.build_historical_eia_ownership
 python -m research.national_reactors.build_national_tickers
+python -m research.national_reactors.audit_ticker_coverage
+python -m research.national_reactors.audit_owner_continuity
+python -m research.national_reactors.review_scram_notices
+python -m research.national_reactors.review_near_full_cases
+python -m research.national_reactors.audit_publication_clock
+python -m research.national_reactors.collect_national_prices
+python -m research.national_reactors.study_national_equities
 ```
 
 The first command saves immutable NRC annual power-status snapshots under
@@ -50,3 +57,21 @@ lists owner shares and snapshot-date ticker candidates for every NRC name.
 `ticker_comparison_existing_pjm.csv`
 checks the 40 original PJM events against the reviewed equity map. Research
 candidate tickers are kept separate from the reviewed dated exposures.
+
+`audit_ticker_coverage` checks ownership-share joins and the original PJM
+mapping, then writes event-date and unresolved research queues. The
+`audit_owner_continuity` script compares those joins with adjacent EIA-860 annual
+surveys and flags name changes and transactions without claiming event-time
+legal certainty. The NRC notice review and publication-clock audit save source snapshots under ignored
+`data/raw/nrc/` and keep physical onset, NRC receipt, and first-public time
+separate. The publication audit reads and hash-checks the pinned local pages.
+`review_near_full_cases` screens the 125 near-full narratives for affirmative
+trip and possible cause text; its supported subset remains a heuristic
+candidate rather than a human-confirmed unplanned-event set.
+The national price collector pins a daily Yahoo Finance/yfinance
+snapshot and explicitly excludes reused historical `EE`; the daily study
+uses that snapshot to screen physical-date stock returns. See
+`data/curated/national-reactors/national_equity_daily_report.md`. It is not
+an announcement-time or causal trading test.
+[`OPEN_ITEMS.md`](OPEN_ITEMS.md) lists the specific remaining evidence needed
+for a point-in-time national equity test.

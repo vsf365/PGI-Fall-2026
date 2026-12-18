@@ -49,6 +49,10 @@ of the effect of an outage on SO earnings or stock returns.
 
 ## Changes that need event-date handling
 
+- AEP kept ticker **AEP** but [moved its common-stock listing from NYSE to
+  Nasdaq effective October 1, 2020](https://www.sec.gov/Archives/edgar/data/4904/000000490420000069/aep-20200915.htm).
+  The regulated-owner research splits its exchange interval on that date;
+  the parent ticker and its provisional ownership status are unchanged.
 - Evergy Metro was Kansas City Power & Light. Its parent Great Plains Energy
   traded as **GXP** before the June 4, 2018 merger; **EVRG** began trading
   June 5. [2017 Great Plains 10-K](https://www.sec.gov/Archives/edgar/data/54476/000114306818000015/gxp-12312017x10k.htm),
@@ -58,12 +62,15 @@ of the effect of an outage on SO earnings or stock returns.
   January 1, 2019. [2018 transaction announcement](https://www.sec.gov/Archives/edgar/data/754737/000119312518001787/d483957dex991.htm),
   [Dominion closing date](https://www.sec.gov/Archives/edgar/data/715957/000095017023061229/d-ex99_1.htm).
 - Green Mountain Power has a deeper Canadian ownership chain. Valener
-  (**TSX: VNR**) held an indirect interest in Énergir until Noverco acquired
-  it September 27, 2019. Enbridge (**ENB**) had a significant indirect
-  Noverco interest. Both require a measured effective share and event-date
-  review before assignment. Green Mountain's direct EIA stake in Millstone 3
-  is only 1.73%. [Vermont regulator](https://npr-brightspot.s3.amazonaws.com/legacy/sites/vpr/files/201909/PUC-Order-Vermont-Utilities-20190920.pdf),
-  [Valener closing notice](https://www.globenewswire.com/news-release/2019/09/27/1921862/0/en/Valener-Announces-Closing-of-Arrangement.html).
+  (**TSX: VNR**) held an indirect interest in Energir until Noverco acquired
+  it September 27, 2019. Enbridge (**ENB**) held a 38.9% indirect Noverco
+  interest until [its December 30, 2021 sale to Trencap](https://www.enbridge.com/media-center/news/details?id=123704&lang=en).
+  The two 2020 Millstone 3 events retain ENB as an unresolved indirect
+  candidate; the 2023 event has no ENB link. [Enbridge's 2019 filing](https://www.sec.gov/Archives/edgar/data/895728/000089572820000009/ei12312019-10kxdocument.htm)
+  documents the Noverco stake, but an exact event-date economic exposure
+  through Green Mountain's 1.73% Millstone share is not established. See the
+  [Vermont regulator](https://npr-brightspot.s3.amazonaws.com/legacy/sites/vpr/files/201909/PUC-Order-Vermont-Utilities-20190920.pdf)
+  and [Valener closing notice](https://www.globenewswire.com/news-release/2019/09/27/1921862/0/en/Valener-Announces-Closing-of-Arrangement.html).
 - PG&E Corporation (**PCG**) remained NYSE-listed during its 2019–2020
   Chapter 11 case, but the bankruptcy period should be flagged separately
   in any return study. [2019 10-K](https://www.sec.gov/Archives/edgar/data/1004980/000100498020000009/pcg-20191231.htm).
