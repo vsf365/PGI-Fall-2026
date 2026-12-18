@@ -1,0 +1,44 @@
+{
+  "2018": {
+    "source_url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip",
+    "retrieved_at": "2026-12-17T21:05:32.031837+00:00",
+    "raw_path": "data/raw/eia/eia860/eia8602018_46864f69f190.zip",
+    "sha256": "46864f69f190da9a0d1096964984219d7728b4c626c3bc8a48767507632b18df",
+    "bytes": 18295827
+  },
+  "2019": {
+    "source_url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip",
+    "retrieved_at": "2026-12-17T21:05:33.504655+00:00",
+    "raw_path": "data/raw/eia/eia860/eia8602019_6fe0d3785835.zip",
+    "sha256": "6fe0d37858359c50772fbcb1a6cfca0a3fbf442423ddf4e0d33df929caa1ea7b",
+    "bytes": 18767416
+  },
+  "2020": {
+    "source_url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip",
+    "retrieved_at": "2026-12-17T21:05:34.789268+00:00",
+    "raw_path": "data/raw/eia/eia860/eia8602020_ce519fd0b02c.zip",
+    "sha256": "ce519fd0b02c74b8c4231dc023bf07f922ae5f2a018fcaf88914502f61aa89ea",
+    "bytes": 19670508
+  },
+  "2021": {
+    "source_url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip",
+    "retrieved_at": "2026-12-17T21:05:36.173238+00:00",
+    "raw_path": "data/raw/eia/eia860/eia8602021_ac35e582335e.zip",
+    "sha256": "ac35e582335ed5f82c1177361d6e8e82cff083ae85a5ec668815d21e0aef3ee5",
+    "bytes": 20114180
+  },
+  "2022": {
+    "source_url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip",
+    "retrieved_at": "2026-12-17T21:05:37.550170+00:00",
+    "raw_path": "data/raw/eia/eia860/eia8602022_a6f6b00f480c.zip",
+    "sha256": "a6f6b00f480ccfb7436804f5cb9984f27c3e0c20cfcbe9b4ed057285b5a68980",
+    "bytes": 20646976
+  },
+  "2023": {
+    "source_url": "https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip",
+    "retrieved_at": "2026-12-17T21:05:39.090292+00:00",
+    "raw_path": "data/raw/eia/eia860/eia8602023_1447e23e608b.zip",
+    "sha256": "1447e23e608bea1523961542a90eb93ea86715067a37f211282541461049b46f",
+    "bytes": 21237983
+  }
+}

@@ -1,0 +1,41 @@
+event_id,event_date,docket,reactor,scope,existing_pjm_eligible,owner_share_total_pct,supported_tickers,provisional_tickers,no_listed_owner_count,unresolved_owner_count,public_tickers,status,supported_matches_existing,all_candidates_match_existing
+2018:15,2018-05-07,05000311,"Salem Nuclear Generating Station, Unit 2",pjm,True,100.0,EXC;PEG,,0,0,EXC;PEG,public_mapped,True,True
+2018:20,2018-06-04,05000456,"Braidwood Station, Unit 1",pjm,True,100.0,EXC,,0,0,EXC,public_mapped,True,True
+2018:29,2018-09-14,05000311,"Salem Nuclear Generating Station, Unit 2",pjm,True,100.0,EXC;PEG,,0,0,EXC;PEG,public_mapped,True,True
+2018:32,2018-09-26,05000254,"Quad Cities Nuclear Power Station, Unit 1",pjm,True,100.0,BRK.B;EXC,,0,0,BRK.B;EXC,public_mapped,True,True
+2018:33,2018-09-30,05000278,"Peach Bottom Atomic Power Station, Unit 3",pjm,True,100.0,EXC;PEG,,0,0,EXC;PEG,public_mapped,True,True
+2019:3,2019-01-31,05000311,"Salem Nuclear Generating Station, Unit 2",pjm,True,100.0,EXC;PEG,,0,0,EXC;PEG,public_mapped,True,True
+2019:22,2019-05-09,05000237,"Dresden Nuclear Power Station, Unit 2",pjm,True,100.0,EXC,,0,0,EXC,public_mapped,True,True
+2019:34,2019-07-27,05000440,"Perry Nuclear Power Plant, Unit 1",pjm,True,100.0,,,1,0,,no_public_security,True,True
+2019:40,2019-08-25,05000254,"Quad Cities Nuclear Power Station, Unit 1",pjm,True,100.0,BRK.B;EXC,,0,0,BRK.B;EXC,public_mapped,True,True
+2019:44,2019-09-07,05000346,"Davis-Besse Nuclear Power Station, Unit 1",pjm,True,100.0,,,1,0,,no_public_security,True,True
+2019:46,2019-09-23,05000456,"Braidwood Station, Unit 1",pjm,True,100.0,EXC,,0,0,EXC,public_mapped,True,True
+2020:35,2020-09-04,05000316,"Donald C. Cook Nuclear Plant, Unit 2",pjm,True,100.0,,AEP,0,0,AEP,public_mapped,False,True
+2020:38,2020-10-12,05000316,"Donald C. Cook Nuclear Plant, Unit 2",pjm,True,100.0,,AEP,0,0,AEP,public_mapped,False,True
+2020:43,2020-11-13,05000352,"Limerick Generating Station, Unit 1",pjm,True,100.0,EXC,,0,0,EXC,public_mapped,True,True
+2021:16,2021-06-21,05000456,"Braidwood Station, Unit 1",pjm,True,100.0,EXC,,0,0,EXC,public_mapped,True,True
+2021:17,2021-06-22,05000316,"Donald C. Cook Nuclear Plant, Unit 2",pjm,True,100.0,,AEP,0,0,AEP,public_mapped,False,True
+2021:18,2021-07-08,05000346,"Davis-Besse Nuclear Power Station, Unit 1",pjm,True,100.0,,,1,0,,no_public_security,True,True
+2021:19,2021-07-21,05000387,"Susquehanna Steam Electric Station, Unit 1",pjm,True,100.0,,,2,0,,no_public_security,True,True
+2021:23,2021-10-05,05000412,"Beaver Valley Power Station, Unit 2",pjm,True,100.0,,,1,0,,no_public_security,True,True
+2021:24,2021-10-11,05000388,"Susquehanna Steam Electric Station, Unit 2",pjm,True,100.0,,,2,0,,no_public_security,True,True
+2021:26,2021-10-16,05000249,"Dresden Nuclear Power Station, Unit 3",pjm,True,100.0,EXC,,0,0,EXC,public_mapped,True,True
+2021:28,2021-11-14,05000277,"Peach Bottom Atomic Power Station, Unit 2",pjm,True,100.0,EXC;PEG,,0,0,EXC;PEG,public_mapped,True,True
+2021:30,2021-11-17,05000412,"Beaver Valley Power Station, Unit 2",pjm,True,100.0,,,1,0,,no_public_security,True,True
+2021:31,2021-11-21,05000318,"Calvert Cliffs Nuclear Power Plant, Unit 2",pjm,True,100.0,EXC,,0,0,EXC,public_mapped,True,True
+2022:1,2022-01-03,05000318,"Calvert Cliffs Nuclear Power Plant, Unit 2",pjm,True,100.0,EXC,,0,0,EXC,public_mapped,True,True
+2022:8,2022-04-14,05000338,"North Anna Power Station, Unit 1",pjm,True,100.0,,D,1,0,D,public_mapped,False,True
+2022:12,2022-05-16,05000277,"Peach Bottom Atomic Power Station, Unit 2",pjm,True,100.0,CEG;PEG,,0,0,CEG;PEG,public_mapped,True,True
+2022:13,2022-05-23,05000387,"Susquehanna Steam Electric Station, Unit 1",pjm,True,100.0,,,2,0,,no_public_security,True,True
+2022:15,2022-06-15,05000334,"Beaver Valley Power Station, Unit 1",pjm,True,100.0,,,1,0,,no_public_security,True,True
+2022:19,2022-07-04,05000265,"Quad Cities Nuclear Power Station, Unit 2",pjm,True,100.0,BRK.B;CEG,,0,0,BRK.B;CEG,public_mapped,True,True
+2022:25,2022-08-28,05000315,"Donald C. Cook Nuclear Plant, Unit 1",pjm,True,100.0,,AEP,0,0,AEP,public_mapped,False,True
+2022:29,2022-09-26,05000374,"LaSalle County Station, Unit  2",pjm,True,100.0,CEG,,0,0,CEG,public_mapped,True,True
+2022:32,2022-11-04,05000265,"Quad Cities Nuclear Power Station, Unit 2",pjm,True,100.0,BRK.B;CEG,,0,0,BRK.B;CEG,public_mapped,True,True
+2022:37,2022-12-24,05000311,"Salem Nuclear Generating Station, Unit 2",pjm,True,100.0,CEG;PEG,,0,0,CEG;PEG,public_mapped,True,True
+2023:1,2023-01-05,05000440,"Perry Nuclear Power Plant, Unit 1",pjm,True,100.0,,,1,0,,no_public_security,True,True
+2023:24,2023-08-10,05000440,"Perry Nuclear Power Plant, Unit 1",pjm,True,100.0,,,1,0,,no_public_security,True,True
+2023:25,2023-08-11,05000265,"Quad Cities Nuclear Power Station, Unit 2",pjm,True,100.0,BRK.B;CEG,,0,0,BRK.B;CEG,public_mapped,True,True
+2023:36,2023-11-07,05000318,"Calvert Cliffs Nuclear Power Plant, Unit 2",pjm,True,100.0,CEG,,0,0,CEG,public_mapped,True,True
+2023:37,2023-11-10,05000387,"Susquehanna Steam Electric Station, Unit 1",pjm,True,100.0,TLNE,,1,0,TLNE,public_mapped,True,True
+2023:39,2023-11-16,05000318,"Calvert Cliffs Nuclear Power Plant, Unit 2",pjm,True,100.0,CEG,,0,0,CEG,public_mapped,True,True

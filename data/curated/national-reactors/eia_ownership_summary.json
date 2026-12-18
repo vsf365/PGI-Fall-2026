@@ -1,0 +1,14 @@
+{
+  "source_url": "https://www.eia.gov/nuclear/reactors/ownership.php",
+  "source_release_date": "2025-08-20",
+  "source_retrieved_at": "2026-12-17T20:54:20.736275+00:00",
+  "raw_sha256": "4bdfe9f5b7b3e44243d8c9d42bd0036643c3e4e80bbac40b7684b94723d27f92",
+  "eia_owner_rows": 157,
+  "eia_unique_units": 94,
+  "nrc_reported_names": 102,
+  "nrc_names_matched_to_eia": 95,
+  "nrc_names_absent_from_eia": 7,
+  "existing_equity_map_dockets_linked": 20,
+  "scram_dockets_linked_to_eia": 84,
+  "scram_dockets_absent_from_eia": 5
+}

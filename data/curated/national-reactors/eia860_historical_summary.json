@@ -1,0 +1,22 @@
+{
+  "survey_year_unit_counts": {
+    "2018": 99,
+    "2019": 99,
+    "2020": 98,
+    "2021": 96,
+    "2022": 95,
+    "2023": 96
+  },
+  "owner_rows": 981,
+  "scram_candidates": 260,
+  "scram_candidates_without_annual_owner": 0,
+  "missing_event_ids": [],
+  "source_hashes": {
+    "2018": "46864f69f190da9a0d1096964984219d7728b4c626c3bc8a48767507632b18df",
+    "2019": "6fe0d37858359c50772fbcb1a6cfca0a3fbf442423ddf4e0d33df929caa1ea7b",
+    "2020": "ce519fd0b02c74b8c4231dc023bf07f922ae5f2a018fcaf88914502f61aa89ea",
+    "2021": "ac35e582335ed5f82c1177361d6e8e82cff083ae85a5ec668815d21e0aef3ee5",
+    "2022": "a6f6b00f480ccfb7436804f5cb9984f27c3e0c20cfcbe9b4ed057285b5a68980",
+    "2023": "1447e23e608bea1523961542a90eb93ea86715067a37f211282541461049b46f"
+  }
+}

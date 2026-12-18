@@ -5,6 +5,9 @@ day-ahead spread to documented unplanned reactor trips. The oracle forecast
 measures how much advance knowledge of those trips would have improved price
 predictions. A passing holdout is the gate for work on leading indicators.
 
+For a quick map of the reactor, EIA owner, equity ticker, and return files, see
+the [data guide](DATA_GUIDE.md).
+
 ## Reproduce the signal study
 
 The [research report](report.md) tests whether the PJM real-time minus day-ahead spread widens after a reactor trip. From a fresh clone, rebuild the table from individual trip estimates with Python 3 and its standard library:
@@ -154,6 +157,13 @@ that were announced and effective at that timezone-aware cutoff. Permanent
 issuer/security IDs and effective-dated ticker history should be retained so
 symbol changes do not break historical exposure. The template is intentionally
 empty until relationships are supported by reviewed source documents.
+
+The reviewed 2018–2023 PJM equity relationships are now in
+`data/curated/equity-mapping/exposures.csv`. A broader, explicitly provisional
+national owner/ticker directory and scram-event candidate map are documented
+in [DATA_GUIDE.md](DATA_GUIDE.md). EIA annual ownership files and dated
+corporate evidence underpin that national research layer; only the original
+40 PJM trips have the detailed reviewed exposure assessment.
 
 ## Review the evidence
 

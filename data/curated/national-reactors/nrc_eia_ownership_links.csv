@@ -1,0 +1,166 @@
+nrc_status_unit_name,first_report_date,last_report_date,eia_plant_name,eia_generator_id,match_status,existing_equity_map_docket,operator_name,owner_name,ownership_pct,source_release_date,source_url
+Arkansas Nuclear 1,2018-01-01,2023-12-31,Arkansas Nuclear One,1,matched_2025_operable_table,,Entergy Arkansas LLC,Entergy Arkansas LLC,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Arkansas Nuclear 2,2018-01-01,2023-12-31,Arkansas Nuclear One,2,matched_2025_operable_table,,Entergy Arkansas LLC,Entergy Arkansas LLC,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Beaver Valley 1,2018-01-01,2023-12-31,Beaver Valley,1,matched_2025_operable_table,05000334,Energy Harbor Nuclear Generation LLC,Energy Harbor Nuclear Generation LLC,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Beaver Valley 2,2018-01-01,2023-12-31,Beaver Valley,2,matched_2025_operable_table,05000412,Energy Harbor Nuclear Generation LLC,Energy Harbor Nuclear Generation LLC,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Braidwood 1,2018-01-01,2023-12-31,Braidwood Generation Station,1,matched_2025_operable_table,05000456,Constellation Nuclear,Constellation Nuclear,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Braidwood 2,2018-01-01,2023-12-31,Braidwood Generation Station,2,matched_2025_operable_table,,Constellation Nuclear,Constellation Nuclear,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Browns Ferry 1,2018-01-01,2023-12-31,Browns Ferry,1,matched_2025_operable_table,,Tennessee Valley Authority,Tennessee Valley Authority,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Browns Ferry 2,2018-01-01,2023-12-31,Browns Ferry,2,matched_2025_operable_table,,Tennessee Valley Authority,Tennessee Valley Authority,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Browns Ferry 3,2018-01-01,2023-12-31,Browns Ferry,3,matched_2025_operable_table,,Tennessee Valley Authority,Tennessee Valley Authority,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Brunswick 1,2018-01-01,2023-12-31,Brunswick Nuclear,1,matched_2025_operable_table,,Duke Energy Progress - (NC),Duke Energy Progress - (NC),100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Brunswick 2,2018-01-01,2023-12-31,Brunswick Nuclear,2,matched_2025_operable_table,,Duke Energy Progress - (NC),Duke Energy Progress - (NC),100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Byron 1,2018-01-01,2023-12-31,Byron Generating Station,1,matched_2025_operable_table,,Constellation Nuclear,Constellation Nuclear,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Byron 2,2018-01-01,2023-12-31,Byron Generating Station,2,matched_2025_operable_table,,Constellation Nuclear,Constellation Nuclear,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Callaway,2018-01-01,2023-12-31,Callaway,1,matched_2025_operable_table,,Union Electric Co - (MO),Union Electric Co - (MO),100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Calvert Cliffs 1,2018-01-01,2023-12-31,Calvert Cliffs Nuclear Power Plant,1,matched_2025_operable_table,,Constellation Nuclear,Constellation Nuclear,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Calvert Cliffs 2,2018-01-01,2023-12-31,Calvert Cliffs Nuclear Power Plant,2,matched_2025_operable_table,05000318,Constellation Nuclear,Constellation Nuclear,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Catawba 1,2018-01-01,2023-12-31,Catawba,1,matched_2025_operable_table,,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",38.5,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Catawba 1,2018-01-01,2023-12-31,Catawba,1,matched_2025_operable_table,,"Duke Energy Carolinas, LLC",North Carolina El Member Corp,61.5,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Catawba 2,2018-01-01,2023-12-31,Catawba,2,matched_2025_operable_table,,"Duke Energy Carolinas, LLC",North Carolina Mun Power Agny #1,75.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Catawba 2,2018-01-01,2023-12-31,Catawba,2,matched_2025_operable_table,,"Duke Energy Carolinas, LLC",Piedmont Municipal Power Agny,25.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Clinton,2018-01-01,2023-12-31,Clinton Power Station,1,matched_2025_operable_table,,Constellation Nuclear,Constellation Nuclear,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Columbia Generating Station,2018-01-01,2023-12-31,Columbia Generating Station,2,matched_2025_operable_table,,Energy Northwest,Energy Northwest,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Comanche Peak 1,2018-01-01,2023-12-31,Comanche Peak,1,matched_2025_operable_table,,Luminant Generation Company LLC,Luminant Generation Company LLC,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Comanche Peak 2,2018-01-01,2023-12-31,Comanche Peak,2,matched_2025_operable_table,,Luminant Generation Company LLC,Luminant Generation Company LLC,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Cooper,2018-01-01,2023-12-31,Cooper Nuclear Station,1,matched_2025_operable_table,,Nebraska Public Power District,Nebraska Public Power District,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+D.C. Cook 1,2018-01-01,2023-12-31,Donald C Cook,1,matched_2025_operable_table,05000315,Indiana Michigan Power Co,Indiana Michigan Power Co,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+D.C. Cook 2,2018-01-01,2023-12-31,Donald C Cook,2,matched_2025_operable_table,05000316,Indiana Michigan Power Co,Indiana Michigan Power Co,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Davis-Besse,2018-01-01,2023-12-31,Davis Besse,1,matched_2025_operable_table,05000346,Energy Harbor Nuclear Generation LLC,Energy Harbor Nuclear Generation LLC,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Diablo Canyon 1,2018-01-01,2023-12-31,Diablo Canyon,1,matched_2025_operable_table,,Pacific Gas & Electric Co.,Pacific Gas & Electric Co.,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Diablo Canyon 2,2018-01-01,2023-12-31,Diablo Canyon,2,matched_2025_operable_table,,Pacific Gas & Electric Co.,Pacific Gas & Electric Co.,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Dresden 2,2018-01-01,2023-12-31,Dresden Generating Station,2,matched_2025_operable_table,05000237,Constellation Nuclear,Constellation Nuclear,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Dresden 3,2018-01-01,2023-12-31,Dresden Generating Station,3,matched_2025_operable_table,05000249,Constellation Nuclear,Constellation Nuclear,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Duane Arnold,2018-01-01,2021-03-22,,,absent_from_2025_operable_table,,,,,,
+Farley 1,2018-01-01,2023-12-31,Joseph M Farley,1,matched_2025_operable_table,,Alabama Power Co,Alabama Power Co,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Farley 2,2018-01-01,2023-12-31,Joseph M Farley,2,matched_2025_operable_table,,Alabama Power Co,Alabama Power Co,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Fermi 2,2018-01-01,2023-12-31,Fermi,2,matched_2025_operable_table,,DTE Electric Company,DTE Electric Company,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+FitzPatrick,2018-01-01,2023-12-31,James A Fitzpatrick,1,matched_2025_operable_table,,Constellation Nuclear,Constellation Nuclear,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Ginna,2018-01-01,2023-12-31,R E Ginna Nuclear Power Plant,1,matched_2025_operable_table,,Constellation Nuclear,Constellation Nuclear,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Grand Gulf 1,2018-01-01,2023-12-31,Grand Gulf,1,matched_2025_operable_table,,"System Energy Resources, Inc","System Energy Resources, Inc",90.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Grand Gulf 1,2018-01-01,2023-12-31,Grand Gulf,1,matched_2025_operable_table,,"System Energy Resources, Inc",Cooperative Energy,10.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Harris 1,2018-01-01,2023-12-31,Harris,1,matched_2025_operable_table,,Duke Energy Progress - (NC),Duke Energy Progress - (NC),100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Hatch 1,2018-01-01,2023-12-31,Edwin I Hatch,1,matched_2025_operable_table,,Georgia Power Co,Dalton Utilities,2.2,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Hatch 1,2018-01-01,2023-12-31,Edwin I Hatch,1,matched_2025_operable_table,,Georgia Power Co,Georgia Power Co,50.1,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Hatch 1,2018-01-01,2023-12-31,Edwin I Hatch,1,matched_2025_operable_table,,Georgia Power Co,Municipal Electric Authority,17.7,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Hatch 1,2018-01-01,2023-12-31,Edwin I Hatch,1,matched_2025_operable_table,,Georgia Power Co,Oglethorpe Power Corporation,30.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Hatch 2,2018-01-01,2023-12-31,Edwin I Hatch,2,matched_2025_operable_table,,Georgia Power Co,Dalton Utilities,2.2,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Hatch 2,2018-01-01,2023-12-31,Edwin I Hatch,2,matched_2025_operable_table,,Georgia Power Co,Georgia Power Co,50.1,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Hatch 2,2018-01-01,2023-12-31,Edwin I Hatch,2,matched_2025_operable_table,,Georgia Power Co,Municipal Electric Authority,17.7,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Hatch 2,2018-01-01,2023-12-31,Edwin I Hatch,2,matched_2025_operable_table,,Georgia Power Co,Oglethorpe Power Corporation,30.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Hope Creek 1,2018-01-01,2023-12-31,PSEG Hope Creek Generating Station,1,matched_2025_operable_table,,PSEG Nuclear LLC,PSEG Nuclear LLC,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Indian Point 2,2018-01-01,2021-09-28,,,absent_from_2025_operable_table,,,,,,
+Indian Point 3,2018-01-01,2021-09-28,,,absent_from_2025_operable_table,,,,,,
+LaSalle 1,2018-01-01,2023-12-31,LaSalle Generating Station,1,matched_2025_operable_table,,Constellation Nuclear,Constellation Nuclear,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+LaSalle 2,2018-01-01,2023-12-31,LaSalle Generating Station,2,matched_2025_operable_table,05000374,Constellation Nuclear,Constellation Nuclear,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Limerick 1,2018-01-01,2023-12-31,Limerick,1,matched_2025_operable_table,05000352,Constellation Nuclear,Constellation Nuclear,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Limerick 2,2018-01-01,2023-12-31,Limerick,2,matched_2025_operable_table,,Constellation Nuclear,Constellation Nuclear,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+McGuire 1,2018-01-01,2023-12-31,McGuire,1,matched_2025_operable_table,,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+McGuire 2,2018-01-01,2023-12-31,McGuire,2,matched_2025_operable_table,,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Millstone 2,2018-01-01,2023-12-31,Millstone,2,matched_2025_operable_table,,Dominion Energy Nuclear Conn Inc,Dominion Energy Nuclear Conn Inc,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Millstone 3,2018-01-01,2023-12-31,Millstone,3,matched_2025_operable_table,,Dominion Energy Nuclear Conn Inc,Dominion Energy Nuclear Conn Inc,93.47,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Millstone 3,2018-01-01,2023-12-31,Millstone,3,matched_2025_operable_table,,Dominion Energy Nuclear Conn Inc,Green Mountain Power Corp,1.73,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Millstone 3,2018-01-01,2023-12-31,Millstone,3,matched_2025_operable_table,,Dominion Energy Nuclear Conn Inc,Massachusetts Mun Wholes Electric Co,4.8,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Monticello,2018-01-01,2023-12-31,Monticello Nuclear Facility,1,matched_2025_operable_table,,Northern States Power Co - Minnesota,Northern States Power Co - Minnesota,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Nine Mile Point 1,2018-01-01,2023-12-31,Nine Mile Point Nuclear Station,1,matched_2025_operable_table,,Constellation Nuclear,Constellation Nuclear,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Nine Mile Point 2,2018-01-01,2023-12-31,Nine Mile Point Nuclear Station,2,matched_2025_operable_table,,Constellation Nuclear,Long Island Power Authority,18.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Nine Mile Point 2,2018-01-01,2023-12-31,Nine Mile Point Nuclear Station,2,matched_2025_operable_table,,Constellation Nuclear,Constellation Nuclear,82.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+North Anna 1,2018-01-01,2023-12-31,North Anna,1,matched_2025_operable_table,05000338,Virginia Electric & Power Co,Virginia Electric & Power Co,88.4,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+North Anna 1,2018-01-01,2023-12-31,North Anna,1,matched_2025_operable_table,05000338,Virginia Electric & Power Co,Old Dominion Electric Coop,11.6,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+North Anna 2,2018-01-01,2023-12-31,North Anna,2,matched_2025_operable_table,,Virginia Electric & Power Co,Virginia Electric & Power Co,88.4,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+North Anna 2,2018-01-01,2023-12-31,North Anna,2,matched_2025_operable_table,,Virginia Electric & Power Co,Old Dominion Electric Coop,11.6,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Oconee 1,2018-01-01,2023-12-31,Oconee,1,matched_2025_operable_table,,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Oconee 2,2018-01-01,2023-12-31,Oconee,2,matched_2025_operable_table,,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Oconee 3,2018-01-01,2023-12-31,Oconee,3,matched_2025_operable_table,,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Oyster Creek,2018-01-01,2019-03-18,,,absent_from_2025_operable_table,,,,,,
+Palisades,2018-01-01,2022-06-17,,,absent_from_2025_operable_table,,,,,,
+Palo Verde 1,2018-01-01,2023-12-31,Palo Verde,1,matched_2025_operable_table,,Arizona Public Service Co,Arizona Public Service Co,29.1,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Palo Verde 1,2018-01-01,2023-12-31,Palo Verde,1,matched_2025_operable_table,,Arizona Public Service Co,El Paso Electric Co,15.8,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Palo Verde 1,2018-01-01,2023-12-31,Palo Verde,1,matched_2025_operable_table,,Arizona Public Service Co,Los Angeles Department of Water & Power,5.7,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Palo Verde 1,2018-01-01,2023-12-31,Palo Verde,1,matched_2025_operable_table,,Arizona Public Service Co,Public Service Co of NM,10.2,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Palo Verde 1,2018-01-01,2023-12-31,Palo Verde,1,matched_2025_operable_table,,Arizona Public Service Co,Salt River Project,17.49,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Palo Verde 1,2018-01-01,2023-12-31,Palo Verde,1,matched_2025_operable_table,,Arizona Public Service Co,Southern California P P A,5.91,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Palo Verde 1,2018-01-01,2023-12-31,Palo Verde,1,matched_2025_operable_table,,Arizona Public Service Co,Southern California Edison Co,15.8,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Palo Verde 2,2018-01-01,2023-12-31,Palo Verde,2,matched_2025_operable_table,,Arizona Public Service Co,Arizona Public Service Co,29.1,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Palo Verde 2,2018-01-01,2023-12-31,Palo Verde,2,matched_2025_operable_table,,Arizona Public Service Co,El Paso Electric Co,15.8,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Palo Verde 2,2018-01-01,2023-12-31,Palo Verde,2,matched_2025_operable_table,,Arizona Public Service Co,Los Angeles Department of Water & Power,5.7,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Palo Verde 2,2018-01-01,2023-12-31,Palo Verde,2,matched_2025_operable_table,,Arizona Public Service Co,Public Service Co of NM,10.2,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Palo Verde 2,2018-01-01,2023-12-31,Palo Verde,2,matched_2025_operable_table,,Arizona Public Service Co,Salt River Project,17.49,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Palo Verde 2,2018-01-01,2023-12-31,Palo Verde,2,matched_2025_operable_table,,Arizona Public Service Co,Southern California P P A,5.91,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Palo Verde 2,2018-01-01,2023-12-31,Palo Verde,2,matched_2025_operable_table,,Arizona Public Service Co,Southern California Edison Co,15.8,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Palo Verde 3,2018-01-01,2023-12-31,Palo Verde,3,matched_2025_operable_table,,Arizona Public Service Co,Arizona Public Service Co,29.1,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Palo Verde 3,2018-01-01,2023-12-31,Palo Verde,3,matched_2025_operable_table,,Arizona Public Service Co,El Paso Electric Co,15.8,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Palo Verde 3,2018-01-01,2023-12-31,Palo Verde,3,matched_2025_operable_table,,Arizona Public Service Co,Los Angeles Department of Water & Power,5.7,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Palo Verde 3,2018-01-01,2023-12-31,Palo Verde,3,matched_2025_operable_table,,Arizona Public Service Co,Public Service Co of NM,10.2,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Palo Verde 3,2018-01-01,2023-12-31,Palo Verde,3,matched_2025_operable_table,,Arizona Public Service Co,Salt River Project,17.49,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Palo Verde 3,2018-01-01,2023-12-31,Palo Verde,3,matched_2025_operable_table,,Arizona Public Service Co,Southern California P P A,5.91,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Palo Verde 3,2018-01-01,2023-12-31,Palo Verde,3,matched_2025_operable_table,,Arizona Public Service Co,Southern California Edison Co,15.8,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Peach Bottom 2,2018-01-01,2023-12-31,Peach Bottom,2,matched_2025_operable_table,05000277,Constellation Nuclear,Public Service Elec & Gas Co,50.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Peach Bottom 2,2018-01-01,2023-12-31,Peach Bottom,2,matched_2025_operable_table,05000277,Constellation Nuclear,Constellation Nuclear,50.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Peach Bottom 3,2018-01-01,2023-12-31,Peach Bottom,3,matched_2025_operable_table,05000278,Constellation Nuclear,Public Service Elec & Gas Co,50.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Peach Bottom 3,2018-01-01,2023-12-31,Peach Bottom,3,matched_2025_operable_table,05000278,Constellation Nuclear,Constellation Nuclear,50.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Perry 1,2018-01-01,2023-12-31,Perry,1,matched_2025_operable_table,05000440,Energy Harbor Nuclear Generation LLC,Energy Harbor Nuclear Generation LLC,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Pilgrim 1,2018-01-01,2019-08-26,,,absent_from_2025_operable_table,,,,,,
+Point Beach 1,2018-01-01,2023-12-31,Point Beach Nuclear Plant,1,matched_2025_operable_table,,NextEra Energy Point Beach LLC,NextEra Energy Point Beach LLC,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Point Beach 2,2018-01-01,2023-12-31,Point Beach Nuclear Plant,2,matched_2025_operable_table,,NextEra Energy Point Beach LLC,NextEra Energy Point Beach LLC,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Prairie Island 1,2018-01-01,2023-12-31,Prairie Island,1,matched_2025_operable_table,,Northern States Power Co - Minnesota,Northern States Power Co - Minnesota,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Prairie Island 2,2018-01-01,2023-12-31,Prairie Island,2,matched_2025_operable_table,,Northern States Power Co - Minnesota,Northern States Power Co - Minnesota,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Quad Cities 1,2018-01-01,2023-12-31,Quad Cities Generating Station,1,matched_2025_operable_table,05000254,Constellation Nuclear,MidAmerican Energy Co,25.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Quad Cities 1,2018-01-01,2023-12-31,Quad Cities Generating Station,1,matched_2025_operable_table,05000254,Constellation Nuclear,Constellation Nuclear,75.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Quad Cities 2,2018-01-01,2023-12-31,Quad Cities Generating Station,2,matched_2025_operable_table,05000265,Constellation Nuclear,MidAmerican Energy Co,25.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Quad Cities 2,2018-01-01,2023-12-31,Quad Cities Generating Station,2,matched_2025_operable_table,05000265,Constellation Nuclear,Constellation Nuclear,75.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+River Bend 1,2018-01-01,2019-03-22,River Bend,1,matched_2025_operable_table,,Entergy Louisiana LLC,Entergy Louisiana LLC,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+River Bend Station 1,2019-03-23,2023-12-31,River Bend,1,matched_2025_operable_table,,Entergy Louisiana LLC,Entergy Louisiana LLC,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Robinson 2,2018-01-01,2023-12-31,H B Robinson,2,matched_2025_operable_table,,Duke Energy Progress - (NC),Duke Energy Progress - (NC),100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Saint Lucie 1,2018-01-01,2023-12-31,St Lucie,1,matched_2025_operable_table,,Florida Power & Light Co,Florida Power & Light Co,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Saint Lucie 2,2018-01-01,2023-12-31,St Lucie,2,matched_2025_operable_table,,Florida Power & Light Co,Florida Power & Light Co,85.11,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Saint Lucie 2,2018-01-01,2023-12-31,St Lucie,2,matched_2025_operable_table,,Florida Power & Light Co,Florida Municipal Power Agency,8.81,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Saint Lucie 2,2018-01-01,2023-12-31,St Lucie,2,matched_2025_operable_table,,Florida Power & Light Co,Orlando Utilities Comm,6.08,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Salem 1,2018-01-01,2023-12-31,PSEG Salem Generating Station,1,matched_2025_operable_table,,PSEG Nuclear LLC,PSEG Nuclear LLC,57.41,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Salem 1,2018-01-01,2023-12-31,PSEG Salem Generating Station,1,matched_2025_operable_table,,PSEG Nuclear LLC,Constellation Nuclear,42.59,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Salem 2,2018-01-01,2023-12-31,PSEG Salem Generating Station,2,matched_2025_operable_table,05000311,PSEG Nuclear LLC,PSEG Nuclear LLC,57.41,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Salem 2,2018-01-01,2023-12-31,PSEG Salem Generating Station,2,matched_2025_operable_table,05000311,PSEG Nuclear LLC,Constellation Nuclear,42.59,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Seabrook 1,2018-01-01,2023-12-31,Seabrook,1,matched_2025_operable_table,,NextEra Energy Seabrook LLC,NextEra Energy Seabrook LLC,88.23,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Seabrook 1,2018-01-01,2023-12-31,Seabrook,1,matched_2025_operable_table,,NextEra Energy Seabrook LLC,Town of Hudson - (MA),0.08,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Seabrook 1,2018-01-01,2023-12-31,Seabrook,1,matched_2025_operable_table,,NextEra Energy Seabrook LLC,Massachusetts Mun Wholes Electric Co,11.59,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Seabrook 1,2018-01-01,2023-12-31,Seabrook,1,matched_2025_operable_table,,NextEra Energy Seabrook LLC,City of Taunton,0.1,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Sequoyah 1,2018-01-01,2023-12-31,Sequoyah,1,matched_2025_operable_table,,Tennessee Valley Authority,Tennessee Valley Authority,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Sequoyah 2,2018-01-01,2023-12-31,Sequoyah,2,matched_2025_operable_table,,Tennessee Valley Authority,Tennessee Valley Authority,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+South Texas 1,2018-01-01,2023-12-31,South Texas Project,1,matched_2025_operable_table,,STP Nuclear Operating Co,Austin Energy,16.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+South Texas 1,2018-01-01,2023-12-31,South Texas Project,1,matched_2025_operable_table,,STP Nuclear Operating Co,City of San Antonio - (TX),40.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+South Texas 1,2018-01-01,2023-12-31,South Texas Project,1,matched_2025_operable_table,,STP Nuclear Operating Co,NRG Texas Power LLC,44.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+South Texas 2,2018-01-01,2023-12-31,South Texas Project,2,matched_2025_operable_table,,STP Nuclear Operating Co,Austin Energy,16.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+South Texas 2,2018-01-01,2023-12-31,South Texas Project,2,matched_2025_operable_table,,STP Nuclear Operating Co,City of San Antonio - (TX),40.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+South Texas 2,2018-01-01,2023-12-31,South Texas Project,2,matched_2025_operable_table,,STP Nuclear Operating Co,NRG Texas Power LLC,44.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Summer,2018-01-01,2023-12-31,V C Summer,1,matched_2025_operable_table,,"Dominion Energy South Carolina, Inc","Dominion Energy South Carolina, Inc",66.67,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Summer,2018-01-01,2023-12-31,V C Summer,1,matched_2025_operable_table,,"Dominion Energy South Carolina, Inc",South Carolina Public Service Authority,33.33,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Surry 1,2018-01-01,2023-12-31,Surry,1,matched_2025_operable_table,,Virginia Electric & Power Co,Virginia Electric & Power Co,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Surry 2,2018-01-01,2023-12-31,Surry,2,matched_2025_operable_table,,Virginia Electric & Power Co,Virginia Electric & Power Co,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Susquehanna 1,2018-01-01,2023-12-31,TalenEnergy Susquehanna,1,matched_2025_operable_table,05000387,TalenEnergy Susquehanna LLC,Allegheny Electric Coop Inc,10.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Susquehanna 1,2018-01-01,2023-12-31,TalenEnergy Susquehanna,1,matched_2025_operable_table,05000387,TalenEnergy Susquehanna LLC,TalenEnergy Susquehanna LLC,90.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Susquehanna 2,2018-01-01,2023-12-31,TalenEnergy Susquehanna,2,matched_2025_operable_table,05000388,TalenEnergy Susquehanna LLC,Allegheny Electric Coop Inc,10.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Susquehanna 2,2018-01-01,2023-12-31,TalenEnergy Susquehanna,2,matched_2025_operable_table,05000388,TalenEnergy Susquehanna LLC,TalenEnergy Susquehanna LLC,90.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Three Mile Island 1,2018-01-01,2021-03-22,,,absent_from_2025_operable_table,,,,,,
+Turkey Point 3,2018-01-01,2023-12-31,Turkey Point,3,matched_2025_operable_table,,Florida Power & Light Co,Florida Power & Light Co,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Turkey Point 4,2018-01-01,2023-12-31,Turkey Point,4,matched_2025_operable_table,,Florida Power & Light Co,Florida Power & Light Co,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Vogtle 1,2018-01-01,2023-12-31,Vogtle,1,matched_2025_operable_table,,Georgia Power Co,Dalton Utilities,1.6,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Vogtle 1,2018-01-01,2023-12-31,Vogtle,1,matched_2025_operable_table,,Georgia Power Co,Georgia Power Co,45.7,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Vogtle 1,2018-01-01,2023-12-31,Vogtle,1,matched_2025_operable_table,,Georgia Power Co,Municipal Electric Authority,22.7,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Vogtle 1,2018-01-01,2023-12-31,Vogtle,1,matched_2025_operable_table,,Georgia Power Co,Oglethorpe Power Corporation,30.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Vogtle 2,2018-01-01,2023-12-31,Vogtle,2,matched_2025_operable_table,,Georgia Power Co,Dalton Utilities,1.6,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Vogtle 2,2018-01-01,2023-12-31,Vogtle,2,matched_2025_operable_table,,Georgia Power Co,Georgia Power Co,45.7,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Vogtle 2,2018-01-01,2023-12-31,Vogtle,2,matched_2025_operable_table,,Georgia Power Co,Municipal Electric Authority,22.7,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Vogtle 2,2018-01-01,2023-12-31,Vogtle,2,matched_2025_operable_table,,Georgia Power Co,Oglethorpe Power Corporation,30.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Vogtle 3,2022-10-13,2023-12-31,Vogtle,3,matched_2025_operable_table,,Georgia Power Co,Dalton Utilities,1.6,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Vogtle 3,2022-10-13,2023-12-31,Vogtle,3,matched_2025_operable_table,,Georgia Power Co,Georgia Power Co,45.7,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Vogtle 3,2022-10-13,2023-12-31,Vogtle,3,matched_2025_operable_table,,Georgia Power Co,Municipal Electric Authority,22.7,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Vogtle 3,2022-10-13,2023-12-31,Vogtle,3,matched_2025_operable_table,,Georgia Power Co,Oglethorpe Power Corporation,30.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Vogtle 4,2023-08-21,2023-12-31,Vogtle,4,matched_2025_operable_table,,Georgia Power Co,Dalton Utilities,1.6,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Vogtle 4,2023-08-21,2023-12-31,Vogtle,4,matched_2025_operable_table,,Georgia Power Co,Georgia Power Co,45.7,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Vogtle 4,2023-08-21,2023-12-31,Vogtle,4,matched_2025_operable_table,,Georgia Power Co,Municipal Electric Authority,22.7,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Vogtle 4,2023-08-21,2023-12-31,Vogtle,4,matched_2025_operable_table,,Georgia Power Co,Oglethorpe Power Corporation,30.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Waterford 3,2018-01-01,2023-12-31,Waterford 3,3,matched_2025_operable_table,,Entergy Louisiana LLC,Entergy Louisiana LLC,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Watts Bar 1,2018-01-01,2023-12-31,Watts Bar Nuclear Plant,1,matched_2025_operable_table,,Tennessee Valley Authority,Tennessee Valley Authority,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Watts Bar 2,2018-01-01,2023-12-31,Watts Bar Nuclear Plant,2,matched_2025_operable_table,,Tennessee Valley Authority,Tennessee Valley Authority,100.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Wolf Creek 1,2018-01-01,2023-12-31,Wolf Creek Generating Station,1,matched_2025_operable_table,,Wolf Creek Nuclear Optg Corp,Kansas Electric Power Coop Inc,6.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php
+Wolf Creek 1,2018-01-01,2023-12-31,Wolf Creek Generating Station,1,matched_2025_operable_table,,Wolf Creek Nuclear Optg Corp,Evergy Metro,94.0,2025-08-20,https://www.eia.gov/nuclear/reactors/ownership.php

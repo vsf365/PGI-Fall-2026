@@ -1,0 +1,982 @@
+survey_year,nrc_status_unit_name,eia_plant_code,eia_plant_name,eia_generator_id,eia_operator_name,eia_owner_name,ownership_pct,ownership_method,source_url
+2018,Browns Ferry 1,46,Browns Ferry,1,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Browns Ferry 2,46,Browns Ferry,2,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Browns Ferry 3,46,Browns Ferry,3,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Clinton,204,Clinton Power Station,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Wolf Creek 1,210,Wolf Creek Generating Station,1,Wolf Creek Nuclear Optg Corp,Kansas Electric Power Coop Inc,6.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Wolf Creek 1,210,Wolf Creek Generating Station,1,Wolf Creek Nuclear Optg Corp,Kansas City Power & Light Co,47.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Wolf Creek 1,210,Wolf Creek Generating Station,1,Wolf Creek Nuclear Optg Corp,Kansas Gas & Electric Co,47.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Columbia Generating Station,371,Columbia Generating Station,2,Energy Northwest,Energy Northwest,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Millstone 2,566,Millstone,2,Dominion Energy Nuclear Conn Inc,Dominion Energy Nuclear Conn Inc,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Millstone 3,566,Millstone,3,Dominion Energy Nuclear Conn Inc,Dominion Energy Nuclear Conn Inc,93.47,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Millstone 3,566,Millstone,3,Dominion Energy Nuclear Conn Inc,Green Mountain Power Corp,1.73,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Millstone 3,566,Millstone,3,Dominion Energy Nuclear Conn Inc,Massachusetts Mun Wholes Electric Co,4.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Turkey Point 3,621,Turkey Point,3,Florida Power & Light Co,Florida Power & Light Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Turkey Point 4,621,Turkey Point,4,Florida Power & Light Co,Florida Power & Light Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Vogtle 1,649,Vogtle,1,Georgia Power Co,Dalton Utilities,1.6,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Vogtle 1,649,Vogtle,1,Georgia Power Co,Georgia Power Co,45.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Vogtle 1,649,Vogtle,1,Georgia Power Co,Municipal Electric Authority,22.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Vogtle 1,649,Vogtle,1,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Vogtle 2,649,Vogtle,2,Georgia Power Co,Dalton Utilities,1.6,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Vogtle 2,649,Vogtle,2,Georgia Power Co,Georgia Power Co,45.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Vogtle 2,649,Vogtle,2,Georgia Power Co,Municipal Electric Authority,22.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Vogtle 2,649,Vogtle,2,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Dresden 2,869,Dresden Generating Station,2,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Dresden 3,869,Dresden Generating Station,3,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Quad Cities 1,880,Quad Cities Generating Station,1,Exelon Nuclear,MidAmerican Energy Co,25.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Quad Cities 1,880,Quad Cities Generating Station,1,Exelon Nuclear,Exelon Generation Co LLC,75.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Quad Cities 2,880,Quad Cities Generating Station,2,Exelon Nuclear,MidAmerican Energy Co,25.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Quad Cities 2,880,Quad Cities Generating Station,2,Exelon Nuclear,Exelon Generation Co LLC,75.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Duane Arnold,1060,Duane Arnold Energy Center,1,NextEra Energy Duane Arnold LLC,Central Iowa Power Cooperative,20.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Duane Arnold,1060,Duane Arnold Energy Center,1,NextEra Energy Duane Arnold LLC,Corn Belt Power Coop,10.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Duane Arnold,1060,Duane Arnold Energy Center,1,NextEra Energy Duane Arnold LLC,NextEra Energy Duane Arnold LLC,70.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Pilgrim 1,1590,Pilgrim Nuclear Power Station,1,Entergy Nuclear Generation Co,Entergy Nuclear Generation Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Palisades,1715,Palisades,1,Entergy Nuclear Palisades LLC,Entergy Nuclear Palisades LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Fermi 2,1729,Fermi,2,DTE Electric Company,DTE Electric Company,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Monticello,1922,Monticello Nuclear Facility,1,Northern States Power Co - Minnesota,Northern States Power Co - Minnesota,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Prairie Island 1,1925,Prairie Island,1,Northern States Power Co - Minnesota,Northern States Power Co - Minnesota,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Prairie Island 2,1925,Prairie Island,2,Northern States Power Co - Minnesota,Northern States Power Co - Minnesota,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Salem 1,2410,PSEG Salem Generating Station,1,PSEG Nuclear LLC,Exelon Power,42.59,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Salem 1,2410,PSEG Salem Generating Station,1,PSEG Nuclear LLC,PSEG Nuclear LLC,57.410000000000004,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Salem 2,2410,PSEG Salem Generating Station,2,PSEG Nuclear LLC,Exelon Power,42.59,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Salem 2,2410,PSEG Salem Generating Station,2,PSEG Nuclear LLC,PSEG Nuclear LLC,57.410000000000004,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Indian Point 2,2497,Indian Point 2,2,Entergy Nuclear Indian Point 2,Entergy Nuclear Indian Point 2,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Nine Mile Point 1,2589,Nine Mile Point Nuclear Station,1,Exelon Nuclear,Exelon Nuclear,50.01,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Nine Mile Point 1,2589,Nine Mile Point Nuclear Station,1,Exelon Nuclear,Electricity de France,49.99,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Nine Mile Point 2,2589,Nine Mile Point Nuclear Station,2,Exelon Nuclear,Long Island Power Authority,18.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Nine Mile Point 2,2589,Nine Mile Point Nuclear Station,2,Exelon Nuclear,Exelon Nuclear,41.010000000000005,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Nine Mile Point 2,2589,Nine Mile Point Nuclear Station,2,Exelon Nuclear,Electricity de France,40.99,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Peach Bottom 2,3166,Peach Bottom,2,Exelon Nuclear,Public Service Elec & Gas Co,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Peach Bottom 2,3166,Peach Bottom,2,Exelon Nuclear,Exelon Generation Co LLC,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Peach Bottom 3,3166,Peach Bottom,3,Exelon Nuclear,Public Service Elec & Gas Co,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Peach Bottom 3,3166,Peach Bottom,3,Exelon Nuclear,Exelon Generation Co LLC,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Robinson 2,3251,H B Robinson,2,Duke Energy Progress - (NC),Duke Energy Progress - (NC),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Oconee 1,3265,Oconee,1,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Oconee 2,3265,Oconee,2,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Oconee 3,3265,Oconee,3,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Surry 1,3806,Surry,1,Virginia Electric & Power Co,Virginia Electric & Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Surry 2,3806,Surry,2,Virginia Electric & Power Co,Virginia Electric & Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Point Beach 1,4046,Point Beach Nuclear Plant,1,NextEra Energy Point Beach LLC,NextEra Energy Point Beach LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Point Beach 2,4046,Point Beach Nuclear Plant,2,NextEra Energy Point Beach LLC,NextEra Energy Point Beach LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Waterford 3,4270,Waterford 3,3,Entergy Louisiana LLC,Entergy Louisiana LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,D.C. Cook 1,6000,Donald C Cook,1,Indiana Michigan Power Co,Indiana Michigan Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,D.C. Cook 2,6000,Donald C Cook,2,Indiana Michigan Power Co,Indiana Michigan Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Farley 1,6001,Joseph M Farley,1,Alabama Power Co,Alabama Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Farley 2,6001,Joseph M Farley,2,Alabama Power Co,Alabama Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Arizona Public Service Co,29.099999999999998,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,El Paso Electric Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Los Angeles Department of Water & Power,5.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Public Service Co of NM,10.2,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Salt River Project,17.49,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Southern California P P A,5.91,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Southern California Edison Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Arizona Public Service Co,29.099999999999998,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,El Paso Electric Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Los Angeles Department of Water & Power,5.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Public Service Co of NM,10.2,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Salt River Project,17.49,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Southern California P P A,5.91,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Southern California Edison Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Arizona Public Service Co,29.099999999999998,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,El Paso Electric Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Los Angeles Department of Water & Power,5.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Public Service Co of NM,10.2,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Salt River Project,17.49,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Southern California P P A,5.91,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Southern California Edison Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Calvert Cliffs 1,6011,Calvert Cliffs Nuclear Power Plant,1,Exelon Nuclear,Exelon Nuclear,50.01,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Calvert Cliffs 1,6011,Calvert Cliffs Nuclear Power Plant,1,Exelon Nuclear,Electricity de France,49.99,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Calvert Cliffs 2,6011,Calvert Cliffs Nuclear Power Plant,2,Exelon Nuclear,Exelon Nuclear,50.01,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Calvert Cliffs 2,6011,Calvert Cliffs Nuclear Power Plant,2,Exelon Nuclear,Electricity de France,49.99,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Brunswick 1,6014,Brunswick Nuclear,1,Duke Energy Progress - (NC),Duke Energy Progress - (NC),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Brunswick 2,6014,Brunswick Nuclear,2,Duke Energy Progress - (NC),Duke Energy Progress - (NC),81.67,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Brunswick 2,6014,Brunswick Nuclear,2,Duke Energy Progress - (NC),North Carolina Eastern M P A,18.33,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Harris 1,6015,Harris,1,Duke Energy Progress - (NC),Duke Energy Progress - (NC),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Perry 1,6020,Perry,1,FirstEnergy Nuclear Operating Company,FirstEnergy Nuclear Generation Corp,100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Braidwood 1,6022,Braidwood Generation Station,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Braidwood 2,6022,Braidwood Generation Station,2,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Byron 1,6023,Byron Generating Station,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Byron 2,6023,Byron Generating Station,2,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,LaSalle 1,6026,LaSalle Generating Station,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,LaSalle 2,6026,LaSalle Generating Station,2,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",19.25,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC",North Carolina Mun Power Agny #1,37.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC",North Carolina El Member Corp,30.75,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC",Piedmont Municipal Power Agny,12.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",19.25,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC",North Carolina Mun Power Agny #1,37.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC",North Carolina El Member Corp,30.75,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC",Piedmont Municipal Power Agny,12.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,McGuire 1,6038,McGuire,1,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,McGuire 2,6038,McGuire,2,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Beaver Valley 1,6040,Beaver Valley,1,FirstEnergy Nuclear Operating Company,FirstEnergy Nuclear Generation Corp,100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Beaver Valley 2,6040,Beaver Valley,2,FirstEnergy Nuclear Operating Company,FirstEnergy Nuclear Generation Corp,100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Saint Lucie 1,6045,St Lucie,1,Florida Power & Light Co,Florida Power & Light Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Saint Lucie 2,6045,St Lucie,2,Florida Power & Light Co,Florida Power & Light Co,85.11,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Saint Lucie 2,6045,St Lucie,2,Florida Power & Light Co,Florida Municipal Power Agency,8.81,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Saint Lucie 2,6045,St Lucie,2,Florida Power & Light Co,Orlando Utilities Comm,6.08,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Dalton Utilities,2.1999999999999997,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Georgia Power Co,50.1,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Municipal Electric Authority,17.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Dalton Utilities,2.1999999999999997,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Georgia Power Co,50.1,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Municipal Electric Authority,17.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Grand Gulf 1,6072,Grand Gulf,1,"System Energy Resources, Inc","System Energy Resources, Inc",90.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Grand Gulf 1,6072,Grand Gulf,1,"System Energy Resources, Inc",Cooperative Energy,10.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Diablo Canyon 1,6099,Diablo Canyon,1,Pacific Gas & Electric Co.,Pacific Gas & Electric Co.,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Diablo Canyon 2,6099,Diablo Canyon,2,Pacific Gas & Electric Co.,Pacific Gas & Electric Co.,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Susquehanna 1,6103,TalenEnergy Susquehanna,1,TalenEnergy Susquehanna LLC,Allegheny Electric Coop Inc,10.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Susquehanna 1,6103,TalenEnergy Susquehanna,1,TalenEnergy Susquehanna LLC,TalenEnergy Susquehanna LLC,90.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Susquehanna 2,6103,TalenEnergy Susquehanna,2,TalenEnergy Susquehanna LLC,Allegheny Electric Coop Inc,10.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Susquehanna 2,6103,TalenEnergy Susquehanna,2,TalenEnergy Susquehanna LLC,TalenEnergy Susquehanna LLC,90.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Limerick 1,6105,Limerick,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Limerick 2,6105,Limerick,2,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,FitzPatrick,6110,James A Fitzpatrick,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,NextEra Energy Seabrook LLC,88.23,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,Town of Hudson - (MA),0.08,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,Massachusetts Mun Wholes Electric Co,11.59,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,City of Taunton,0.1,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Hope Creek 1,6118,PSEG Hope Creek Generating Station,1,PSEG Nuclear LLC,PSEG Nuclear LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Ginna,6122,R E Ginna Nuclear Power Plant,1,Exelon Nuclear,Exelon Nuclear,50.01,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Ginna,6122,R E Ginna Nuclear Power Plant,1,Exelon Nuclear,Electricity de France,49.99,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Summer,6127,V C Summer,1,"Dominion Energy South Carolina, Inc","Dominion Energy South Carolina, Inc",66.67,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Summer,6127,V C Summer,1,"Dominion Energy South Carolina, Inc",South Carolina Public Service Authority,33.33,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Comanche Peak 1,6145,Comanche Peak,1,Luminant Generation Company LLC,"Comanche Peak Power Co, LLC",100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Comanche Peak 2,6145,Comanche Peak,2,Luminant Generation Company LLC,"Comanche Peak Power Co, LLC",100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Davis-Besse,6149,Davis Besse,1,FirstEnergy Nuclear Operating Company,FirstEnergy Nuclear Generation Corp,100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Sequoyah 1,6152,Sequoyah,1,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Sequoyah 2,6152,Sequoyah,2,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Callaway,6153,Callaway,1,Union Electric Co - (MO),Union Electric Co - (MO),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,North Anna 1,6168,North Anna,1,Virginia Electric & Power Co,Virginia Electric & Power Co,88.4,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,North Anna 1,6168,North Anna,1,Virginia Electric & Power Co,Old Dominion Electric Coop,11.600000000000001,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,North Anna 2,6168,North Anna,2,Virginia Electric & Power Co,Virginia Electric & Power Co,88.4,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,North Anna 2,6168,North Anna,2,Virginia Electric & Power Co,Old Dominion Electric Coop,11.600000000000001,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,South Texas 1,6251,South Texas Project,1,STP Nuclear Operating Co,Austin Energy,16.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,South Texas 1,6251,South Texas Project,1,STP Nuclear Operating Co,City of San Antonio - (TX),40.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,South Texas 1,6251,South Texas Project,1,STP Nuclear Operating Co,NRG Texas Power LLC,44.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,South Texas 2,6251,South Texas Project,2,STP Nuclear Operating Co,Austin Energy,16.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,South Texas 2,6251,South Texas Project,2,STP Nuclear Operating Co,City of San Antonio - (TX),40.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,South Texas 2,6251,South Texas Project,2,STP Nuclear Operating Co,NRG Texas Power LLC,44.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,River Bend Station 1,6462,River Bend,1,Entergy Louisiana LLC,Entergy Louisiana LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Watts Bar 1,7722,Watts Bar Nuclear Plant,1,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Watts Bar 2,7722,Watts Bar Nuclear Plant,2,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Three Mile Island 1,8011,Three Mile Island,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Cooper,8036,Cooper Nuclear Station,1,Nebraska Public Power District,Nebraska Public Power District,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Arkansas Nuclear 1,8055,Arkansas Nuclear One,1,Entergy Arkansas LLC,Entergy Arkansas LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Arkansas Nuclear 2,8055,Arkansas Nuclear One,2,Entergy Arkansas LLC,Entergy Arkansas LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Indian Point 3,8907,Indian Point 3,3,Entergy Nuclear Indian Point 3,Entergy Nuclear Indian Point 3,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2018,Oyster Creek,2388,Oyster Creek,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602018.zip
+2019,Browns Ferry 1,46,Browns Ferry,1,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Browns Ferry 2,46,Browns Ferry,2,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Browns Ferry 3,46,Browns Ferry,3,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Clinton,204,Clinton Power Station,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Wolf Creek 1,210,Wolf Creek Generating Station,1,Wolf Creek Nuclear Optg Corp,Kansas Electric Power Coop Inc,6.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Wolf Creek 1,210,Wolf Creek Generating Station,1,Wolf Creek Nuclear Optg Corp,Evergy Metro,47.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Wolf Creek 1,210,Wolf Creek Generating Station,1,Wolf Creek Nuclear Optg Corp,"Evergy Kansas South, Inc",47.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Columbia Generating Station,371,Columbia Generating Station,2,Energy Northwest,Energy Northwest,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Millstone 2,566,Millstone,2,Dominion Energy Nuclear Conn Inc,Dominion Energy Nuclear Conn Inc,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Millstone 3,566,Millstone,3,Dominion Energy Nuclear Conn Inc,Dominion Energy Nuclear Conn Inc,93.47,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Millstone 3,566,Millstone,3,Dominion Energy Nuclear Conn Inc,Green Mountain Power Corp,1.73,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Millstone 3,566,Millstone,3,Dominion Energy Nuclear Conn Inc,Massachusetts Mun Wholes Electric Co,4.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Turkey Point 3,621,Turkey Point,3,Florida Power & Light Co,Florida Power & Light Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Turkey Point 4,621,Turkey Point,4,Florida Power & Light Co,Florida Power & Light Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Vogtle 1,649,Vogtle,1,Georgia Power Co,Dalton Utilities,1.6,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Vogtle 1,649,Vogtle,1,Georgia Power Co,Georgia Power Co,45.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Vogtle 1,649,Vogtle,1,Georgia Power Co,Municipal Electric Authority,22.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Vogtle 1,649,Vogtle,1,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Vogtle 2,649,Vogtle,2,Georgia Power Co,Dalton Utilities,1.6,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Vogtle 2,649,Vogtle,2,Georgia Power Co,Georgia Power Co,45.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Vogtle 2,649,Vogtle,2,Georgia Power Co,Municipal Electric Authority,22.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Vogtle 2,649,Vogtle,2,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Dresden 2,869,Dresden Generating Station,2,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Dresden 3,869,Dresden Generating Station,3,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Quad Cities 1,880,Quad Cities Generating Station,1,Exelon Nuclear,MidAmerican Energy Co,25.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Quad Cities 1,880,Quad Cities Generating Station,1,Exelon Nuclear,Exelon Nuclear,75.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Quad Cities 2,880,Quad Cities Generating Station,2,Exelon Nuclear,MidAmerican Energy Co,25.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Quad Cities 2,880,Quad Cities Generating Station,2,Exelon Nuclear,Exelon Nuclear,75.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Duane Arnold,1060,Duane Arnold Energy Center,1,NextEra Energy Duane Arnold LLC,Central Iowa Power Cooperative,20.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Duane Arnold,1060,Duane Arnold Energy Center,1,NextEra Energy Duane Arnold LLC,Corn Belt Power Coop,10.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Duane Arnold,1060,Duane Arnold Energy Center,1,NextEra Energy Duane Arnold LLC,NextEra Energy Duane Arnold LLC,70.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Palisades,1715,Palisades,1,Entergy Nuclear Palisades LLC,Entergy Nuclear Palisades LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Fermi 2,1729,Fermi,2,DTE Electric Company,DTE Electric Company,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Monticello,1922,Monticello Nuclear Facility,1,Northern States Power Co - Minnesota,Northern States Power Co - Minnesota,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Prairie Island 1,1925,Prairie Island,1,Northern States Power Co - Minnesota,Northern States Power Co - Minnesota,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Prairie Island 2,1925,Prairie Island,2,Northern States Power Co - Minnesota,Northern States Power Co - Minnesota,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Salem 1,2410,PSEG Salem Generating Station,1,PSEG Nuclear LLC,PSEG Nuclear LLC,57.410000000000004,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Salem 1,2410,PSEG Salem Generating Station,1,PSEG Nuclear LLC,Exelon Nuclear,42.59,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Salem 2,2410,PSEG Salem Generating Station,2,PSEG Nuclear LLC,PSEG Nuclear LLC,57.410000000000004,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Salem 2,2410,PSEG Salem Generating Station,2,PSEG Nuclear LLC,Exelon Nuclear,42.59,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Indian Point 2,2497,Indian Point 2,2,Entergy Nuclear Indian Point 2,Entergy Nuclear Indian Point 2,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Nine Mile Point 1,2589,Nine Mile Point Nuclear Station,1,Exelon Nuclear,Exelon Nuclear,50.01,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Nine Mile Point 1,2589,Nine Mile Point Nuclear Station,1,Exelon Nuclear,Electricity de France,49.99,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Nine Mile Point 2,2589,Nine Mile Point Nuclear Station,2,Exelon Nuclear,Long Island Power Authority,18.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Nine Mile Point 2,2589,Nine Mile Point Nuclear Station,2,Exelon Nuclear,Exelon Nuclear,41.010000000000005,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Nine Mile Point 2,2589,Nine Mile Point Nuclear Station,2,Exelon Nuclear,Electricity de France,40.99,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Peach Bottom 2,3166,Peach Bottom,2,Exelon Nuclear,Public Service Elec & Gas Co,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Peach Bottom 2,3166,Peach Bottom,2,Exelon Nuclear,Exelon Nuclear,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Peach Bottom 3,3166,Peach Bottom,3,Exelon Nuclear,Public Service Elec & Gas Co,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Peach Bottom 3,3166,Peach Bottom,3,Exelon Nuclear,Exelon Nuclear,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Robinson 2,3251,H B Robinson,2,Duke Energy Progress - (NC),Duke Energy Progress - (NC),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Oconee 1,3265,Oconee,1,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Oconee 2,3265,Oconee,2,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Oconee 3,3265,Oconee,3,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Surry 1,3806,Surry,1,Virginia Electric & Power Co,Virginia Electric & Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Surry 2,3806,Surry,2,Virginia Electric & Power Co,Virginia Electric & Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Point Beach 1,4046,Point Beach Nuclear Plant,1,NextEra Energy Point Beach LLC,NextEra Energy Point Beach LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Point Beach 2,4046,Point Beach Nuclear Plant,2,NextEra Energy Point Beach LLC,NextEra Energy Point Beach LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Waterford 3,4270,Waterford 3,3,Entergy Louisiana LLC,Entergy Louisiana LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,D.C. Cook 1,6000,Donald C Cook,1,Indiana Michigan Power Co,Indiana Michigan Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,D.C. Cook 2,6000,Donald C Cook,2,Indiana Michigan Power Co,Indiana Michigan Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Farley 1,6001,Joseph M Farley,1,Alabama Power Co,Alabama Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Farley 2,6001,Joseph M Farley,2,Alabama Power Co,Alabama Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Arizona Public Service Co,29.099999999999998,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,El Paso Electric Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Los Angeles Department of Water & Power,5.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Public Service Co of NM,10.2,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Salt River Project,17.49,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Southern California P P A,5.91,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Southern California Edison Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Arizona Public Service Co,29.099999999999998,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,El Paso Electric Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Los Angeles Department of Water & Power,5.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Public Service Co of NM,10.2,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Salt River Project,17.49,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Southern California P P A,5.91,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Southern California Edison Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Arizona Public Service Co,29.099999999999998,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,El Paso Electric Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Los Angeles Department of Water & Power,5.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Public Service Co of NM,10.2,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Salt River Project,17.49,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Southern California P P A,5.91,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Southern California Edison Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Calvert Cliffs 1,6011,Calvert Cliffs Nuclear Power Plant,1,Exelon Nuclear,Exelon Nuclear,50.01,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Calvert Cliffs 1,6011,Calvert Cliffs Nuclear Power Plant,1,Exelon Nuclear,Electricity de France,49.99,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Calvert Cliffs 2,6011,Calvert Cliffs Nuclear Power Plant,2,Exelon Nuclear,Exelon Nuclear,50.01,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Calvert Cliffs 2,6011,Calvert Cliffs Nuclear Power Plant,2,Exelon Nuclear,Electricity de France,49.99,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Brunswick 1,6014,Brunswick Nuclear,1,Duke Energy Progress - (NC),Duke Energy Progress - (NC),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Brunswick 2,6014,Brunswick Nuclear,2,Duke Energy Progress - (NC),Duke Energy Progress - (NC),81.67,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Brunswick 2,6014,Brunswick Nuclear,2,Duke Energy Progress - (NC),North Carolina Eastern M P A,18.33,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Harris 1,6015,Harris,1,Duke Energy Progress - (NC),Duke Energy Progress - (NC),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Perry 1,6020,Perry,1,FirstEnergy Nuclear Operating Company,FirstEnergy Nuclear Generation Corp,100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Braidwood 1,6022,Braidwood Generation Station,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Braidwood 2,6022,Braidwood Generation Station,2,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Byron 1,6023,Byron Generating Station,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Byron 2,6023,Byron Generating Station,2,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,LaSalle 1,6026,LaSalle Generating Station,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,LaSalle 2,6026,LaSalle Generating Station,2,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",19.25,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC",North Carolina Mun Power Agny #1,37.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC",North Carolina El Member Corp,30.75,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC",Piedmont Municipal Power Agny,12.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",19.25,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC",North Carolina Mun Power Agny #1,37.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC",North Carolina El Member Corp,30.75,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC",Piedmont Municipal Power Agny,12.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,McGuire 1,6038,McGuire,1,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,McGuire 2,6038,McGuire,2,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Beaver Valley 1,6040,Beaver Valley,1,FirstEnergy Nuclear Operating Company,FirstEnergy Nuclear Generation Corp,100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Beaver Valley 2,6040,Beaver Valley,2,FirstEnergy Nuclear Operating Company,FirstEnergy Nuclear Generation Corp,100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Saint Lucie 1,6045,St Lucie,1,Florida Power & Light Co,Florida Power & Light Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Saint Lucie 2,6045,St Lucie,2,Florida Power & Light Co,Florida Power & Light Co,85.11,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Saint Lucie 2,6045,St Lucie,2,Florida Power & Light Co,Florida Municipal Power Agency,8.81,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Saint Lucie 2,6045,St Lucie,2,Florida Power & Light Co,Orlando Utilities Comm,6.08,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Dalton Utilities,2.1999999999999997,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Georgia Power Co,50.1,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Municipal Electric Authority,17.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Dalton Utilities,2.1999999999999997,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Georgia Power Co,50.1,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Municipal Electric Authority,17.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Grand Gulf 1,6072,Grand Gulf,1,"System Energy Resources, Inc","System Energy Resources, Inc",90.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Grand Gulf 1,6072,Grand Gulf,1,"System Energy Resources, Inc",Cooperative Energy,10.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Diablo Canyon 1,6099,Diablo Canyon,1,Pacific Gas & Electric Co.,Pacific Gas & Electric Co.,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Diablo Canyon 2,6099,Diablo Canyon,2,Pacific Gas & Electric Co.,Pacific Gas & Electric Co.,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Susquehanna 1,6103,TalenEnergy Susquehanna,1,TalenEnergy Susquehanna LLC,Allegheny Electric Coop Inc,10.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Susquehanna 1,6103,TalenEnergy Susquehanna,1,TalenEnergy Susquehanna LLC,TalenEnergy Susquehanna LLC,90.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Susquehanna 2,6103,TalenEnergy Susquehanna,2,TalenEnergy Susquehanna LLC,Allegheny Electric Coop Inc,10.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Susquehanna 2,6103,TalenEnergy Susquehanna,2,TalenEnergy Susquehanna LLC,TalenEnergy Susquehanna LLC,90.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Limerick 1,6105,Limerick,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Limerick 2,6105,Limerick,2,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,FitzPatrick,6110,James A Fitzpatrick,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,NextEra Energy Seabrook LLC,88.23,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,Town of Hudson - (MA),0.08,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,Massachusetts Mun Wholes Electric Co,11.59,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,City of Taunton,0.1,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Hope Creek 1,6118,PSEG Hope Creek Generating Station,1,PSEG Nuclear LLC,PSEG Nuclear LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Ginna,6122,R E Ginna Nuclear Power Plant,1,Exelon Nuclear,Exelon Nuclear,50.01,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Ginna,6122,R E Ginna Nuclear Power Plant,1,Exelon Nuclear,Electricity de France,49.99,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Summer,6127,V C Summer,1,"Dominion Energy South Carolina, Inc","Dominion Energy South Carolina, Inc",66.67,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Summer,6127,V C Summer,1,"Dominion Energy South Carolina, Inc",South Carolina Public Service Authority,33.33,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Comanche Peak 1,6145,Comanche Peak,1,Luminant Generation Company LLC,"Comanche Peak Power Co, LLC",100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Comanche Peak 2,6145,Comanche Peak,2,Luminant Generation Company LLC,"Comanche Peak Power Co, LLC",100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Davis-Besse,6149,Davis Besse,1,FirstEnergy Nuclear Operating Company,FirstEnergy Nuclear Generation Corp,100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Sequoyah 1,6152,Sequoyah,1,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Sequoyah 2,6152,Sequoyah,2,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Callaway,6153,Callaway,1,Union Electric Co - (MO),Union Electric Co - (MO),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,North Anna 1,6168,North Anna,1,Virginia Electric & Power Co,Virginia Electric & Power Co,88.4,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,North Anna 1,6168,North Anna,1,Virginia Electric & Power Co,Old Dominion Electric Coop,11.600000000000001,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,North Anna 2,6168,North Anna,2,Virginia Electric & Power Co,Virginia Electric & Power Co,88.4,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,North Anna 2,6168,North Anna,2,Virginia Electric & Power Co,Old Dominion Electric Coop,11.600000000000001,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,South Texas 1,6251,South Texas Project,1,STP Nuclear Operating Co,Austin Energy,16.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,South Texas 1,6251,South Texas Project,1,STP Nuclear Operating Co,City of San Antonio - (TX),40.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,South Texas 1,6251,South Texas Project,1,STP Nuclear Operating Co,NRG Texas Power LLC,44.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,South Texas 2,6251,South Texas Project,2,STP Nuclear Operating Co,Austin Energy,16.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,South Texas 2,6251,South Texas Project,2,STP Nuclear Operating Co,City of San Antonio - (TX),40.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,South Texas 2,6251,South Texas Project,2,STP Nuclear Operating Co,NRG Texas Power LLC,44.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,River Bend Station 1,6462,River Bend,1,Entergy Louisiana LLC,Entergy Louisiana LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Watts Bar 1,7722,Watts Bar Nuclear Plant,1,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Watts Bar 2,7722,Watts Bar Nuclear Plant,2,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Cooper,8036,Cooper Nuclear Station,1,Nebraska Public Power District,Nebraska Public Power District,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Arkansas Nuclear 1,8055,Arkansas Nuclear One,1,Entergy Arkansas LLC,Entergy Arkansas LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Arkansas Nuclear 2,8055,Arkansas Nuclear One,2,Entergy Arkansas LLC,Entergy Arkansas LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Indian Point 3,8907,Indian Point 3,3,Entergy Nuclear Indian Point 3,Entergy Nuclear Indian Point 3,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Pilgrim 1,1590,Pilgrim Nuclear Power Station,1,Entergy Nuclear Generation Co,Entergy Nuclear Generation Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Oyster Creek,2388,Oyster Creek,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2019,Three Mile Island 1,8011,Three Mile Island,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602019.zip
+2020,Browns Ferry 1,46,Browns Ferry,1,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Browns Ferry 2,46,Browns Ferry,2,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Browns Ferry 3,46,Browns Ferry,3,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Clinton,204,Clinton Power Station,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Wolf Creek 1,210,Wolf Creek Generating Station,1,Wolf Creek Nuclear Optg Corp,Kansas Electric Power Coop Inc,6.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Wolf Creek 1,210,Wolf Creek Generating Station,1,Wolf Creek Nuclear Optg Corp,Evergy Metro,94.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Columbia Generating Station,371,Columbia Generating Station,2,Energy Northwest,Energy Northwest,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Millstone 2,566,Millstone,2,Dominion Energy Nuclear Conn Inc,Dominion Energy Nuclear Conn Inc,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Millstone 3,566,Millstone,3,Dominion Energy Nuclear Conn Inc,Dominion Energy Nuclear Conn Inc,93.47,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Millstone 3,566,Millstone,3,Dominion Energy Nuclear Conn Inc,Green Mountain Power Corp,1.73,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Millstone 3,566,Millstone,3,Dominion Energy Nuclear Conn Inc,Massachusetts Mun Wholes Electric Co,4.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Turkey Point 3,621,Turkey Point,3,Florida Power & Light Co,Florida Power & Light Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Turkey Point 4,621,Turkey Point,4,Florida Power & Light Co,Florida Power & Light Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Vogtle 1,649,Vogtle,1,Georgia Power Co,Dalton Utilities,1.6,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Vogtle 1,649,Vogtle,1,Georgia Power Co,Georgia Power Co,45.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Vogtle 1,649,Vogtle,1,Georgia Power Co,Municipal Electric Authority,22.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Vogtle 1,649,Vogtle,1,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Vogtle 2,649,Vogtle,2,Georgia Power Co,Dalton Utilities,1.6,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Vogtle 2,649,Vogtle,2,Georgia Power Co,Georgia Power Co,45.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Vogtle 2,649,Vogtle,2,Georgia Power Co,Municipal Electric Authority,22.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Vogtle 2,649,Vogtle,2,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Dresden 2,869,Dresden Generating Station,2,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Dresden 3,869,Dresden Generating Station,3,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Quad Cities 1,880,Quad Cities Generating Station,1,Exelon Nuclear,MidAmerican Energy Co,25.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Quad Cities 1,880,Quad Cities Generating Station,1,Exelon Nuclear,Exelon Nuclear,75.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Quad Cities 2,880,Quad Cities Generating Station,2,Exelon Nuclear,MidAmerican Energy Co,25.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Quad Cities 2,880,Quad Cities Generating Station,2,Exelon Nuclear,Exelon Nuclear,75.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Palisades,1715,Palisades,1,Entergy Nuclear Palisades LLC,Entergy Nuclear Palisades LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Fermi 2,1729,Fermi,2,DTE Electric Company,DTE Electric Company,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Monticello,1922,Monticello Nuclear Facility,1,Northern States Power Co - Minnesota,Northern States Power Co - Minnesota,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Prairie Island 1,1925,Prairie Island,1,Northern States Power Co - Minnesota,Northern States Power Co - Minnesota,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Prairie Island 2,1925,Prairie Island,2,Northern States Power Co - Minnesota,Northern States Power Co - Minnesota,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Salem 1,2410,PSEG Salem Generating Station,1,PSEG Nuclear LLC,PSEG Nuclear LLC,57.410000000000004,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Salem 1,2410,PSEG Salem Generating Station,1,PSEG Nuclear LLC,Exelon Nuclear,42.59,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Salem 2,2410,PSEG Salem Generating Station,2,PSEG Nuclear LLC,PSEG Nuclear LLC,57.410000000000004,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Salem 2,2410,PSEG Salem Generating Station,2,PSEG Nuclear LLC,Exelon Nuclear,42.59,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Nine Mile Point 1,2589,Nine Mile Point Nuclear Station,1,Exelon Nuclear,Exelon Nuclear,50.01,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Nine Mile Point 1,2589,Nine Mile Point Nuclear Station,1,Exelon Nuclear,Electricity de France,49.99,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Nine Mile Point 2,2589,Nine Mile Point Nuclear Station,2,Exelon Nuclear,Long Island Power Authority,18.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Nine Mile Point 2,2589,Nine Mile Point Nuclear Station,2,Exelon Nuclear,Exelon Nuclear,41.010000000000005,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Nine Mile Point 2,2589,Nine Mile Point Nuclear Station,2,Exelon Nuclear,Electricity de France,40.99,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Peach Bottom 2,3166,Peach Bottom,2,Exelon Nuclear,Public Service Elec & Gas Co,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Peach Bottom 2,3166,Peach Bottom,2,Exelon Nuclear,Exelon Nuclear,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Peach Bottom 3,3166,Peach Bottom,3,Exelon Nuclear,Public Service Elec & Gas Co,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Peach Bottom 3,3166,Peach Bottom,3,Exelon Nuclear,Exelon Nuclear,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Robinson 2,3251,H B Robinson,2,Duke Energy Progress - (NC),Duke Energy Progress - (NC),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Oconee 1,3265,Oconee,1,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Oconee 2,3265,Oconee,2,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Oconee 3,3265,Oconee,3,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Surry 1,3806,Surry,1,Virginia Electric & Power Co,Virginia Electric & Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Surry 2,3806,Surry,2,Virginia Electric & Power Co,Virginia Electric & Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Point Beach 1,4046,Point Beach Nuclear Plant,1,NextEra Energy Point Beach LLC,NextEra Energy Point Beach LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Point Beach 2,4046,Point Beach Nuclear Plant,2,NextEra Energy Point Beach LLC,NextEra Energy Point Beach LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Waterford 3,4270,Waterford 3,3,Entergy Louisiana LLC,Entergy Louisiana LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,D.C. Cook 1,6000,Donald C Cook,1,Indiana Michigan Power Co,Indiana Michigan Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,D.C. Cook 2,6000,Donald C Cook,2,Indiana Michigan Power Co,Indiana Michigan Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Farley 1,6001,Joseph M Farley,1,Alabama Power Co,Alabama Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Farley 2,6001,Joseph M Farley,2,Alabama Power Co,Alabama Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Arizona Public Service Co,29.099999999999998,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,El Paso Electric Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Los Angeles Department of Water & Power,5.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Public Service Co of NM,10.2,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Salt River Project,17.49,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Southern California P P A,5.91,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Southern California Edison Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Arizona Public Service Co,29.099999999999998,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,El Paso Electric Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Los Angeles Department of Water & Power,5.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Public Service Co of NM,10.2,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Salt River Project,17.49,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Southern California P P A,5.91,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Southern California Edison Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Arizona Public Service Co,29.099999999999998,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,El Paso Electric Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Los Angeles Department of Water & Power,5.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Public Service Co of NM,10.2,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Salt River Project,17.49,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Southern California P P A,5.91,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Southern California Edison Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Calvert Cliffs 1,6011,Calvert Cliffs Nuclear Power Plant,1,Exelon Nuclear,Exelon Nuclear,50.01,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Calvert Cliffs 1,6011,Calvert Cliffs Nuclear Power Plant,1,Exelon Nuclear,Electricity de France,49.99,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Calvert Cliffs 2,6011,Calvert Cliffs Nuclear Power Plant,2,Exelon Nuclear,Exelon Nuclear,50.01,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Calvert Cliffs 2,6011,Calvert Cliffs Nuclear Power Plant,2,Exelon Nuclear,Electricity de France,49.99,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Brunswick 1,6014,Brunswick Nuclear,1,Duke Energy Progress - (NC),Duke Energy Progress - (NC),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Brunswick 2,6014,Brunswick Nuclear,2,Duke Energy Progress - (NC),Duke Energy Progress - (NC),81.67,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Brunswick 2,6014,Brunswick Nuclear,2,Duke Energy Progress - (NC),North Carolina Eastern M P A,18.33,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Harris 1,6015,Harris,1,Duke Energy Progress - (NC),Duke Energy Progress - (NC),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Perry 1,6020,Perry,1,Energy Harbor Nuclear Generation LLC,FirstEnergy Nuclear Operating Company,100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Braidwood 1,6022,Braidwood Generation Station,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Braidwood 2,6022,Braidwood Generation Station,2,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Byron 1,6023,Byron Generating Station,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Byron 2,6023,Byron Generating Station,2,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,LaSalle 1,6026,LaSalle Generating Station,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,LaSalle 2,6026,LaSalle Generating Station,2,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",19.25,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC",North Carolina Mun Power Agny #1,37.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC",North Carolina El Member Corp,30.75,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC",Piedmont Municipal Power Agny,12.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",19.25,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC",North Carolina Mun Power Agny #1,37.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC",North Carolina El Member Corp,30.75,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC",Piedmont Municipal Power Agny,12.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,McGuire 1,6038,McGuire,1,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,McGuire 2,6038,McGuire,2,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Beaver Valley 1,6040,Beaver Valley,1,Energy Harbor Nuclear Generation LLC,FirstEnergy Nuclear Generation Corp,100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Beaver Valley 2,6040,Beaver Valley,2,Energy Harbor Nuclear Generation LLC,FirstEnergy Nuclear Generation Corp,100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Saint Lucie 1,6045,St Lucie,1,Florida Power & Light Co,Florida Power & Light Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Saint Lucie 2,6045,St Lucie,2,Florida Power & Light Co,Florida Power & Light Co,85.11,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Saint Lucie 2,6045,St Lucie,2,Florida Power & Light Co,Florida Municipal Power Agency,8.81,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Saint Lucie 2,6045,St Lucie,2,Florida Power & Light Co,Orlando Utilities Comm,6.08,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Dalton Utilities,2.1999999999999997,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Georgia Power Co,50.1,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Municipal Electric Authority,17.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Dalton Utilities,2.1999999999999997,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Georgia Power Co,50.1,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Municipal Electric Authority,17.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Grand Gulf 1,6072,Grand Gulf,1,"System Energy Resources, Inc","System Energy Resources, Inc",90.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Grand Gulf 1,6072,Grand Gulf,1,"System Energy Resources, Inc",Cooperative Energy,10.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Diablo Canyon 1,6099,Diablo Canyon,1,Pacific Gas & Electric Co.,Pacific Gas & Electric Co.,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Diablo Canyon 2,6099,Diablo Canyon,2,Pacific Gas & Electric Co.,Pacific Gas & Electric Co.,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Susquehanna 1,6103,TalenEnergy Susquehanna,1,TalenEnergy Susquehanna LLC,Allegheny Electric Coop Inc,10.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Susquehanna 1,6103,TalenEnergy Susquehanna,1,TalenEnergy Susquehanna LLC,TalenEnergy Susquehanna LLC,90.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Susquehanna 2,6103,TalenEnergy Susquehanna,2,TalenEnergy Susquehanna LLC,Allegheny Electric Coop Inc,10.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Susquehanna 2,6103,TalenEnergy Susquehanna,2,TalenEnergy Susquehanna LLC,TalenEnergy Susquehanna LLC,90.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Limerick 1,6105,Limerick,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Limerick 2,6105,Limerick,2,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,FitzPatrick,6110,James A Fitzpatrick,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,NextEra Energy Seabrook LLC,88.23,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,Town of Hudson - (MA),0.08,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,Massachusetts Mun Wholes Electric Co,11.59,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,City of Taunton,0.1,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Hope Creek 1,6118,PSEG Hope Creek Generating Station,1,PSEG Nuclear LLC,PSEG Nuclear LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Ginna,6122,R E Ginna Nuclear Power Plant,1,Exelon Nuclear,Exelon Nuclear,50.01,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Ginna,6122,R E Ginna Nuclear Power Plant,1,Exelon Nuclear,Electricity de France,49.99,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Summer,6127,V C Summer,1,"Dominion Energy South Carolina, Inc","Dominion Energy South Carolina, Inc",66.67,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Summer,6127,V C Summer,1,"Dominion Energy South Carolina, Inc",South Carolina Public Service Authority,33.33,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Comanche Peak 1,6145,Comanche Peak,1,Luminant Generation Company LLC,"Comanche Peak Power Co, LLC",100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Comanche Peak 2,6145,Comanche Peak,2,Luminant Generation Company LLC,"Comanche Peak Power Co, LLC",100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Davis-Besse,6149,Davis Besse,1,Energy Harbor Nuclear Generation LLC,FirstEnergy Nuclear Generation Corp,100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Sequoyah 1,6152,Sequoyah,1,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Sequoyah 2,6152,Sequoyah,2,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Callaway,6153,Callaway,1,Union Electric Co - (MO),Union Electric Co - (MO),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,North Anna 1,6168,North Anna,1,Virginia Electric & Power Co,Virginia Electric & Power Co,88.4,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,North Anna 1,6168,North Anna,1,Virginia Electric & Power Co,Old Dominion Electric Coop,11.600000000000001,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,North Anna 2,6168,North Anna,2,Virginia Electric & Power Co,Virginia Electric & Power Co,88.4,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,North Anna 2,6168,North Anna,2,Virginia Electric & Power Co,Old Dominion Electric Coop,11.600000000000001,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,South Texas 1,6251,South Texas Project,1,STP Nuclear Operating Co,Austin Energy,16.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,South Texas 1,6251,South Texas Project,1,STP Nuclear Operating Co,City of San Antonio - (TX),40.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,South Texas 1,6251,South Texas Project,1,STP Nuclear Operating Co,NRG Texas Power LLC,44.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,South Texas 2,6251,South Texas Project,2,STP Nuclear Operating Co,Austin Energy,16.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,South Texas 2,6251,South Texas Project,2,STP Nuclear Operating Co,City of San Antonio - (TX),40.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,South Texas 2,6251,South Texas Project,2,STP Nuclear Operating Co,NRG Texas Power LLC,44.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,River Bend Station 1,6462,River Bend,1,Entergy Louisiana LLC,Entergy Louisiana LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Watts Bar 1,7722,Watts Bar Nuclear Plant,1,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Watts Bar 2,7722,Watts Bar Nuclear Plant,2,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Cooper,8036,Cooper Nuclear Station,1,Nebraska Public Power District,Nebraska Public Power District,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Arkansas Nuclear 1,8055,Arkansas Nuclear One,1,Entergy Arkansas LLC,Entergy Arkansas LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Arkansas Nuclear 2,8055,Arkansas Nuclear One,2,Entergy Arkansas LLC,Entergy Arkansas LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Indian Point 3,8907,Indian Point 3,3,Entergy Nuclear Indian Point 3,Entergy Nuclear Indian Point 3,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Duane Arnold,1060,Duane Arnold Energy Center,1,NextEra Energy Duane Arnold LLC,Central Iowa Power Cooperative,20.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Duane Arnold,1060,Duane Arnold Energy Center,1,NextEra Energy Duane Arnold LLC,Corn Belt Power Coop,10.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Duane Arnold,1060,Duane Arnold Energy Center,1,NextEra Energy Duane Arnold LLC,NextEra Energy Duane Arnold LLC,70.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Oyster Creek,2388,Oyster Creek,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Indian Point 2,2497,Indian Point 2,2,Entergy Nuclear Indian Point 2,Entergy Nuclear Indian Point 2,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2020,Three Mile Island 1,8011,Three Mile Island,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602020.zip
+2021,Browns Ferry 1,46,Browns Ferry,1,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Browns Ferry 2,46,Browns Ferry,2,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Browns Ferry 3,46,Browns Ferry,3,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Clinton,204,Clinton Power Station,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Wolf Creek 1,210,Wolf Creek Generating Station,1,Wolf Creek Nuclear Optg Corp,Kansas Electric Power Coop Inc,6.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Wolf Creek 1,210,Wolf Creek Generating Station,1,Wolf Creek Nuclear Optg Corp,Evergy Metro,94.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Columbia Generating Station,371,Columbia Generating Station,2,Energy Northwest,Energy Northwest,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Millstone 2,566,Millstone,2,Dominion Energy Nuclear Conn Inc,Dominion Energy Nuclear Conn Inc,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Millstone 3,566,Millstone,3,Dominion Energy Nuclear Conn Inc,Dominion Energy Nuclear Conn Inc,93.47,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Millstone 3,566,Millstone,3,Dominion Energy Nuclear Conn Inc,Green Mountain Power Corp,1.73,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Millstone 3,566,Millstone,3,Dominion Energy Nuclear Conn Inc,Massachusetts Mun Wholes Electric Co,4.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Turkey Point 3,621,Turkey Point,3,Florida Power & Light Co,Florida Power & Light Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Turkey Point 4,621,Turkey Point,4,Florida Power & Light Co,Florida Power & Light Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Vogtle 1,649,Vogtle,1,Georgia Power Co,Dalton Utilities,1.6,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Vogtle 1,649,Vogtle,1,Georgia Power Co,Georgia Power Co,45.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Vogtle 1,649,Vogtle,1,Georgia Power Co,Municipal Electric Authority,22.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Vogtle 1,649,Vogtle,1,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Vogtle 2,649,Vogtle,2,Georgia Power Co,Dalton Utilities,1.6,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Vogtle 2,649,Vogtle,2,Georgia Power Co,Georgia Power Co,45.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Vogtle 2,649,Vogtle,2,Georgia Power Co,Municipal Electric Authority,22.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Vogtle 2,649,Vogtle,2,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Dresden 2,869,Dresden Generating Station,2,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Dresden 3,869,Dresden Generating Station,3,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Quad Cities 1,880,Quad Cities Generating Station,1,Exelon Nuclear,MidAmerican Energy Co,25.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Quad Cities 1,880,Quad Cities Generating Station,1,Exelon Nuclear,Exelon Nuclear,75.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Quad Cities 2,880,Quad Cities Generating Station,2,Exelon Nuclear,MidAmerican Energy Co,25.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Quad Cities 2,880,Quad Cities Generating Station,2,Exelon Nuclear,Exelon Nuclear,75.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Palisades,1715,Palisades,1,Entergy Nuclear Palisades LLC,Entergy Nuclear Palisades LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Fermi 2,1729,Fermi,2,DTE Electric Company,DTE Electric Company,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Monticello,1922,Monticello Nuclear Facility,1,Northern States Power Co - Minnesota,Northern States Power Co - Minnesota,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Prairie Island 1,1925,Prairie Island,1,Northern States Power Co - Minnesota,Northern States Power Co - Minnesota,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Prairie Island 2,1925,Prairie Island,2,Northern States Power Co - Minnesota,Northern States Power Co - Minnesota,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Salem 1,2410,PSEG Salem Generating Station,1,PSEG Nuclear LLC,PSEG Nuclear LLC,57.410000000000004,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Salem 1,2410,PSEG Salem Generating Station,1,PSEG Nuclear LLC,Exelon Nuclear,42.59,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Salem 2,2410,PSEG Salem Generating Station,2,PSEG Nuclear LLC,PSEG Nuclear LLC,57.410000000000004,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Salem 2,2410,PSEG Salem Generating Station,2,PSEG Nuclear LLC,Exelon Nuclear,42.59,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Nine Mile Point 1,2589,Nine Mile Point Nuclear Station,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Nine Mile Point 2,2589,Nine Mile Point Nuclear Station,2,Exelon Nuclear,Long Island Power Authority,18.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Nine Mile Point 2,2589,Nine Mile Point Nuclear Station,2,Exelon Nuclear,Exelon Nuclear,82.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Peach Bottom 2,3166,Peach Bottom,2,Exelon Nuclear,Public Service Elec & Gas Co,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Peach Bottom 2,3166,Peach Bottom,2,Exelon Nuclear,Exelon Nuclear,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Peach Bottom 3,3166,Peach Bottom,3,Exelon Nuclear,Public Service Elec & Gas Co,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Peach Bottom 3,3166,Peach Bottom,3,Exelon Nuclear,Exelon Nuclear,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Robinson 2,3251,H B Robinson,2,Duke Energy Progress - (NC),Duke Energy Progress - (NC),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Oconee 1,3265,Oconee,1,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Oconee 2,3265,Oconee,2,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Oconee 3,3265,Oconee,3,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Surry 1,3806,Surry,1,Virginia Electric & Power Co,Virginia Electric & Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Surry 2,3806,Surry,2,Virginia Electric & Power Co,Virginia Electric & Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Point Beach 1,4046,Point Beach Nuclear Plant,1,NextEra Energy Point Beach LLC,NextEra Energy Point Beach LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Point Beach 2,4046,Point Beach Nuclear Plant,2,NextEra Energy Point Beach LLC,NextEra Energy Point Beach LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Waterford 3,4270,Waterford 3,3,Entergy Louisiana LLC,Entergy Louisiana LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,D.C. Cook 1,6000,Donald C Cook,1,Indiana Michigan Power Co,Indiana Michigan Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,D.C. Cook 2,6000,Donald C Cook,2,Indiana Michigan Power Co,Indiana Michigan Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Farley 1,6001,Joseph M Farley,1,Alabama Power Co,Alabama Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Farley 2,6001,Joseph M Farley,2,Alabama Power Co,Alabama Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Arizona Public Service Co,29.099999999999998,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,El Paso Electric Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Los Angeles Department of Water & Power,5.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Public Service Co of NM,10.2,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Salt River Project,17.49,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Southern California P P A,5.91,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Southern California Edison Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Arizona Public Service Co,29.099999999999998,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,El Paso Electric Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Los Angeles Department of Water & Power,5.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Public Service Co of NM,10.2,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Salt River Project,17.49,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Southern California P P A,5.91,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Southern California Edison Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Arizona Public Service Co,29.099999999999998,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,El Paso Electric Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Los Angeles Department of Water & Power,5.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Public Service Co of NM,10.2,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Salt River Project,17.49,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Southern California P P A,5.91,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Southern California Edison Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Calvert Cliffs 1,6011,Calvert Cliffs Nuclear Power Plant,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Calvert Cliffs 2,6011,Calvert Cliffs Nuclear Power Plant,2,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Brunswick 1,6014,Brunswick Nuclear,1,Duke Energy Progress - (NC),Duke Energy Progress - (NC),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Brunswick 2,6014,Brunswick Nuclear,2,Duke Energy Progress - (NC),Duke Energy Progress - (NC),81.67,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Brunswick 2,6014,Brunswick Nuclear,2,Duke Energy Progress - (NC),North Carolina Eastern M P A,18.33,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Harris 1,6015,Harris,1,Duke Energy Progress - (NC),Duke Energy Progress - (NC),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Perry 1,6020,Perry,1,Energy Harbor Nuclear Generation LLC,Energy Harbor Nuclear Generation LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Braidwood 1,6022,Braidwood Generation Station,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Braidwood 2,6022,Braidwood Generation Station,2,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Byron 1,6023,Byron Generating Station,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Byron 2,6023,Byron Generating Station,2,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,LaSalle 1,6026,LaSalle Generating Station,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,LaSalle 2,6026,LaSalle Generating Station,2,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",19.25,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC",North Carolina Mun Power Agny #1,37.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC",North Carolina El Member Corp,30.75,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC",Piedmont Municipal Power Agny,12.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",19.25,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC",North Carolina Mun Power Agny #1,37.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC",North Carolina El Member Corp,30.75,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC",Piedmont Municipal Power Agny,12.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,McGuire 1,6038,McGuire,1,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,McGuire 2,6038,McGuire,2,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Beaver Valley 1,6040,Beaver Valley,1,Energy Harbor Nuclear Generation LLC,Energy Harbor Nuclear Generation LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Beaver Valley 2,6040,Beaver Valley,2,Energy Harbor Nuclear Generation LLC,Energy Harbor Nuclear Generation LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Saint Lucie 1,6045,St Lucie,1,Florida Power & Light Co,Florida Power & Light Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Saint Lucie 2,6045,St Lucie,2,Florida Power & Light Co,Florida Power & Light Co,85.11,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Saint Lucie 2,6045,St Lucie,2,Florida Power & Light Co,Florida Municipal Power Agency,8.81,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Saint Lucie 2,6045,St Lucie,2,Florida Power & Light Co,Orlando Utilities Comm,6.08,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Dalton Utilities,2.1999999999999997,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Georgia Power Co,50.1,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Municipal Electric Authority,17.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Dalton Utilities,2.1999999999999997,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Georgia Power Co,50.1,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Municipal Electric Authority,17.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Grand Gulf 1,6072,Grand Gulf,1,"System Energy Resources, Inc","System Energy Resources, Inc",90.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Grand Gulf 1,6072,Grand Gulf,1,"System Energy Resources, Inc",Cooperative Energy,10.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Diablo Canyon 1,6099,Diablo Canyon,1,Pacific Gas & Electric Co.,Pacific Gas & Electric Co.,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Diablo Canyon 2,6099,Diablo Canyon,2,Pacific Gas & Electric Co.,Pacific Gas & Electric Co.,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Susquehanna 1,6103,TalenEnergy Susquehanna,1,TalenEnergy Susquehanna LLC,Allegheny Electric Coop Inc,10.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Susquehanna 1,6103,TalenEnergy Susquehanna,1,TalenEnergy Susquehanna LLC,TalenEnergy Susquehanna LLC,90.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Susquehanna 2,6103,TalenEnergy Susquehanna,2,TalenEnergy Susquehanna LLC,Allegheny Electric Coop Inc,10.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Susquehanna 2,6103,TalenEnergy Susquehanna,2,TalenEnergy Susquehanna LLC,TalenEnergy Susquehanna LLC,90.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Limerick 1,6105,Limerick,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Limerick 2,6105,Limerick,2,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,FitzPatrick,6110,James A Fitzpatrick,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,NextEra Energy Seabrook LLC,88.23,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,Town of Hudson - (MA),0.08,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,Massachusetts Mun Wholes Electric Co,11.59,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,City of Taunton,0.1,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Hope Creek 1,6118,PSEG Hope Creek Generating Station,1,PSEG Nuclear LLC,PSEG Nuclear LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Ginna,6122,R E Ginna Nuclear Power Plant,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Summer,6127,V C Summer,1,"Dominion Energy South Carolina, Inc","Dominion Energy South Carolina, Inc",66.67,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Summer,6127,V C Summer,1,"Dominion Energy South Carolina, Inc",South Carolina Public Service Authority,33.33,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Comanche Peak 1,6145,Comanche Peak,1,Luminant Generation Company LLC,"Comanche Peak Power Co, LLC",100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Comanche Peak 2,6145,Comanche Peak,2,Luminant Generation Company LLC,"Comanche Peak Power Co, LLC",100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Davis-Besse,6149,Davis Besse,1,Energy Harbor Nuclear Generation LLC,Energy Harbor Nuclear Generation LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Sequoyah 1,6152,Sequoyah,1,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Sequoyah 2,6152,Sequoyah,2,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Callaway,6153,Callaway,1,Union Electric Co - (MO),Union Electric Co - (MO),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,North Anna 1,6168,North Anna,1,Virginia Electric & Power Co,Virginia Electric & Power Co,88.4,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,North Anna 1,6168,North Anna,1,Virginia Electric & Power Co,Old Dominion Electric Coop,11.600000000000001,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,North Anna 2,6168,North Anna,2,Virginia Electric & Power Co,Virginia Electric & Power Co,88.4,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,North Anna 2,6168,North Anna,2,Virginia Electric & Power Co,Old Dominion Electric Coop,11.600000000000001,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,South Texas 1,6251,South Texas Project,1,STP Nuclear Operating Co,Austin Energy,16.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,South Texas 1,6251,South Texas Project,1,STP Nuclear Operating Co,City of San Antonio - (TX),40.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,South Texas 1,6251,South Texas Project,1,STP Nuclear Operating Co,NRG Texas Power LLC,44.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,South Texas 2,6251,South Texas Project,2,STP Nuclear Operating Co,Austin Energy,16.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,South Texas 2,6251,South Texas Project,2,STP Nuclear Operating Co,City of San Antonio - (TX),40.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,South Texas 2,6251,South Texas Project,2,STP Nuclear Operating Co,NRG Texas Power LLC,44.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,River Bend Station 1,6462,River Bend,1,Entergy Louisiana LLC,Entergy Louisiana LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Watts Bar 1,7722,Watts Bar Nuclear Plant,1,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Watts Bar 2,7722,Watts Bar Nuclear Plant,2,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Cooper,8036,Cooper Nuclear Station,1,Nebraska Public Power District,Nebraska Public Power District,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Arkansas Nuclear 1,8055,Arkansas Nuclear One,1,Entergy Arkansas LLC,Entergy Arkansas LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Arkansas Nuclear 2,8055,Arkansas Nuclear One,2,Entergy Arkansas LLC,Entergy Arkansas LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Oyster Creek,2388,Oyster Creek,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Three Mile Island 1,8011,Three Mile Island,1,Exelon Nuclear,Exelon Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2021,Indian Point 3,8907,Indian Point 3,3,Entergy Nuclear Indian Point 3,Entergy Nuclear Indian Point 3,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602021.zip
+2022,Browns Ferry 1,46,Browns Ferry,1,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Browns Ferry 2,46,Browns Ferry,2,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Browns Ferry 3,46,Browns Ferry,3,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Clinton,204,Clinton Power Station,1,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Wolf Creek 1,210,Wolf Creek Generating Station,1,Wolf Creek Nuclear Optg Corp,Kansas Electric Power Coop Inc,6.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Wolf Creek 1,210,Wolf Creek Generating Station,1,Wolf Creek Nuclear Optg Corp,Evergy Metro,94.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Columbia Generating Station,371,Columbia Generating Station,2,Energy Northwest,Energy Northwest,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Millstone 2,566,Millstone,2,Dominion Energy Nuclear Conn Inc,Dominion Energy Nuclear Conn Inc,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Millstone 3,566,Millstone,3,Dominion Energy Nuclear Conn Inc,Dominion Energy Nuclear Conn Inc,93.47,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Millstone 3,566,Millstone,3,Dominion Energy Nuclear Conn Inc,Green Mountain Power Corp,1.73,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Millstone 3,566,Millstone,3,Dominion Energy Nuclear Conn Inc,Massachusetts Mun Wholes Electric Co,4.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Turkey Point 3,621,Turkey Point,3,Florida Power & Light Co,Florida Power & Light Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Turkey Point 4,621,Turkey Point,4,Florida Power & Light Co,Florida Power & Light Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Vogtle 1,649,Vogtle,1,Georgia Power Co,Dalton Utilities,1.6,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Vogtle 1,649,Vogtle,1,Georgia Power Co,Georgia Power Co,45.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Vogtle 1,649,Vogtle,1,Georgia Power Co,Municipal Electric Authority,22.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Vogtle 1,649,Vogtle,1,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Vogtle 2,649,Vogtle,2,Georgia Power Co,Dalton Utilities,1.6,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Vogtle 2,649,Vogtle,2,Georgia Power Co,Georgia Power Co,45.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Vogtle 2,649,Vogtle,2,Georgia Power Co,Municipal Electric Authority,22.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Vogtle 2,649,Vogtle,2,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Dresden 2,869,Dresden Generating Station,2,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Dresden 3,869,Dresden Generating Station,3,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Quad Cities 1,880,Quad Cities Generating Station,1,Constellation Nuclear,MidAmerican Energy Co,25.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Quad Cities 1,880,Quad Cities Generating Station,1,Constellation Nuclear,Constellation Nuclear,75.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Quad Cities 2,880,Quad Cities Generating Station,2,Constellation Nuclear,MidAmerican Energy Co,25.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Quad Cities 2,880,Quad Cities Generating Station,2,Constellation Nuclear,Constellation Nuclear,75.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Fermi 2,1729,Fermi,2,DTE Electric Company,DTE Electric Company,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Monticello,1922,Monticello Nuclear Facility,1,Northern States Power Co - Minnesota,Northern States Power Co - Minnesota,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Prairie Island 1,1925,Prairie Island,1,Northern States Power Co - Minnesota,Northern States Power Co - Minnesota,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Prairie Island 2,1925,Prairie Island,2,Northern States Power Co - Minnesota,Northern States Power Co - Minnesota,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Salem 1,2410,PSEG Salem Generating Station,1,PSEG Nuclear LLC,PSEG Nuclear LLC,57.410000000000004,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Salem 1,2410,PSEG Salem Generating Station,1,PSEG Nuclear LLC,Constellation Nuclear,42.59,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Salem 2,2410,PSEG Salem Generating Station,2,PSEG Nuclear LLC,PSEG Nuclear LLC,57.410000000000004,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Salem 2,2410,PSEG Salem Generating Station,2,PSEG Nuclear LLC,Constellation Nuclear,42.59,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Nine Mile Point 1,2589,Nine Mile Point Nuclear Station,1,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Nine Mile Point 2,2589,Nine Mile Point Nuclear Station,2,Constellation Nuclear,Long Island Power Authority,18.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Nine Mile Point 2,2589,Nine Mile Point Nuclear Station,2,Constellation Nuclear,Constellation Nuclear,82.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Peach Bottom 2,3166,Peach Bottom,2,Constellation Nuclear,Public Service Elec & Gas Co,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Peach Bottom 2,3166,Peach Bottom,2,Constellation Nuclear,Constellation Nuclear,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Peach Bottom 3,3166,Peach Bottom,3,Constellation Nuclear,Public Service Elec & Gas Co,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Peach Bottom 3,3166,Peach Bottom,3,Constellation Nuclear,Constellation Nuclear,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Robinson 2,3251,H B Robinson,2,Duke Energy Progress - (NC),Duke Energy Progress - (NC),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Oconee 1,3265,Oconee,1,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Oconee 2,3265,Oconee,2,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Oconee 3,3265,Oconee,3,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Surry 1,3806,Surry,1,Virginia Electric & Power Co,Virginia Electric & Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Surry 2,3806,Surry,2,Virginia Electric & Power Co,Virginia Electric & Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Point Beach 1,4046,Point Beach Nuclear Plant,1,NextEra Energy Point Beach LLC,NextEra Energy Point Beach LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Point Beach 2,4046,Point Beach Nuclear Plant,2,NextEra Energy Point Beach LLC,NextEra Energy Point Beach LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Waterford 3,4270,Waterford 3,3,Entergy Louisiana LLC,Entergy Louisiana LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,D.C. Cook 1,6000,Donald C Cook,1,Indiana Michigan Power Co,Indiana Michigan Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,D.C. Cook 2,6000,Donald C Cook,2,Indiana Michigan Power Co,Indiana Michigan Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Farley 1,6001,Joseph M Farley,1,Alabama Power Co,Alabama Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Farley 2,6001,Joseph M Farley,2,Alabama Power Co,Alabama Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Arizona Public Service Co,29.099999999999998,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,El Paso Electric Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Los Angeles Department of Water & Power,5.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Public Service Co of NM,10.2,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Salt River Project,17.49,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Southern California P P A,5.91,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Southern California Edison Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Arizona Public Service Co,29.099999999999998,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,El Paso Electric Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Los Angeles Department of Water & Power,5.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Public Service Co of NM,10.2,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Salt River Project,17.49,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Southern California P P A,5.91,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Southern California Edison Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Arizona Public Service Co,29.099999999999998,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,El Paso Electric Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Los Angeles Department of Water & Power,5.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Public Service Co of NM,10.2,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Salt River Project,17.49,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Southern California P P A,5.91,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Southern California Edison Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Calvert Cliffs 1,6011,Calvert Cliffs Nuclear Power Plant,1,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Calvert Cliffs 2,6011,Calvert Cliffs Nuclear Power Plant,2,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Brunswick 1,6014,Brunswick Nuclear,1,Duke Energy Progress - (NC),Duke Energy Progress - (NC),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Brunswick 2,6014,Brunswick Nuclear,2,Duke Energy Progress - (NC),Duke Energy Progress - (NC),81.67,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Brunswick 2,6014,Brunswick Nuclear,2,Duke Energy Progress - (NC),North Carolina Eastern M P A,18.33,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Harris 1,6015,Harris,1,Duke Energy Progress - (NC),Duke Energy Progress - (NC),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Perry 1,6020,Perry,1,Energy Harbor Nuclear Generation LLC,Energy Harbor Nuclear Generation LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Braidwood 1,6022,Braidwood Generation Station,1,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Braidwood 2,6022,Braidwood Generation Station,2,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Byron 1,6023,Byron Generating Station,1,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Byron 2,6023,Byron Generating Station,2,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,LaSalle 1,6026,LaSalle Generating Station,1,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,LaSalle 2,6026,LaSalle Generating Station,2,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",19.25,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC",North Carolina Mun Power Agny #1,37.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC",North Carolina El Member Corp,30.75,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC",Piedmont Municipal Power Agny,12.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",19.25,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC",North Carolina Mun Power Agny #1,37.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC",North Carolina El Member Corp,30.75,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC",Piedmont Municipal Power Agny,12.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,McGuire 1,6038,McGuire,1,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,McGuire 2,6038,McGuire,2,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Beaver Valley 1,6040,Beaver Valley,1,Energy Harbor Nuclear Generation LLC,Energy Harbor Nuclear Generation LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Beaver Valley 2,6040,Beaver Valley,2,Energy Harbor Nuclear Generation LLC,Energy Harbor Nuclear Generation LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Saint Lucie 1,6045,St Lucie,1,Florida Power & Light Co,Florida Power & Light Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Saint Lucie 2,6045,St Lucie,2,Florida Power & Light Co,Florida Power & Light Co,85.11,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Saint Lucie 2,6045,St Lucie,2,Florida Power & Light Co,Florida Municipal Power Agency,8.81,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Saint Lucie 2,6045,St Lucie,2,Florida Power & Light Co,Orlando Utilities Comm,6.08,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Dalton Utilities,2.1999999999999997,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Georgia Power Co,50.1,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Municipal Electric Authority,17.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Dalton Utilities,2.1999999999999997,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Georgia Power Co,50.1,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Municipal Electric Authority,17.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Grand Gulf 1,6072,Grand Gulf,1,"System Energy Resources, Inc","System Energy Resources, Inc",90.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Grand Gulf 1,6072,Grand Gulf,1,"System Energy Resources, Inc",Cooperative Energy,10.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Diablo Canyon 1,6099,Diablo Canyon,1,Pacific Gas & Electric Co.,Pacific Gas & Electric Co.,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Diablo Canyon 2,6099,Diablo Canyon,2,Pacific Gas & Electric Co.,Pacific Gas & Electric Co.,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Susquehanna 1,6103,TalenEnergy Susquehanna,1,TalenEnergy Susquehanna LLC,Allegheny Electric Coop Inc,10.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Susquehanna 1,6103,TalenEnergy Susquehanna,1,TalenEnergy Susquehanna LLC,TalenEnergy Susquehanna LLC,90.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Susquehanna 2,6103,TalenEnergy Susquehanna,2,TalenEnergy Susquehanna LLC,Allegheny Electric Coop Inc,10.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Susquehanna 2,6103,TalenEnergy Susquehanna,2,TalenEnergy Susquehanna LLC,TalenEnergy Susquehanna LLC,90.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Limerick 1,6105,Limerick,1,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Limerick 2,6105,Limerick,2,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,FitzPatrick,6110,James A Fitzpatrick,1,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,NextEra Energy Seabrook LLC,88.23,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,Town of Hudson - (MA),0.08,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,Massachusetts Mun Wholes Electric Co,11.59,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,City of Taunton,0.1,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Hope Creek 1,6118,PSEG Hope Creek Generating Station,1,PSEG Nuclear LLC,PSEG Nuclear LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Ginna,6122,R E Ginna Nuclear Power Plant,1,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Summer,6127,V C Summer,1,"Dominion Energy South Carolina, Inc","Dominion Energy South Carolina, Inc",66.67,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Summer,6127,V C Summer,1,"Dominion Energy South Carolina, Inc",South Carolina Public Service Authority,33.33,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Comanche Peak 1,6145,Comanche Peak,1,Luminant Generation Company LLC,"Comanche Peak Power Co, LLC",100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Comanche Peak 2,6145,Comanche Peak,2,Luminant Generation Company LLC,"Comanche Peak Power Co, LLC",100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Davis-Besse,6149,Davis Besse,1,Energy Harbor Nuclear Generation LLC,Energy Harbor Nuclear Generation LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Sequoyah 1,6152,Sequoyah,1,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Sequoyah 2,6152,Sequoyah,2,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Callaway,6153,Callaway,1,Union Electric Co - (MO),Union Electric Co - (MO),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,North Anna 1,6168,North Anna,1,Virginia Electric & Power Co,Virginia Electric & Power Co,88.4,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,North Anna 1,6168,North Anna,1,Virginia Electric & Power Co,Old Dominion Electric Coop,11.600000000000001,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,North Anna 2,6168,North Anna,2,Virginia Electric & Power Co,Virginia Electric & Power Co,88.4,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,North Anna 2,6168,North Anna,2,Virginia Electric & Power Co,Old Dominion Electric Coop,11.600000000000001,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,South Texas 1,6251,South Texas Project,1,STP Nuclear Operating Co,Austin Energy,16.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,South Texas 1,6251,South Texas Project,1,STP Nuclear Operating Co,City of San Antonio - (TX),40.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,South Texas 1,6251,South Texas Project,1,STP Nuclear Operating Co,NRG Texas Power LLC,44.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,South Texas 2,6251,South Texas Project,2,STP Nuclear Operating Co,Austin Energy,16.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,South Texas 2,6251,South Texas Project,2,STP Nuclear Operating Co,City of San Antonio - (TX),40.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,South Texas 2,6251,South Texas Project,2,STP Nuclear Operating Co,NRG Texas Power LLC,44.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,River Bend Station 1,6462,River Bend,1,Entergy Louisiana LLC,Entergy Louisiana LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Watts Bar 1,7722,Watts Bar Nuclear Plant,1,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Watts Bar 2,7722,Watts Bar Nuclear Plant,2,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Cooper,8036,Cooper Nuclear Station,1,Nebraska Public Power District,Nebraska Public Power District,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Arkansas Nuclear 1,8055,Arkansas Nuclear One,1,Entergy Arkansas LLC,Entergy Arkansas LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Arkansas Nuclear 2,8055,Arkansas Nuclear One,2,Entergy Arkansas LLC,Entergy Arkansas LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Palisades,1715,Palisades,1,Entergy Nuclear Palisades LLC,Entergy Nuclear Palisades LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Oyster Creek,2388,Oyster Creek,1,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2022,Three Mile Island 1,8011,Three Mile Island,1,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602022.zip
+2023,Browns Ferry 1,46,Browns Ferry,1,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Browns Ferry 2,46,Browns Ferry,2,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Browns Ferry 3,46,Browns Ferry,3,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Clinton,204,Clinton Power Station,1,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Wolf Creek 1,210,Wolf Creek Generating Station,1,Wolf Creek Nuclear Optg Corp,Kansas Electric Power Coop Inc,6.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Wolf Creek 1,210,Wolf Creek Generating Station,1,Wolf Creek Nuclear Optg Corp,Evergy Metro,94.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Columbia Generating Station,371,Columbia Generating Station,2,Energy Northwest,Energy Northwest,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Millstone 2,566,Millstone,2,Dominion Energy Nuclear Conn Inc,Dominion Energy Nuclear Conn Inc,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Millstone 3,566,Millstone,3,Dominion Energy Nuclear Conn Inc,Dominion Energy Nuclear Conn Inc,93.47,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Millstone 3,566,Millstone,3,Dominion Energy Nuclear Conn Inc,Green Mountain Power Corp,1.73,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Millstone 3,566,Millstone,3,Dominion Energy Nuclear Conn Inc,Massachusetts Mun Wholes Electric Co,4.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Turkey Point 3,621,Turkey Point,3,Florida Power & Light Co,Florida Power & Light Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Turkey Point 4,621,Turkey Point,4,Florida Power & Light Co,Florida Power & Light Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Vogtle 1,649,Vogtle,1,Georgia Power Co,Dalton Utilities,1.6,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Vogtle 1,649,Vogtle,1,Georgia Power Co,Georgia Power Co,45.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Vogtle 1,649,Vogtle,1,Georgia Power Co,Municipal Electric Authority,22.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Vogtle 1,649,Vogtle,1,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Vogtle 2,649,Vogtle,2,Georgia Power Co,Dalton Utilities,1.6,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Vogtle 2,649,Vogtle,2,Georgia Power Co,Georgia Power Co,45.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Vogtle 2,649,Vogtle,2,Georgia Power Co,Municipal Electric Authority,22.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Vogtle 2,649,Vogtle,2,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Vogtle 3,649,Vogtle,3,Georgia Power Co,Dalton Utilities,1.6,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Vogtle 3,649,Vogtle,3,Georgia Power Co,Georgia Power Co,45.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Vogtle 3,649,Vogtle,3,Georgia Power Co,Municipal Electric Authority,22.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Vogtle 3,649,Vogtle,3,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Dresden 2,869,Dresden Generating Station,2,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Dresden 3,869,Dresden Generating Station,3,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Quad Cities 1,880,Quad Cities Generating Station,1,Constellation Nuclear,MidAmerican Energy Co,25.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Quad Cities 1,880,Quad Cities Generating Station,1,Constellation Nuclear,Constellation Nuclear,75.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Quad Cities 2,880,Quad Cities Generating Station,2,Constellation Nuclear,MidAmerican Energy Co,25.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Quad Cities 2,880,Quad Cities Generating Station,2,Constellation Nuclear,Constellation Nuclear,75.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Fermi 2,1729,Fermi,2,DTE Electric Company,DTE Electric Company,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Monticello,1922,Monticello Nuclear Facility,1,Northern States Power Co - Minnesota,Northern States Power Co - Minnesota,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Prairie Island 1,1925,Prairie Island,1,Northern States Power Co - Minnesota,Northern States Power Co - Minnesota,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Prairie Island 2,1925,Prairie Island,2,Northern States Power Co - Minnesota,Northern States Power Co - Minnesota,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Salem 1,2410,PSEG Salem Generating Station,1,PSEG Nuclear LLC,PSEG Nuclear LLC,57.410000000000004,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Salem 1,2410,PSEG Salem Generating Station,1,PSEG Nuclear LLC,Constellation Nuclear,42.59,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Salem 2,2410,PSEG Salem Generating Station,2,PSEG Nuclear LLC,PSEG Nuclear LLC,57.410000000000004,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Salem 2,2410,PSEG Salem Generating Station,2,PSEG Nuclear LLC,Constellation Nuclear,42.59,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Nine Mile Point 1,2589,Nine Mile Point Nuclear Station,1,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Nine Mile Point 2,2589,Nine Mile Point Nuclear Station,2,Constellation Nuclear,Long Island Power Authority,18.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Nine Mile Point 2,2589,Nine Mile Point Nuclear Station,2,Constellation Nuclear,Constellation Nuclear,82.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Peach Bottom 2,3166,Peach Bottom,2,Constellation Nuclear,Public Service Elec & Gas Co,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Peach Bottom 2,3166,Peach Bottom,2,Constellation Nuclear,Constellation Nuclear,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Peach Bottom 3,3166,Peach Bottom,3,Constellation Nuclear,Public Service Elec & Gas Co,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Peach Bottom 3,3166,Peach Bottom,3,Constellation Nuclear,Constellation Nuclear,50.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Robinson 2,3251,H B Robinson,2,Duke Energy Progress - (NC),Duke Energy Progress - (NC),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Oconee 1,3265,Oconee,1,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Oconee 2,3265,Oconee,2,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Oconee 3,3265,Oconee,3,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Surry 1,3806,Surry,1,Virginia Electric & Power Co,Virginia Electric & Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Surry 2,3806,Surry,2,Virginia Electric & Power Co,Virginia Electric & Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Point Beach 1,4046,Point Beach Nuclear Plant,1,NextEra Energy Point Beach LLC,NextEra Energy Point Beach LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Point Beach 2,4046,Point Beach Nuclear Plant,2,NextEra Energy Point Beach LLC,NextEra Energy Point Beach LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Waterford 3,4270,Waterford 3,3,Entergy Louisiana LLC,Entergy Louisiana LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,D.C. Cook 1,6000,Donald C Cook,1,Indiana Michigan Power Co,Indiana Michigan Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,D.C. Cook 2,6000,Donald C Cook,2,Indiana Michigan Power Co,Indiana Michigan Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Farley 1,6001,Joseph M Farley,1,Alabama Power Co,Alabama Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Farley 2,6001,Joseph M Farley,2,Alabama Power Co,Alabama Power Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Arizona Public Service Co,29.099999999999998,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,El Paso Electric Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Los Angeles Department of Water & Power,5.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Public Service Co of NM,10.2,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Salt River Project,17.49,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Southern California P P A,5.91,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Palo Verde 1,6008,Palo Verde,1,Arizona Public Service Co,Southern California Edison Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Arizona Public Service Co,29.099999999999998,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,El Paso Electric Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Los Angeles Department of Water & Power,5.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Public Service Co of NM,10.2,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Salt River Project,17.49,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Southern California P P A,5.91,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Palo Verde 2,6008,Palo Verde,2,Arizona Public Service Co,Southern California Edison Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Arizona Public Service Co,29.099999999999998,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,El Paso Electric Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Los Angeles Department of Water & Power,5.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Public Service Co of NM,10.2,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Salt River Project,17.49,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Southern California P P A,5.91,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Palo Verde 3,6008,Palo Verde,3,Arizona Public Service Co,Southern California Edison Co,15.8,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Calvert Cliffs 1,6011,Calvert Cliffs Nuclear Power Plant,1,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Calvert Cliffs 2,6011,Calvert Cliffs Nuclear Power Plant,2,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Brunswick 1,6014,Brunswick Nuclear,1,Duke Energy Progress - (NC),Duke Energy Progress - (NC),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Brunswick 2,6014,Brunswick Nuclear,2,Duke Energy Progress - (NC),Duke Energy Progress - (NC),81.67,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Brunswick 2,6014,Brunswick Nuclear,2,Duke Energy Progress - (NC),North Carolina Eastern M P A,18.33,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Harris 1,6015,Harris,1,Duke Energy Progress - (NC),Duke Energy Progress - (NC),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Perry 1,6020,Perry,1,Energy Harbor Nuclear Generation LLC,Energy Harbor Nuclear Generation LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Braidwood 1,6022,Braidwood Generation Station,1,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Braidwood 2,6022,Braidwood Generation Station,2,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Byron 1,6023,Byron Generating Station,1,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Byron 2,6023,Byron Generating Station,2,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,LaSalle 1,6026,LaSalle Generating Station,1,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,LaSalle 2,6026,LaSalle Generating Station,2,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",19.25,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC",North Carolina Mun Power Agny #1,37.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC",North Carolina El Member Corp,30.75,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Catawba 1,6036,Catawba,1,"Duke Energy Carolinas, LLC",Piedmont Municipal Power Agny,12.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",19.25,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC",North Carolina Mun Power Agny #1,37.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC",North Carolina El Member Corp,30.75,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Catawba 2,6036,Catawba,2,"Duke Energy Carolinas, LLC",Piedmont Municipal Power Agny,12.5,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,McGuire 1,6038,McGuire,1,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,McGuire 2,6038,McGuire,2,"Duke Energy Carolinas, LLC","Duke Energy Carolinas, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Beaver Valley 1,6040,Beaver Valley,1,Energy Harbor Nuclear Generation LLC,Energy Harbor Nuclear Generation LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Beaver Valley 2,6040,Beaver Valley,2,Energy Harbor Nuclear Generation LLC,Energy Harbor Nuclear Generation LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Saint Lucie 1,6045,St Lucie,1,Florida Power & Light Co,Florida Power & Light Co,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Saint Lucie 2,6045,St Lucie,2,Florida Power & Light Co,Florida Power & Light Co,85.11,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Saint Lucie 2,6045,St Lucie,2,Florida Power & Light Co,Florida Municipal Power Agency,8.81,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Saint Lucie 2,6045,St Lucie,2,Florida Power & Light Co,Orlando Utilities Comm,6.08,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Dalton Utilities,2.1999999999999997,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Georgia Power Co,50.1,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Municipal Electric Authority,17.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Hatch 1,6051,Edwin I Hatch,1,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Dalton Utilities,2.1999999999999997,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Georgia Power Co,50.1,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Municipal Electric Authority,17.7,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Hatch 2,6051,Edwin I Hatch,2,Georgia Power Co,Oglethorpe Power Corporation,30.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Grand Gulf 1,6072,Grand Gulf,1,"System Energy Resources, Inc","System Energy Resources, Inc",90.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Grand Gulf 1,6072,Grand Gulf,1,"System Energy Resources, Inc",Cooperative Energy,10.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Diablo Canyon 1,6099,Diablo Canyon,1,Pacific Gas & Electric Co.,Pacific Gas & Electric Co.,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Diablo Canyon 2,6099,Diablo Canyon,2,Pacific Gas & Electric Co.,Pacific Gas & Electric Co.,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Susquehanna 1,6103,TalenEnergy Susquehanna,1,TalenEnergy Susquehanna LLC,Allegheny Electric Coop Inc,10.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Susquehanna 1,6103,TalenEnergy Susquehanna,1,TalenEnergy Susquehanna LLC,TalenEnergy Susquehanna LLC,90.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Susquehanna 2,6103,TalenEnergy Susquehanna,2,TalenEnergy Susquehanna LLC,Allegheny Electric Coop Inc,10.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Susquehanna 2,6103,TalenEnergy Susquehanna,2,TalenEnergy Susquehanna LLC,TalenEnergy Susquehanna LLC,90.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Limerick 1,6105,Limerick,1,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Limerick 2,6105,Limerick,2,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,FitzPatrick,6110,James A Fitzpatrick,1,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,NextEra Energy Seabrook LLC,88.23,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,Town of Hudson - (MA),0.08,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,Massachusetts Mun Wholes Electric Co,11.59,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Seabrook 1,6115,Seabrook,1,NextEra Energy Seabrook LLC,City of Taunton,0.1,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Hope Creek 1,6118,PSEG Hope Creek Generating Station,1,PSEG Nuclear LLC,PSEG Nuclear LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Ginna,6122,R E Ginna Nuclear Power Plant,1,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Summer,6127,V C Summer,1,"Dominion Energy South Carolina, Inc","Dominion Energy South Carolina, Inc",66.67,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Summer,6127,V C Summer,1,"Dominion Energy South Carolina, Inc",South Carolina Public Service Authority,33.33,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Comanche Peak 1,6145,Comanche Peak,1,Luminant Generation Company LLC,"Comanche Peak Power Co, LLC",100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Comanche Peak 2,6145,Comanche Peak,2,Luminant Generation Company LLC,"Comanche Peak Power Co, LLC",100.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Davis-Besse,6149,Davis Besse,1,Energy Harbor Nuclear Generation LLC,Energy Harbor Nuclear Generation LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Sequoyah 1,6152,Sequoyah,1,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Sequoyah 2,6152,Sequoyah,2,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Callaway,6153,Callaway,1,Union Electric Co - (MO),Union Electric Co - (MO),100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,North Anna 1,6168,North Anna,1,Virginia Electric & Power Co,Virginia Electric & Power Co,88.4,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,North Anna 1,6168,North Anna,1,Virginia Electric & Power Co,Old Dominion Electric Coop,11.600000000000001,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,North Anna 2,6168,North Anna,2,Virginia Electric & Power Co,Virginia Electric & Power Co,88.4,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,North Anna 2,6168,North Anna,2,Virginia Electric & Power Co,Old Dominion Electric Coop,11.600000000000001,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,South Texas 1,6251,South Texas Project,1,STP Nuclear Operating Co,Austin Energy,16.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,South Texas 1,6251,South Texas Project,1,STP Nuclear Operating Co,City of San Antonio - (TX),40.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,South Texas 1,6251,South Texas Project,1,STP Nuclear Operating Co,Constellation Nuclear,44.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,South Texas 2,6251,South Texas Project,2,STP Nuclear Operating Co,Austin Energy,16.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,South Texas 2,6251,South Texas Project,2,STP Nuclear Operating Co,City of San Antonio - (TX),40.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,South Texas 2,6251,South Texas Project,2,STP Nuclear Operating Co,Constellation Nuclear,44.0,eia_owner_worksheet,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,River Bend Station 1,6462,River Bend,1,Entergy Louisiana LLC,Entergy Louisiana LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Watts Bar 1,7722,Watts Bar Nuclear Plant,1,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Watts Bar 2,7722,Watts Bar Nuclear Plant,2,Tennessee Valley Authority,Tennessee Valley Authority,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Cooper,8036,Cooper Nuclear Station,1,Nebraska Public Power District,Nebraska Public Power District,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Arkansas Nuclear 1,8055,Arkansas Nuclear One,1,Entergy Arkansas LLC,Entergy Arkansas LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Arkansas Nuclear 2,8055,Arkansas Nuclear One,2,Entergy Arkansas LLC,Entergy Arkansas LLC,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Palisades,1715,Palisades,1,"Holtec Palisades, LLC","Holtec Palisades, LLC",100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Oyster Creek,2388,Oyster Creek,1,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip
+2023,Three Mile Island 1,8011,Three Mile Island,1,Constellation Nuclear,Constellation Nuclear,100.0,eia_operator_sole_owner_convention,https://www.eia.gov/electricity/data/eia860/archive/xls/eia8602023.zip

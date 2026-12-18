@@ -1,6 +1,6 @@
 {
   "price_snapshot_sha256": "1862e5630d223d48128e6736be279a39f6a953aed4268cb7a5d1c7e15f8454e0",
-  "events_sha256": "ff40403075db74c5e853646856dcf510aa353363484adfc1e7c232ca3870b185",
+  "events_sha256": "456b867f685a92bb1445a5b756e26aa8eb3d80e83f1377e432ad898c790404a2",
   "outages": 29,
   "issuer_observations": 36,
   "trip_universe_census": {

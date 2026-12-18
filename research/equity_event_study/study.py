@@ -140,8 +140,8 @@ def main() -> None:
     sessions = pd.DatetimeIndex(prices.loc[prices.historical_symbol.eq("SPY"), "date"].sort_values())
     if sessions.has_duplicates:
         raise ValueError("Duplicate benchmark session")
-    mapping = pd.read_csv(MAPPING, dtype={"event_id": str}).fillna("")
-    notices = pd.read_csv(NOTICES, dtype={"event_id": str}).fillna("")
+    mapping = pd.read_csv(MAPPING, dtype={"event_id": str, "reactor_id": str}).fillna("")
+    notices = pd.read_csv(NOTICES, dtype={"event_id": str, "reactor_id": str}).fillna("")
     if mapping.event_id.duplicated().any() or notices.event_id.duplicated().any():
         raise ValueError("Duplicate event")
     if set(mapping.event_id) != set(notices.event_id):

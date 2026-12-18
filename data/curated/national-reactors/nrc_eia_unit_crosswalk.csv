@@ -1,0 +1,103 @@
+nrc_status_unit_name,first_report_date,last_report_date,eia_plant_name,eia_generator_id,match_status,existing_equity_map_docket
+Arkansas Nuclear 1,2018-01-01,2023-12-31,Arkansas Nuclear One,1,matched_2025_operable_table,
+Arkansas Nuclear 2,2018-01-01,2023-12-31,Arkansas Nuclear One,2,matched_2025_operable_table,
+Beaver Valley 1,2018-01-01,2023-12-31,Beaver Valley,1,matched_2025_operable_table,05000334
+Beaver Valley 2,2018-01-01,2023-12-31,Beaver Valley,2,matched_2025_operable_table,05000412
+Braidwood 1,2018-01-01,2023-12-31,Braidwood Generation Station,1,matched_2025_operable_table,05000456
+Braidwood 2,2018-01-01,2023-12-31,Braidwood Generation Station,2,matched_2025_operable_table,
+Browns Ferry 1,2018-01-01,2023-12-31,Browns Ferry,1,matched_2025_operable_table,
+Browns Ferry 2,2018-01-01,2023-12-31,Browns Ferry,2,matched_2025_operable_table,
+Browns Ferry 3,2018-01-01,2023-12-31,Browns Ferry,3,matched_2025_operable_table,
+Brunswick 1,2018-01-01,2023-12-31,Brunswick Nuclear,1,matched_2025_operable_table,
+Brunswick 2,2018-01-01,2023-12-31,Brunswick Nuclear,2,matched_2025_operable_table,
+Byron 1,2018-01-01,2023-12-31,Byron Generating Station,1,matched_2025_operable_table,
+Byron 2,2018-01-01,2023-12-31,Byron Generating Station,2,matched_2025_operable_table,
+Callaway,2018-01-01,2023-12-31,Callaway,1,matched_2025_operable_table,
+Calvert Cliffs 1,2018-01-01,2023-12-31,Calvert Cliffs Nuclear Power Plant,1,matched_2025_operable_table,
+Calvert Cliffs 2,2018-01-01,2023-12-31,Calvert Cliffs Nuclear Power Plant,2,matched_2025_operable_table,05000318
+Catawba 1,2018-01-01,2023-12-31,Catawba,1,matched_2025_operable_table,
+Catawba 2,2018-01-01,2023-12-31,Catawba,2,matched_2025_operable_table,
+Clinton,2018-01-01,2023-12-31,Clinton Power Station,1,matched_2025_operable_table,
+Columbia Generating Station,2018-01-01,2023-12-31,Columbia Generating Station,2,matched_2025_operable_table,
+Comanche Peak 1,2018-01-01,2023-12-31,Comanche Peak,1,matched_2025_operable_table,
+Comanche Peak 2,2018-01-01,2023-12-31,Comanche Peak,2,matched_2025_operable_table,
+Cooper,2018-01-01,2023-12-31,Cooper Nuclear Station,1,matched_2025_operable_table,
+D.C. Cook 1,2018-01-01,2023-12-31,Donald C Cook,1,matched_2025_operable_table,05000315
+D.C. Cook 2,2018-01-01,2023-12-31,Donald C Cook,2,matched_2025_operable_table,05000316
+Davis-Besse,2018-01-01,2023-12-31,Davis Besse,1,matched_2025_operable_table,05000346
+Diablo Canyon 1,2018-01-01,2023-12-31,Diablo Canyon,1,matched_2025_operable_table,
+Diablo Canyon 2,2018-01-01,2023-12-31,Diablo Canyon,2,matched_2025_operable_table,
+Dresden 2,2018-01-01,2023-12-31,Dresden Generating Station,2,matched_2025_operable_table,05000237
+Dresden 3,2018-01-01,2023-12-31,Dresden Generating Station,3,matched_2025_operable_table,05000249
+Duane Arnold,2018-01-01,2021-03-22,,,absent_from_2025_operable_table,
+Farley 1,2018-01-01,2023-12-31,Joseph M Farley,1,matched_2025_operable_table,
+Farley 2,2018-01-01,2023-12-31,Joseph M Farley,2,matched_2025_operable_table,
+Fermi 2,2018-01-01,2023-12-31,Fermi,2,matched_2025_operable_table,
+FitzPatrick,2018-01-01,2023-12-31,James A Fitzpatrick,1,matched_2025_operable_table,
+Ginna,2018-01-01,2023-12-31,R E Ginna Nuclear Power Plant,1,matched_2025_operable_table,
+Grand Gulf 1,2018-01-01,2023-12-31,Grand Gulf,1,matched_2025_operable_table,
+Harris 1,2018-01-01,2023-12-31,Harris,1,matched_2025_operable_table,
+Hatch 1,2018-01-01,2023-12-31,Edwin I Hatch,1,matched_2025_operable_table,
+Hatch 2,2018-01-01,2023-12-31,Edwin I Hatch,2,matched_2025_operable_table,
+Hope Creek 1,2018-01-01,2023-12-31,PSEG Hope Creek Generating Station,1,matched_2025_operable_table,
+Indian Point 2,2018-01-01,2021-09-28,,,absent_from_2025_operable_table,
+Indian Point 3,2018-01-01,2021-09-28,,,absent_from_2025_operable_table,
+LaSalle 1,2018-01-01,2023-12-31,LaSalle Generating Station,1,matched_2025_operable_table,
+LaSalle 2,2018-01-01,2023-12-31,LaSalle Generating Station,2,matched_2025_operable_table,05000374
+Limerick 1,2018-01-01,2023-12-31,Limerick,1,matched_2025_operable_table,05000352
+Limerick 2,2018-01-01,2023-12-31,Limerick,2,matched_2025_operable_table,
+McGuire 1,2018-01-01,2023-12-31,McGuire,1,matched_2025_operable_table,
+McGuire 2,2018-01-01,2023-12-31,McGuire,2,matched_2025_operable_table,
+Millstone 2,2018-01-01,2023-12-31,Millstone,2,matched_2025_operable_table,
+Millstone 3,2018-01-01,2023-12-31,Millstone,3,matched_2025_operable_table,
+Monticello,2018-01-01,2023-12-31,Monticello Nuclear Facility,1,matched_2025_operable_table,
+Nine Mile Point 1,2018-01-01,2023-12-31,Nine Mile Point Nuclear Station,1,matched_2025_operable_table,
+Nine Mile Point 2,2018-01-01,2023-12-31,Nine Mile Point Nuclear Station,2,matched_2025_operable_table,
+North Anna 1,2018-01-01,2023-12-31,North Anna,1,matched_2025_operable_table,05000338
+North Anna 2,2018-01-01,2023-12-31,North Anna,2,matched_2025_operable_table,
+Oconee 1,2018-01-01,2023-12-31,Oconee,1,matched_2025_operable_table,
+Oconee 2,2018-01-01,2023-12-31,Oconee,2,matched_2025_operable_table,
+Oconee 3,2018-01-01,2023-12-31,Oconee,3,matched_2025_operable_table,
+Oyster Creek,2018-01-01,2019-03-18,,,absent_from_2025_operable_table,
+Palisades,2018-01-01,2022-06-17,,,absent_from_2025_operable_table,
+Palo Verde 1,2018-01-01,2023-12-31,Palo Verde,1,matched_2025_operable_table,
+Palo Verde 2,2018-01-01,2023-12-31,Palo Verde,2,matched_2025_operable_table,
+Palo Verde 3,2018-01-01,2023-12-31,Palo Verde,3,matched_2025_operable_table,
+Peach Bottom 2,2018-01-01,2023-12-31,Peach Bottom,2,matched_2025_operable_table,05000277
+Peach Bottom 3,2018-01-01,2023-12-31,Peach Bottom,3,matched_2025_operable_table,05000278
+Perry 1,2018-01-01,2023-12-31,Perry,1,matched_2025_operable_table,05000440
+Pilgrim 1,2018-01-01,2019-08-26,,,absent_from_2025_operable_table,
+Point Beach 1,2018-01-01,2023-12-31,Point Beach Nuclear Plant,1,matched_2025_operable_table,
+Point Beach 2,2018-01-01,2023-12-31,Point Beach Nuclear Plant,2,matched_2025_operable_table,
+Prairie Island 1,2018-01-01,2023-12-31,Prairie Island,1,matched_2025_operable_table,
+Prairie Island 2,2018-01-01,2023-12-31,Prairie Island,2,matched_2025_operable_table,
+Quad Cities 1,2018-01-01,2023-12-31,Quad Cities Generating Station,1,matched_2025_operable_table,05000254
+Quad Cities 2,2018-01-01,2023-12-31,Quad Cities Generating Station,2,matched_2025_operable_table,05000265
+River Bend 1,2018-01-01,2019-03-22,River Bend,1,matched_2025_operable_table,
+River Bend Station 1,2019-03-23,2023-12-31,River Bend,1,matched_2025_operable_table,
+Robinson 2,2018-01-01,2023-12-31,H B Robinson,2,matched_2025_operable_table,
+Saint Lucie 1,2018-01-01,2023-12-31,St Lucie,1,matched_2025_operable_table,
+Saint Lucie 2,2018-01-01,2023-12-31,St Lucie,2,matched_2025_operable_table,
+Salem 1,2018-01-01,2023-12-31,PSEG Salem Generating Station,1,matched_2025_operable_table,
+Salem 2,2018-01-01,2023-12-31,PSEG Salem Generating Station,2,matched_2025_operable_table,05000311
+Seabrook 1,2018-01-01,2023-12-31,Seabrook,1,matched_2025_operable_table,
+Sequoyah 1,2018-01-01,2023-12-31,Sequoyah,1,matched_2025_operable_table,
+Sequoyah 2,2018-01-01,2023-12-31,Sequoyah,2,matched_2025_operable_table,
+South Texas 1,2018-01-01,2023-12-31,South Texas Project,1,matched_2025_operable_table,
+South Texas 2,2018-01-01,2023-12-31,South Texas Project,2,matched_2025_operable_table,
+Summer,2018-01-01,2023-12-31,V C Summer,1,matched_2025_operable_table,
+Surry 1,2018-01-01,2023-12-31,Surry,1,matched_2025_operable_table,
+Surry 2,2018-01-01,2023-12-31,Surry,2,matched_2025_operable_table,
+Susquehanna 1,2018-01-01,2023-12-31,TalenEnergy Susquehanna,1,matched_2025_operable_table,05000387
+Susquehanna 2,2018-01-01,2023-12-31,TalenEnergy Susquehanna,2,matched_2025_operable_table,05000388
+Three Mile Island 1,2018-01-01,2021-03-22,,,absent_from_2025_operable_table,
+Turkey Point 3,2018-01-01,2023-12-31,Turkey Point,3,matched_2025_operable_table,
+Turkey Point 4,2018-01-01,2023-12-31,Turkey Point,4,matched_2025_operable_table,
+Vogtle 1,2018-01-01,2023-12-31,Vogtle,1,matched_2025_operable_table,
+Vogtle 2,2018-01-01,2023-12-31,Vogtle,2,matched_2025_operable_table,
+Vogtle 3,2022-10-13,2023-12-31,Vogtle,3,matched_2025_operable_table,
+Vogtle 4,2023-08-21,2023-12-31,Vogtle,4,matched_2025_operable_table,
+Waterford 3,2018-01-01,2023-12-31,Waterford 3,3,matched_2025_operable_table,
+Watts Bar 1,2018-01-01,2023-12-31,Watts Bar Nuclear Plant,1,matched_2025_operable_table,
+Watts Bar 2,2018-01-01,2023-12-31,Watts Bar Nuclear Plant,2,matched_2025_operable_table,
+Wolf Creek 1,2018-01-01,2023-12-31,Wolf Creek Generating Station,1,matched_2025_operable_table,

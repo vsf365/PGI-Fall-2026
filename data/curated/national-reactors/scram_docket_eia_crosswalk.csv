@@ -1,0 +1,90 @@
+docket,reactor_names,first_candidate_date,last_candidate_date,scram_candidate_count,existing_pjm_eligible_count,scopes,in_existing_equity_map,nrc_status_unit_name,eia_plant_name,eia_generator_id,match_status
+05000220,"Nine Mile Point Nuclear Station, Unit 1",2019-04-14,2019-04-29,2,0,outside_pjm,False,Nine Mile Point 1,Nine Mile Point Nuclear Station,1,matched_2025_operable_table
+05000237,"Dresden Nuclear Power Station, Unit 2",2019-05-09,2022-07-12,2,1,pjm,True,Dresden 2,Dresden Generating Station,2,matched_2025_operable_table
+05000244,R.E. Ginna Nuclear Power Plant,2023-09-09,2023-10-12,2,0,outside_pjm,False,Ginna,R E Ginna Nuclear Power Plant,1,matched_2025_operable_table
+05000247,"Indian Point Nuclear Generating, Unit 2",2018-04-19,2019-03-24,3,0,outside_pjm,False,Indian Point 2,,,absent_from_2025_operable_table
+05000249,"Dresden Nuclear Power Station, Unit 3",2021-10-16,2021-10-16,1,1,pjm,True,Dresden 3,Dresden Generating Station,3,matched_2025_operable_table
+05000250,"Turkey Point Nuclear Generating Station, Unit 3",2019-05-18,2023-10-24,8,0,outside_pjm,False,Turkey Point 3,Turkey Point,3,matched_2025_operable_table
+05000251,"Turkey Point Nuclear Generating Station, Unit 4",2020-07-05,2020-07-05,1,0,outside_pjm,False,Turkey Point 4,Turkey Point,4,matched_2025_operable_table
+05000254,"Quad Cities Nuclear Power Station, Unit 1",2018-09-26,2019-08-25,2,2,pjm,True,Quad Cities 1,Quad Cities Generating Station,1,matched_2025_operable_table
+05000255,Palisades Nuclear Plant,2019-01-03,2019-01-09,2,0,outside_pjm,False,Palisades,,,absent_from_2025_operable_table
+05000259,"Browns Ferry Nuclear Plant, Unit 1",2018-03-18,2023-05-20,3,0,outside_pjm,False,Browns Ferry 1,Browns Ferry,1,matched_2025_operable_table
+05000260,"Browns Ferry Nuclear Plant, Unit 2",2019-10-01,2020-07-20,2,0,outside_pjm,False,Browns Ferry 2,Browns Ferry,2,matched_2025_operable_table
+05000261,"H. B. Robinson Steam Electric Plant, Unit 2",2019-08-11,2023-06-22,2,0,outside_pjm,False,Robinson 2,H B Robinson,2,matched_2025_operable_table
+05000263,"Monticello Nuclear Generating Plant, Unit 1",2023-09-27,2023-09-27,1,0,outside_pjm,False,Monticello,Monticello Nuclear Facility,1,matched_2025_operable_table
+05000265,"Quad Cities Nuclear Power Station, Unit 2",2022-07-04,2023-08-11,3,3,pjm,True,Quad Cities 2,Quad Cities Generating Station,2,matched_2025_operable_table
+05000266,"Point Beach Nuclear Plant, Unit 1",2018-12-05,2021-07-31,2,0,outside_pjm,False,Point Beach 1,Point Beach Nuclear Plant,1,matched_2025_operable_table
+05000269,"Oconee Nuclear Station, Unit 1",2018-04-13,2018-10-19,2,0,outside_pjm,False,Oconee 1,Oconee,1,matched_2025_operable_table
+05000270,"Oconee Nuclear Station, Unit 2",2021-12-10,2022-02-21,3,0,outside_pjm,False,Oconee 2,Oconee,2,matched_2025_operable_table
+05000272,"Salem Nuclear Generating Station, Unit 1",2020-03-25,2020-03-25,1,0,pjm,False,Salem 1,PSEG Salem Generating Station,1,matched_2025_operable_table
+05000275,"Diablo Canyon Nuclear Power Plant, Unit 1",2023-09-30,2023-09-30,1,0,outside_pjm,False,Diablo Canyon 1,Diablo Canyon,1,matched_2025_operable_table
+05000277,"Peach Bottom Atomic Power Station, Unit 2",2021-11-14,2022-05-16,2,2,pjm,True,Peach Bottom 2,Peach Bottom,2,matched_2025_operable_table
+05000278,"Peach Bottom Atomic Power Station, Unit 3",2018-09-30,2018-09-30,1,1,pjm,True,Peach Bottom 3,Peach Bottom,3,matched_2025_operable_table
+05000282,"Prairie Island Nuclear Generating Plant, Unit 1",2020-08-26,2023-10-19,2,0,outside_pjm,False,Prairie Island 1,Prairie Island,1,matched_2025_operable_table
+05000286,"Indian Point Nuclear Generating, Unit 3",2018-02-16,2018-09-18,2,0,outside_pjm,False,Indian Point 3,,,absent_from_2025_operable_table
+05000287,"Oconee Nuclear Station, Unit 3",2020-04-10,2020-04-10,1,0,outside_pjm,False,Oconee 3,Oconee,3,matched_2025_operable_table
+05000293,Pilgrim Nuclear Power Station,2018-01-04,2019-05-17,3,0,outside_pjm,False,Pilgrim 1,,,absent_from_2025_operable_table
+05000296,"Browns Ferry Nuclear Plant, Unit 3",2018-01-10,2019-03-09,2,0,outside_pjm,False,Browns Ferry 3,Browns Ferry,3,matched_2025_operable_table
+05000298,Cooper Nuclear Station ,2020-11-01,2022-12-16,3,0,outside_pjm,False,Cooper,Cooper Nuclear Station,1,matched_2025_operable_table
+05000306,"Prairie Island Nuclear Generating Plant, Unit 2",2023-05-27,2023-05-27,1,0,outside_pjm,False,Prairie Island 2,Prairie Island,2,matched_2025_operable_table
+05000311,"Salem Nuclear Generating Station, Unit 2",2018-05-07,2022-12-24,5,4,pjm,True,Salem 2,PSEG Salem Generating Station,2,matched_2025_operable_table
+05000313,"Arkansas Nuclear One, Unit 1",2018-05-16,2023-02-14,6,0,outside_pjm,False,Arkansas Nuclear 1,Arkansas Nuclear One,1,matched_2025_operable_table
+05000315,"Donald C. Cook Nuclear Plant, Unit 1",2022-05-24,2022-08-28,2,1,pjm,True,D.C. Cook 1,Donald C Cook,1,matched_2025_operable_table
+05000316,"Donald C. Cook Nuclear Plant, Unit 2",2018-05-07,2022-11-10,6,3,pjm,True,D.C. Cook 2,Donald C Cook,2,matched_2025_operable_table
+05000318,"Calvert Cliffs Nuclear Power Plant, Unit 2",2021-03-21,2023-11-16,5,4,pjm,True,Calvert Cliffs 2,Calvert Cliffs Nuclear Power Plant,2,matched_2025_operable_table
+05000321,"Edwin I. Hatch Nuclear Plant, Unit 1",2021-08-03,2021-12-29,2,0,outside_pjm,False,Hatch 1,Edwin I Hatch,1,matched_2025_operable_table
+05000323,"Diablo Canyon Nuclear Power Plant, Unit 2",2018-12-01,2021-10-15,3,0,outside_pjm,False,Diablo Canyon 2,Diablo Canyon,2,matched_2025_operable_table
+05000324,"Brunswick Steam Electric Plant, Unit 2",2019-03-30,2019-03-30,1,0,outside_pjm,False,Brunswick 2,Brunswick Nuclear,2,matched_2025_operable_table
+05000325,"Brunswick Steam Electric Plant, Unit 1",2018-04-07,2023-04-20,6,0,outside_pjm,False,Brunswick 1,Brunswick Nuclear,1,matched_2025_operable_table
+05000327,"Sequoyah Nuclear Plant, Unit 1",2019-04-14,2021-05-24,4,0,outside_pjm,False,Sequoyah 1,Sequoyah,1,matched_2025_operable_table
+05000328,"Sequoyah Nuclear Plant, Unit 2",2019-12-12,2019-12-12,1,0,outside_pjm,False,Sequoyah 2,Sequoyah,2,matched_2025_operable_table
+05000331,Duane Arnold Energy Center,2018-10-19,2020-08-10,3,0,outside_pjm,False,Duane Arnold,,,absent_from_2025_operable_table
+05000333,James A. FitzPatrick Nuclear Power Plant,2020-01-31,2022-09-26,2,0,outside_pjm,False,FitzPatrick,James A Fitzpatrick,1,matched_2025_operable_table
+05000334,"Beaver Valley Power Station, Unit 1",2019-11-04,2022-06-15,2,1,pjm,True,Beaver Valley 1,Beaver Valley,1,matched_2025_operable_table
+05000335,"St. Lucie Plant, Unit 1",2018-10-29,2022-09-02,5,0,outside_pjm,False,Saint Lucie 1,St Lucie,1,matched_2025_operable_table
+05000336,"Millstone Power Station, Unit 2",2019-12-27,2019-12-27,1,0,outside_pjm,False,Millstone 2,Millstone,2,matched_2025_operable_table
+05000338,"North Anna Power Station, Unit 1",2021-05-06,2022-04-14,2,1,pjm,True,North Anna 1,North Anna,1,matched_2025_operable_table
+05000339,"North Anna Power Station, Unit 2",2019-03-02,2022-08-27,2,0,pjm,False,North Anna 2,North Anna,2,matched_2025_operable_table
+05000341,"Fermi, Unit 2",2018-04-14,2022-06-24,3,0,outside_pjm,False,Fermi 2,Fermi,2,matched_2025_operable_table
+05000346,"Davis-Besse Nuclear Power Station, Unit 1",2019-09-07,2021-07-08,3,2,pjm,True,Davis-Besse,Davis Besse,1,matched_2025_operable_table
+05000348,"Joseph M. Farley Nuclear Plant, Unit 1",2021-04-22,2023-02-01,3,0,outside_pjm,False,Farley 1,Joseph M Farley,1,matched_2025_operable_table
+05000352,"Limerick Generating Station, Unit 1",2020-11-13,2020-11-13,1,1,pjm,True,Limerick 1,Limerick,1,matched_2025_operable_table
+05000353,"Limerick Generating Station, Unit 2",2019-06-04,2019-06-04,1,0,pjm,False,Limerick 2,Limerick,2,matched_2025_operable_table
+05000354,"Hope Creek Generating Station, Unit 1",2019-08-03,2023-12-14,2,0,pjm,False,Hope Creek 1,PSEG Hope Creek Generating Station,1,matched_2025_operable_table
+05000364,"Joseph M. Farley Nuclear Plant, Unit 2",2019-09-21,2023-11-14,2,0,outside_pjm,False,Farley 2,Joseph M Farley,2,matched_2025_operable_table
+05000366,"Edwin I. Hatch Nuclear Plant, Unit 2",2019-03-24,2023-11-01,3,0,outside_pjm,False,Hatch 2,Edwin I Hatch,2,matched_2025_operable_table
+05000368,"Arkansas Nuclear One, Unit 2",2019-05-26,2020-12-10,2,0,outside_pjm,False,Arkansas Nuclear 2,Arkansas Nuclear One,2,matched_2025_operable_table
+05000369,"McGuire Nuclear Station, Unit 1",2018-02-16,2019-05-03,2,0,outside_pjm,False,McGuire 1,McGuire,1,matched_2025_operable_table
+05000370,"McGuire Nuclear Station, Unit 2",2022-02-18,2022-02-18,1,0,outside_pjm,False,McGuire 2,McGuire,2,matched_2025_operable_table
+05000374,"LaSalle County Station, Unit  2",2018-08-31,2022-09-26,2,1,pjm,True,LaSalle 2,LaSalle Generating Station,2,matched_2025_operable_table
+05000382,"Waterford Steam Electric Station, Unit 3",2019-05-16,2022-06-24,3,0,outside_pjm,False,Waterford 3,Waterford 3,3,matched_2025_operable_table
+05000387,"Susquehanna Steam Electric Station, Unit 1",2020-05-03,2023-11-10,5,3,pjm,True,Susquehanna 1,TalenEnergy Susquehanna,1,matched_2025_operable_table
+05000388,"Susquehanna Steam Electric Station, Unit 2",2020-02-14,2021-10-11,2,1,pjm,True,Susquehanna 2,TalenEnergy Susquehanna,2,matched_2025_operable_table
+05000389,"St. Lucie Plant, Unit 2",2018-10-12,2021-01-20,2,0,outside_pjm,False,Saint Lucie 2,St Lucie,2,matched_2025_operable_table
+05000390,"Watts Bar Nuclear Plant, Unit 1",2018-10-27,2020-02-19,3,0,outside_pjm,False,Watts Bar 1,Watts Bar Nuclear Plant,1,matched_2025_operable_table
+05000391,"Watts Bar Nuclear Plant, Unit 2",2018-04-12,2023-08-04,7,0,outside_pjm,False,Watts Bar 2,Watts Bar Nuclear Plant,2,matched_2025_operable_table
+05000395,"Virgil C. Summer Nuclear Station, Unit 1",2021-11-15,2023-04-05,2,0,outside_pjm,False,Summer,V C Summer,1,matched_2025_operable_table
+05000397,Columbia Generating Station,2018-05-18,2018-05-18,1,0,outside_pjm,False,Columbia Generating Station,Columbia Generating Station,2,matched_2025_operable_table
+05000400,"Shearon Harris Nuclear Power Plant, Unit 1",2020-03-23,2022-10-30,6,0,outside_pjm,False,Harris 1,Harris,1,matched_2025_operable_table
+05000410,"Nine Mile Point Nuclear Station, Unit 2",2018-08-27,2023-09-02,4,0,outside_pjm,False,Nine Mile Point 2,Nine Mile Point Nuclear Station,2,matched_2025_operable_table
+05000412,"Beaver Valley Power Station, Unit 2",2021-10-05,2021-11-17,3,2,pjm,True,Beaver Valley 2,Beaver Valley,2,matched_2025_operable_table
+05000413,"Catawba Nuclear Station, Unit 1",2020-02-12,2020-09-08,2,0,outside_pjm,False,Catawba 1,Catawba,1,matched_2025_operable_table
+05000414,"Catawba Nuclear Station, Unit 2",2022-04-23,2022-10-24,2,0,outside_pjm,False,Catawba 2,Catawba,2,matched_2025_operable_table
+05000416,"Grand Gulf Nuclear Station, Unit 1",2018-01-30,2023-12-16,13,0,outside_pjm,False,Grand Gulf 1,Grand Gulf,1,matched_2025_operable_table
+05000423,"Millstone Power Station, Unit 3",2020-04-01,2023-05-30,3,0,outside_pjm,False,Millstone 3,Millstone,3,matched_2025_operable_table
+05000424,"Vogtle Electric Generating Plant, Unit 1",2018-07-03,2023-08-22,4,0,outside_pjm,False,Vogtle 1,Vogtle,1,matched_2025_operable_table
+05000425,"Vogtle Electric Generating Plant, Unit 2",2019-03-30,2020-11-12,3,0,outside_pjm,False,Vogtle 2,Vogtle,2,matched_2025_operable_table
+05000440,"Perry Nuclear Power Plant, Unit 1",2019-02-25,2023-08-10,4,3,pjm,True,Perry 1,Perry,1,matched_2025_operable_table
+05000443,"Seabrook Station, Unit 1",2020-05-29,2023-07-30,3,0,outside_pjm,False,Seabrook 1,Seabrook,1,matched_2025_operable_table
+05000445,"Comanche Peak Nuclear Power Plant, Unit 1",2022-09-05,2023-06-16,2,0,outside_pjm,False,Comanche Peak 1,Comanche Peak,1,matched_2025_operable_table
+05000446,"Comanche Peak Nuclear Power Plant, Unit 2",2018-08-13,2021-06-07,4,0,outside_pjm,False,Comanche Peak 2,Comanche Peak,2,matched_2025_operable_table
+05000456,"Braidwood Station, Unit 1",2018-04-30,2021-06-21,4,3,pjm,True,Braidwood 1,Braidwood Generation Station,1,matched_2025_operable_table
+05000458,"River Bend Station, Unit 1",2018-02-01,2023-12-13,8,0,outside_pjm,False,River Bend Station 1,River Bend,1,matched_2025_operable_table
+05000461,"Clinton Power Station, Unit 1",2018-10-28,2023-01-31,3,0,outside_pjm,False,Clinton,Clinton Power Station,1,matched_2025_operable_table
+05000482,"Wolf Creek Generating Station, Unit 1",2021-05-12,2022-07-18,3,0,outside_pjm,False,Wolf Creek 1,Wolf Creek Generating Station,1,matched_2025_operable_table
+05000483,Callaway Plant,2019-05-17,2022-01-07,5,0,outside_pjm,False,Callaway,Callaway,1,matched_2025_operable_table
+05000498,"South Texas Project, Unit 1",2021-02-15,2021-02-15,1,0,outside_pjm,False,South Texas 1,South Texas Project,1,matched_2025_operable_table
+05000528,"Palo Verde Nuclear Generating Station, Unit 1",2018-02-15,2023-04-08,2,0,outside_pjm,False,Palo Verde 1,Palo Verde,1,matched_2025_operable_table
+05000529,"Palo Verde Nuclear Generating Station, Unit 2",2018-05-23,2023-06-02,6,0,outside_pjm,False,Palo Verde 2,Palo Verde,2,matched_2025_operable_table
+05000530,"Palo Verde Nuclear Generating Station, Unit 3",2018-06-27,2021-12-06,2,0,outside_pjm,False,Palo Verde 3,Palo Verde,3,matched_2025_operable_table
+05200025,"Vogtle Electric Generating Plant, Unit 3",2023-03-15,2023-07-21,5,0,outside_pjm,False,Vogtle 3,Vogtle,3,matched_2025_operable_table

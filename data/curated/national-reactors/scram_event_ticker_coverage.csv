@@ -1,0 +1,261 @@
+event_id,event_date,docket,reactor,scope,existing_pjm_eligible,owner_share_total_pct,supported_tickers,provisional_tickers,no_listed_owner_count,unresolved_owner_count
+2018:1,2018-01-04,05000293,Pilgrim Nuclear Power Station,outside_pjm,False,100.0,ETR,,0,0
+2018:2,2018-01-10,05000296,"Browns Ferry Nuclear Plant, Unit 3",outside_pjm,False,100.0,,,1,0
+2018:3,2018-01-30,05000416,"Grand Gulf Nuclear Station, Unit 1",outside_pjm,False,100.0,ETR,,1,0
+2018:4,2018-02-01,05000458,"River Bend Station, Unit 1",outside_pjm,False,100.0,,ETR,0,0
+2018:5,2018-02-15,05000528,"Palo Verde Nuclear Generating Station, Unit 1",outside_pjm,False,100.0,EE,EIX;PNM;PNW,3,0
+2018:6,2018-02-16,05000286,"Indian Point Nuclear Generating, Unit 3",outside_pjm,False,100.0,ETR,,0,0
+2018:7,2018-02-16,05000369,"McGuire Nuclear Station, Unit 1",outside_pjm,False,100.0,,DUK,0,0
+2018:8,2018-03-18,05000259,"Browns Ferry Nuclear Plant, Unit 1",outside_pjm,False,100.0,,,1,0
+2018:9,2018-04-07,05000325,"Brunswick Steam Electric Plant, Unit 1",outside_pjm,False,100.0,,DUK,0,0
+2018:10,2018-04-12,05000391,"Watts Bar Nuclear Plant, Unit 2",outside_pjm,False,100.0,,,1,0
+2018:11,2018-04-13,05000269,"Oconee Nuclear Station, Unit 1",outside_pjm,False,100.0,,DUK,0,0
+2018:12,2018-04-14,05000341,"Fermi, Unit 2",outside_pjm,False,100.0,,DTE,0,0
+2018:13,2018-04-19,05000247,"Indian Point Nuclear Generating, Unit 2",outside_pjm,False,100.0,ETR,,0,0
+2018:14,2018-04-30,05000456,"Braidwood Station, Unit 1",pjm,False,100.0,EXC,,0,0
+2018:15,2018-05-07,05000311,"Salem Nuclear Generating Station, Unit 2",pjm,True,100.0,EXC;PEG,,0,0
+2018:16,2018-05-07,05000316,"Donald C. Cook Nuclear Plant, Unit 2",pjm,False,100.0,,AEP,0,0
+2018:17,2018-05-16,05000313,"Arkansas Nuclear One, Unit 1",outside_pjm,False,100.0,,ETR,0,0
+2018:18,2018-05-18,05000397,Columbia Generating Station,outside_pjm,False,100.0,,,1,0
+2018:19,2018-05-23,05000529,"Palo Verde Nuclear Generating Station, Unit 2",outside_pjm,False,100.0,EE,EIX;PNM;PNW,3,0
+2018:20,2018-06-04,05000456,"Braidwood Station, Unit 1",pjm,True,100.0,EXC,,0,0
+2018:21,2018-06-16,05000313,"Arkansas Nuclear One, Unit 1",outside_pjm,False,100.0,,ETR,0,0
+2018:22,2018-06-22,05000391,"Watts Bar Nuclear Plant, Unit 2",outside_pjm,False,100.0,,,1,0
+2018:23,2018-06-27,05000530,"Palo Verde Nuclear Generating Station, Unit 3",outside_pjm,False,100.0,EE,EIX;PNM;PNW,3,0
+2018:24,2018-07-03,05000424,"Vogtle Electric Generating Plant, Unit 1",outside_pjm,False,100.0,,SO,3,0
+2018:25,2018-08-13,05000446,"Comanche Peak Nuclear Power Plant, Unit 2",outside_pjm,False,100.0,VST,,0,0
+2018:26,2018-08-22,05000391,"Watts Bar Nuclear Plant, Unit 2",outside_pjm,False,100.0,,,1,0
+2018:27,2018-08-27,05000410,"Nine Mile Point Nuclear Station, Unit 2",outside_pjm,False,100.0,EDF;EXC,,1,0
+2018:28,2018-08-31,05000374,"LaSalle County Station, Unit  2",pjm,False,100.0,EXC,,0,0
+2018:29,2018-09-14,05000311,"Salem Nuclear Generating Station, Unit 2",pjm,True,100.0,EXC;PEG,,0,0
+2018:30,2018-09-14,05000416,"Grand Gulf Nuclear Station, Unit 1",outside_pjm,False,100.0,ETR,,1,0
+2018:31,2018-09-18,05000286,"Indian Point Nuclear Generating, Unit 3",outside_pjm,False,100.0,ETR,,0,0
+2018:32,2018-09-26,05000254,"Quad Cities Nuclear Power Station, Unit 1",pjm,True,100.0,BRK.B;EXC,,0,0
+2018:33,2018-09-30,05000278,"Peach Bottom Atomic Power Station, Unit 3",pjm,True,100.0,EXC;PEG,,0,0
+2018:34,2018-10-04,05000424,"Vogtle Electric Generating Plant, Unit 1",outside_pjm,False,100.0,,SO,3,0
+2018:35,2018-10-05,05000293,Pilgrim Nuclear Power Station,outside_pjm,False,100.0,ETR,,0,0
+2018:36,2018-10-12,05000389,"St. Lucie Plant, Unit 2",outside_pjm,False,100.0,,NEE,2,0
+2018:37,2018-10-19,05000331,Duane Arnold Energy Center,outside_pjm,False,100.0,NEE,,2,0
+2018:38,2018-10-19,05000269,"Oconee Nuclear Station, Unit 1",outside_pjm,False,100.0,,DUK,0,0
+2018:39,2018-10-27,05000390,"Watts Bar Nuclear Plant, Unit 1",outside_pjm,False,100.0,,,1,0
+2018:40,2018-10-28,05000461,"Clinton Power Station, Unit 1",outside_pjm,False,100.0,EXC,,0,0
+2018:41,2018-10-29,05000335,"St. Lucie Plant, Unit 1",outside_pjm,False,100.0,,NEE,0,0
+2018:42,2018-11-10,05000458,"River Bend Station, Unit 1",outside_pjm,False,100.0,,ETR,0,0
+2018:43,2018-12-01,05000323,"Diablo Canyon Nuclear Power Plant, Unit 2",outside_pjm,False,100.0,,PCG,0,0
+2018:44,2018-12-05,05000266,"Point Beach Nuclear Plant, Unit 1",outside_pjm,False,100.0,NEE,,0,0
+2018:45,2018-12-12,05000416,"Grand Gulf Nuclear Station, Unit 1",outside_pjm,False,100.0,ETR,,1,0
+2018:46,2018-12-18,05000313,"Arkansas Nuclear One, Unit 1",outside_pjm,False,100.0,,ETR,0,0
+2019:1,2019-01-03,05000255,Palisades Nuclear Plant,outside_pjm,False,100.0,ETR,,0,0
+2019:2,2019-01-09,05000255,Palisades Nuclear Plant,outside_pjm,False,100.0,ETR,,0,0
+2019:3,2019-01-31,05000311,"Salem Nuclear Generating Station, Unit 2",pjm,True,100.0,EXC;PEG,,0,0
+2019:4,2019-02-23,05000416,"Grand Gulf Nuclear Station, Unit 1",outside_pjm,False,100.0,ETR,,1,0
+2019:5,2019-02-25,05000440,"Perry Nuclear Power Plant, Unit 1",pjm,False,100.0,,,1,0
+2019:6,2019-03-02,05000446,"Comanche Peak Nuclear Power Plant, Unit 2",outside_pjm,False,100.0,VST,,0,0
+2019:7,2019-03-02,05000339,"North Anna Power Station, Unit 2",pjm,False,100.0,,D,1,0
+2019:8,2019-03-09,05000296,"Browns Ferry Nuclear Plant, Unit 3",outside_pjm,False,100.0,,,1,0
+2019:9,2019-03-15,05000247,"Indian Point Nuclear Generating, Unit 2",outside_pjm,False,100.0,ETR,,0,0
+2019:10,2019-03-24,05000366,"Edwin I. Hatch Nuclear Plant, Unit 2",outside_pjm,False,100.0,,SO,3,0
+2019:11,2019-03-24,05000247,"Indian Point Nuclear Generating, Unit 2",outside_pjm,False,100.0,ETR,,0,0
+2019:12,2019-03-28,05000325,"Brunswick Steam Electric Plant, Unit 1",outside_pjm,False,100.0,,DUK,0,0
+2019:13,2019-03-30,05000324,"Brunswick Steam Electric Plant, Unit 2",outside_pjm,False,100.0,,DUK,1,0
+2019:14,2019-03-30,05000425,"Vogtle Electric Generating Plant, Unit 2",outside_pjm,False,100.0,,SO,3,0
+2019:15,2019-04-14,05000220,"Nine Mile Point Nuclear Station, Unit 1",outside_pjm,False,100.0,EDF;EXC,,0,0
+2019:16,2019-04-14,05000327,"Sequoyah Nuclear Plant, Unit 1",outside_pjm,False,100.0,,,1,0
+2019:17,2019-04-20,05000331,Duane Arnold Energy Center,outside_pjm,False,100.0,NEE,,2,0
+2019:18,2019-04-21,05000325,"Brunswick Steam Electric Plant, Unit 1",outside_pjm,False,100.0,,DUK,0,0
+2019:19,2019-04-25,05000335,"St. Lucie Plant, Unit 1",outside_pjm,False,100.0,,NEE,0,0
+2019:20,2019-04-29,05000220,"Nine Mile Point Nuclear Station, Unit 1",outside_pjm,False,100.0,EDF;EXC,,0,0
+2019:21,2019-05-03,05000369,"McGuire Nuclear Station, Unit 1",outside_pjm,False,100.0,,DUK,0,0
+2019:22,2019-05-09,05000237,"Dresden Nuclear Power Station, Unit 2",pjm,True,100.0,EXC,,0,0
+2019:23,2019-05-12,05000416,"Grand Gulf Nuclear Station, Unit 1",outside_pjm,False,100.0,ETR,,1,0
+2019:24,2019-05-16,05000382,"Waterford Steam Electric Station, Unit 3",outside_pjm,False,100.0,,ETR,0,0
+2019:25,2019-05-17,05000293,Pilgrim Nuclear Power Station,outside_pjm,False,100.0,ETR,,0,0
+2019:27,2019-05-17,05000483,Callaway Plant,outside_pjm,False,100.0,,AEE,0,0
+2019:26,2019-05-18,05000250,"Turkey Point Nuclear Generating Station, Unit 3",outside_pjm,False,100.0,,NEE,0,0
+2019:28,2019-05-22,05000391,"Watts Bar Nuclear Plant, Unit 2",outside_pjm,False,100.0,,,1,0
+2019:29,2019-05-26,05000368,"Arkansas Nuclear One, Unit 2",outside_pjm,False,100.0,,ETR,0,0
+2019:30,2019-05-31,05000458,"River Bend Station, Unit 1",outside_pjm,False,100.0,,ETR,0,0
+2019:31,2019-06-04,05000353,"Limerick Generating Station, Unit 2",pjm,False,100.0,EXC,,0,0
+2019:32,2019-07-19,05000425,"Vogtle Electric Generating Plant, Unit 2",outside_pjm,False,100.0,,SO,3,0
+2019:33,2019-07-21,05000316,"Donald C. Cook Nuclear Plant, Unit 2",pjm,False,100.0,,AEP,0,0
+2019:34,2019-07-27,05000440,"Perry Nuclear Power Plant, Unit 1",pjm,True,100.0,,,1,0
+2019:35,2019-08-03,05000461,"Clinton Power Station, Unit 1",outside_pjm,False,100.0,EXC,,0,0
+2019:36,2019-08-03,05000354,"Hope Creek Generating Station, Unit 1",pjm,False,100.0,PEG,,0,0
+2019:37,2019-08-11,05000311,"Salem Nuclear Generating Station, Unit 2",pjm,False,100.0,EXC;PEG,,0,0
+2019:38,2019-08-11,05000261,"H. B. Robinson Steam Electric Plant, Unit 2",outside_pjm,False,100.0,,DUK,0,0
+2019:39,2019-08-16,05000529,"Palo Verde Nuclear Generating Station, Unit 2",outside_pjm,False,100.0,EE,EIX;PNM;PNW,3,0
+2019:40,2019-08-25,05000254,"Quad Cities Nuclear Power Station, Unit 1",pjm,True,100.0,BRK.B;EXC,,0,0
+2019:41,2019-08-27,05000327,"Sequoyah Nuclear Plant, Unit 1",outside_pjm,False,100.0,,,1,0
+2019:42,2019-08-31,05000390,"Watts Bar Nuclear Plant, Unit 1",outside_pjm,False,100.0,,,1,0
+2019:43,2019-09-07,05000335,"St. Lucie Plant, Unit 1",outside_pjm,False,100.0,,NEE,0,0
+2019:44,2019-09-07,05000346,"Davis-Besse Nuclear Power Station, Unit 1",pjm,True,100.0,,,1,0
+2019:45,2019-09-21,05000364,"Joseph M. Farley Nuclear Plant, Unit 2",outside_pjm,False,100.0,,SO,0,0
+2019:46,2019-09-23,05000456,"Braidwood Station, Unit 1",pjm,True,100.0,EXC,,0,0
+2019:47,2019-10-01,05000260,"Browns Ferry Nuclear Plant, Unit 2",outside_pjm,False,100.0,,,1,0
+2019:48,2019-11-04,05000334,"Beaver Valley Power Station, Unit 1",pjm,False,100.0,,,1,0
+2019:49,2019-12-12,05000328,"Sequoyah Nuclear Plant, Unit 2",outside_pjm,False,100.0,,,1,0
+2019:50,2019-12-27,05000336,"Millstone Power Station, Unit 2",outside_pjm,False,100.0,,D,0,0
+2020:1,2020-01-01,05000446,"Comanche Peak Nuclear Power Plant, Unit 2",outside_pjm,False,100.0,VST,,0,0
+2020:2,2020-01-31,05000333,James A. FitzPatrick Nuclear Power Plant,outside_pjm,False,100.0,EXC,,0,0
+2020:3,2020-02-12,05000413,"Catawba Nuclear Station, Unit 1",outside_pjm,False,100.0,,DUK,3,0
+2020:4,2020-02-14,05000388,"Susquehanna Steam Electric Station, Unit 2",pjm,False,100.0,,,2,0
+2020:5,2020-02-19,05000390,"Watts Bar Nuclear Plant, Unit 1",outside_pjm,False,100.0,,,1,0
+2020:6,2020-03-03,05000529,"Palo Verde Nuclear Generating Station, Unit 2",outside_pjm,False,100.0,EE,EIX;PNM;PNW,3,0
+2020:7,2020-03-04,05000410,"Nine Mile Point Nuclear Station, Unit 2",outside_pjm,False,100.0,EDF;EXC,,1,0
+2020:8,2020-03-22,05000325,"Brunswick Steam Electric Plant, Unit 1",outside_pjm,False,100.0,,DUK,0,0
+2020:9,2020-03-23,05000400,"Shearon Harris Nuclear Power Plant, Unit 1",outside_pjm,False,100.0,,DUK,0,0
+2020:10,2020-03-25,05000272,"Salem Nuclear Generating Station, Unit 1",pjm,False,100.0,EXC;PEG,,0,0
+2020:11,2020-03-25,05000346,"Davis-Besse Nuclear Power Station, Unit 1",pjm,False,100.0,,,1,0
+2020:12,2020-04-01,05000423,"Millstone Power Station, Unit 3",outside_pjm,False,100.0,,D;ENB,1,1
+2020:13,2020-04-04,05000483,Callaway Plant,outside_pjm,False,100.0,,AEE,0,0
+2020:14,2020-04-10,05000287,"Oconee Nuclear Station, Unit 3",outside_pjm,False,100.0,,DUK,0,0
+2020:15,2020-04-13,05000423,"Millstone Power Station, Unit 3",outside_pjm,False,100.0,,D;ENB,1,1
+2020:16,2020-05-03,05000387,"Susquehanna Steam Electric Station, Unit 1",pjm,False,100.0,,,2,0
+2020:17,2020-05-13,05000327,"Sequoyah Nuclear Plant, Unit 1",outside_pjm,False,100.0,,,1,0
+2020:18,2020-05-25,05000416,"Grand Gulf Nuclear Station, Unit 1",outside_pjm,False,100.0,ETR,,1,0
+2020:19,2020-05-29,05000443,"Seabrook Station, Unit 1",outside_pjm,False,100.0,NEE,,3,0
+2020:20,2020-06-06,05000443,"Seabrook Station, Unit 1",outside_pjm,False,100.0,NEE,,3,0
+2020:21,2020-07-05,05000251,"Turkey Point Nuclear Generating Station, Unit 4",outside_pjm,False,100.0,,NEE,0,0
+2020:22,2020-07-17,05000323,"Diablo Canyon Nuclear Power Plant, Unit 2",outside_pjm,False,100.0,,PCG,0,0
+2020:23,2020-07-20,05000260,"Browns Ferry Nuclear Plant, Unit 2",outside_pjm,False,100.0,,,1,0
+2020:24,2020-07-21,05000259,"Browns Ferry Nuclear Plant, Unit 1",outside_pjm,False,100.0,,,1,0
+2020:25,2020-08-03,05000325,"Brunswick Steam Electric Plant, Unit 1",outside_pjm,False,100.0,,DUK,0,0
+2020:26,2020-08-08,05000416,"Grand Gulf Nuclear Station, Unit 1",outside_pjm,False,100.0,ETR,,1,0
+2020:27,2020-08-10,05000331,Duane Arnold Energy Center,outside_pjm,False,100.0,NEE,,2,0
+2020:28,2020-08-13,05000400,"Shearon Harris Nuclear Power Plant, Unit 1",outside_pjm,False,100.0,,DUK,0,0
+2020:29,2020-08-17,05000250,"Turkey Point Nuclear Generating Station, Unit 3",outside_pjm,False,100.0,,NEE,0,0
+2020:30,2020-08-19,05000250,"Turkey Point Nuclear Generating Station, Unit 3",outside_pjm,False,100.0,,NEE,0,0
+2020:31,2020-08-20,05000250,"Turkey Point Nuclear Generating Station, Unit 3",outside_pjm,False,100.0,,NEE,0,0
+2020:32,2020-08-21,05000458,"River Bend Station, Unit 1",outside_pjm,False,100.0,,ETR,0,0
+2020:33,2020-08-24,05000416,"Grand Gulf Nuclear Station, Unit 1",outside_pjm,False,100.0,ETR,,1,0
+2020:34,2020-08-26,05000282,"Prairie Island Nuclear Generating Plant, Unit 1",outside_pjm,False,100.0,,XEL,0,0
+2020:35,2020-09-04,05000316,"Donald C. Cook Nuclear Plant, Unit 2",pjm,True,100.0,,AEP,0,0
+2020:36,2020-09-08,05000413,"Catawba Nuclear Station, Unit 1",outside_pjm,False,100.0,,DUK,3,0
+2020:37,2020-09-27,05000483,Callaway Plant,outside_pjm,False,100.0,,AEE,0,0
+2020:38,2020-10-12,05000316,"Donald C. Cook Nuclear Plant, Unit 2",pjm,True,100.0,,AEP,0,0
+2020:39,2020-11-01,05000298,Cooper Nuclear Station ,outside_pjm,False,100.0,,,1,0
+2020:40,2020-11-02,05000382,"Waterford Steam Electric Station, Unit 3",outside_pjm,False,100.0,,ETR,0,0
+2020:41,2020-11-06,05000416,"Grand Gulf Nuclear Station, Unit 1",outside_pjm,False,100.0,ETR,,1,0
+2020:42,2020-11-12,05000425,"Vogtle Electric Generating Plant, Unit 2",outside_pjm,False,100.0,,SO,3,0
+2020:43,2020-11-13,05000352,"Limerick Generating Station, Unit 1",pjm,True,100.0,EXC,,0,0
+2020:44,2020-12-10,05000368,"Arkansas Nuclear One, Unit 2",outside_pjm,False,100.0,,ETR,0,0
+2020:45,2020-12-11,05000416,"Grand Gulf Nuclear Station, Unit 1",outside_pjm,False,100.0,ETR,,1,0
+2020:46,2020-12-16,05000400,"Shearon Harris Nuclear Power Plant, Unit 1",outside_pjm,False,100.0,,DUK,0,0
+2020:47,2020-12-24,05000483,Callaway Plant,outside_pjm,False,100.0,,AEE,0,0
+2021:1,2021-01-20,05000389,"St. Lucie Plant, Unit 2",outside_pjm,False,100.0,,NEE,2,0
+2021:2,2021-02-15,05000498,"South Texas Project, Unit 1",outside_pjm,False,100.0,NRG,,2,0
+2021:3,2021-02-26,05000529,"Palo Verde Nuclear Generating Station, Unit 2",outside_pjm,False,100.0,,EIX;PNM;PNW,4,0
+2021:4,2021-03-01,05000250,"Turkey Point Nuclear Generating Station, Unit 3",outside_pjm,False,100.0,,NEE,0,0
+2021:5,2021-03-14,05000313,"Arkansas Nuclear One, Unit 1",outside_pjm,False,100.0,,ETR,0,0
+2021:6,2021-03-17,05000391,"Watts Bar Nuclear Plant, Unit 2",outside_pjm,False,100.0,,,1,0
+2021:7,2021-03-21,05000318,"Calvert Cliffs Nuclear Power Plant, Unit 2",pjm,False,100.0,EDF;EXC,,0,0
+2021:8,2021-03-25,05000458,"River Bend Station, Unit 1",outside_pjm,False,100.0,,ETR,0,0
+2021:9,2021-04-02,05000458,"River Bend Station, Unit 1",outside_pjm,False,100.0,,ETR,0,0
+2021:10,2021-04-22,05000348,"Joseph M. Farley Nuclear Plant, Unit 1",outside_pjm,False,100.0,,SO,0,0
+2021:11,2021-05-06,05000338,"North Anna Power Station, Unit 1",pjm,False,100.0,,D,1,0
+2021:12,2021-05-12,05000482,"Wolf Creek Generating Station, Unit 1",outside_pjm,False,100.0,EVRG,,1,0
+2021:13,2021-05-19,05000529,"Palo Verde Nuclear Generating Station, Unit 2",outside_pjm,False,100.0,,EIX;PNM;PNW,4,0
+2021:14,2021-05-24,05000327,"Sequoyah Nuclear Plant, Unit 1",outside_pjm,False,100.0,,,1,0
+2021:15,2021-06-07,05000446,"Comanche Peak Nuclear Power Plant, Unit 2",outside_pjm,False,100.0,VST,,0,0
+2021:16,2021-06-21,05000456,"Braidwood Station, Unit 1",pjm,True,100.0,EXC,,0,0
+2021:17,2021-06-22,05000316,"Donald C. Cook Nuclear Plant, Unit 2",pjm,True,100.0,,AEP,0,0
+2021:18,2021-07-08,05000346,"Davis-Besse Nuclear Power Station, Unit 1",pjm,True,100.0,,,1,0
+2021:19,2021-07-21,05000387,"Susquehanna Steam Electric Station, Unit 1",pjm,True,100.0,,,2,0
+2021:20,2021-07-31,05000266,"Point Beach Nuclear Plant, Unit 1",outside_pjm,False,100.0,NEE,,0,0
+2021:21,2021-08-03,05000321,"Edwin I. Hatch Nuclear Plant, Unit 1",outside_pjm,False,100.0,,SO,3,0
+2021:22,2021-08-18,05000482,"Wolf Creek Generating Station, Unit 1",outside_pjm,False,100.0,EVRG,,1,0
+2021:23,2021-10-05,05000412,"Beaver Valley Power Station, Unit 2",pjm,True,100.0,,,1,0
+2021:24,2021-10-11,05000388,"Susquehanna Steam Electric Station, Unit 2",pjm,True,100.0,,,2,0
+2021:25,2021-10-15,05000323,"Diablo Canyon Nuclear Power Plant, Unit 2",outside_pjm,False,100.0,,PCG,0,0
+2021:26,2021-10-16,05000249,"Dresden Nuclear Power Station, Unit 3",pjm,True,100.0,EXC,,0,0
+2021:27,2021-11-12,05000412,"Beaver Valley Power Station, Unit 2",pjm,False,100.0,,,1,0
+2021:28,2021-11-14,05000277,"Peach Bottom Atomic Power Station, Unit 2",pjm,True,100.0,EXC;PEG,,0,0
+2021:29,2021-11-15,05000395,"Virgil C. Summer Nuclear Station, Unit 1",outside_pjm,False,100.0,D,,1,0
+2021:30,2021-11-17,05000412,"Beaver Valley Power Station, Unit 2",pjm,True,100.0,,,1,0
+2021:31,2021-11-21,05000318,"Calvert Cliffs Nuclear Power Plant, Unit 2",pjm,True,100.0,EXC,,0,0
+2021:32,2021-11-29,05000313,"Arkansas Nuclear One, Unit 1",outside_pjm,False,100.0,,ETR,0,0
+2021:33,2021-11-30,05000387,"Susquehanna Steam Electric Station, Unit 1",pjm,False,100.0,,,2,0
+2021:34,2021-12-06,05000530,"Palo Verde Nuclear Generating Station, Unit 3",outside_pjm,False,100.0,,EIX;PNM;PNW,4,0
+2021:35,2021-12-10,05000270,"Oconee Nuclear Station, Unit 2",outside_pjm,False,100.0,,DUK,0,0
+2021:36,2021-12-10,05000335,"St. Lucie Plant, Unit 1",outside_pjm,False,100.0,,NEE,0,0
+2021:37,2021-12-29,05000321,"Edwin I. Hatch Nuclear Plant, Unit 1",outside_pjm,False,100.0,,SO,3,0
+2022:1,2022-01-03,05000318,"Calvert Cliffs Nuclear Power Plant, Unit 2",pjm,True,100.0,EXC,,0,0
+2022:2,2022-01-07,05000483,Callaway Plant,outside_pjm,False,100.0,,AEE,0,0
+2022:3,2022-02-04,05000341,"Fermi, Unit 2",outside_pjm,False,100.0,,DTE,0,0
+2022:4,2022-02-05,05000270,"Oconee Nuclear Station, Unit 2",outside_pjm,False,100.0,,DUK,0,0
+2022:5,2022-02-18,05000370,"McGuire Nuclear Station, Unit 2",outside_pjm,False,100.0,,DUK,0,0
+2022:6,2022-02-21,05000270,"Oconee Nuclear Station, Unit 2",outside_pjm,False,100.0,,DUK,0,0
+2022:7,2022-04-05,05000410,"Nine Mile Point Nuclear Station, Unit 2",outside_pjm,False,100.0,CEG,,1,0
+2022:8,2022-04-14,05000338,"North Anna Power Station, Unit 1",pjm,True,100.0,,D,1,0
+2022:9,2022-04-23,05000414,"Catawba Nuclear Station, Unit 2",outside_pjm,False,100.0,,DUK,3,0
+2022:10,2022-04-29,05000400,"Shearon Harris Nuclear Power Plant, Unit 1",outside_pjm,False,100.0,,DUK,0,0
+2022:11,2022-05-03,05000424,"Vogtle Electric Generating Plant, Unit 1",outside_pjm,False,100.0,,SO,3,0
+2022:12,2022-05-16,05000277,"Peach Bottom Atomic Power Station, Unit 2",pjm,True,100.0,CEG;PEG,,0,0
+2022:13,2022-05-23,05000387,"Susquehanna Steam Electric Station, Unit 1",pjm,True,100.0,,,2,0
+2022:14,2022-05-24,05000315,"Donald C. Cook Nuclear Plant, Unit 1",pjm,False,100.0,,AEP,0,0
+2022:15,2022-06-15,05000334,"Beaver Valley Power Station, Unit 1",pjm,True,100.0,,,1,0
+2022:16,2022-06-24,05000382,"Waterford Steam Electric Station, Unit 3",outside_pjm,False,100.0,,ETR,0,0
+2022:17,2022-06-24,05000341,"Fermi, Unit 2",outside_pjm,False,100.0,,DTE,0,0
+2022:18,2022-06-30,05000416,"Grand Gulf Nuclear Station, Unit 1",outside_pjm,False,100.0,ETR,,1,0
+2022:19,2022-07-04,05000265,"Quad Cities Nuclear Power Station, Unit 2",pjm,True,100.0,BRK.B;CEG,,0,0
+2022:20,2022-07-12,05000237,"Dresden Nuclear Power Station, Unit 2",pjm,False,100.0,CEG,,0,0
+2022:21,2022-07-18,05000482,"Wolf Creek Generating Station, Unit 1",outside_pjm,False,100.0,EVRG,,1,0
+2022:22,2022-08-03,05000348,"Joseph M. Farley Nuclear Plant, Unit 1",outside_pjm,False,100.0,,SO,0,0
+2022:23,2022-08-27,05000339,"North Anna Power Station, Unit 2",pjm,False,100.0,,D,1,0
+2022:24,2022-08-28,05000400,"Shearon Harris Nuclear Power Plant, Unit 1",outside_pjm,False,100.0,,DUK,0,0
+2022:25,2022-08-28,05000315,"Donald C. Cook Nuclear Plant, Unit 1",pjm,True,100.0,,AEP,0,0
+2022:26,2022-09-02,05000335,"St. Lucie Plant, Unit 1",outside_pjm,False,100.0,,NEE,0,0
+2022:27,2022-09-05,05000445,"Comanche Peak Nuclear Power Plant, Unit 1",outside_pjm,False,100.0,VST,,0,0
+2022:28,2022-09-26,05000333,James A. FitzPatrick Nuclear Power Plant,outside_pjm,False,100.0,CEG,,0,0
+2022:29,2022-09-26,05000374,"LaSalle County Station, Unit  2",pjm,True,100.0,CEG,,0,0
+2022:30,2022-10-24,05000414,"Catawba Nuclear Station, Unit 2",outside_pjm,False,100.0,,DUK,3,0
+2022:31,2022-10-30,05000400,"Shearon Harris Nuclear Power Plant, Unit 1",outside_pjm,False,100.0,,DUK,0,0
+2022:32,2022-11-04,05000265,"Quad Cities Nuclear Power Station, Unit 2",pjm,True,100.0,BRK.B;CEG,,0,0
+2022:33,2022-11-10,05000316,"Donald C. Cook Nuclear Plant, Unit 2",pjm,False,100.0,,AEP,0,0
+2022:34,2022-11-12,05000298,Cooper Nuclear Station ,outside_pjm,False,100.0,,,1,0
+2022:35,2022-12-16,05000298,Cooper Nuclear Station ,outside_pjm,False,100.0,,,1,0
+2022:36,2022-12-19,05000416,"Grand Gulf Nuclear Station, Unit 1",outside_pjm,False,100.0,ETR,,1,0
+2022:37,2022-12-24,05000311,"Salem Nuclear Generating Station, Unit 2",pjm,True,100.0,CEG;PEG,,0,0
+2023:1,2023-01-05,05000440,"Perry Nuclear Power Plant, Unit 1",pjm,True,100.0,,,1,0
+2023:2,2023-01-31,05000461,"Clinton Power Station, Unit 1",outside_pjm,False,100.0,CEG,,0,0
+2023:3,2023-02-01,05000348,"Joseph M. Farley Nuclear Plant, Unit 1",outside_pjm,False,100.0,,SO,0,0
+2023:4,2023-02-14,05000313,"Arkansas Nuclear One, Unit 1",outside_pjm,False,100.0,,ETR,0,0
+2023:5,2023-03-15,05200025,"Vogtle Electric Generating Plant, Unit 3",outside_pjm,False,100.0,,SO,3,0
+2023:6,2023-03-31,05000366,"Edwin I. Hatch Nuclear Plant, Unit 2",outside_pjm,False,100.0,,SO,3,0
+2023:7,2023-04-05,05000395,"Virgil C. Summer Nuclear Station, Unit 1",outside_pjm,False,100.0,D,,1,0
+2023:8,2023-04-08,05000528,"Palo Verde Nuclear Generating Station, Unit 1",outside_pjm,False,100.0,,EIX;PNM;PNW,4,0
+2023:9,2023-04-10,05200025,"Vogtle Electric Generating Plant, Unit 3",outside_pjm,False,100.0,,SO,3,0
+2023:10,2023-04-20,05000325,"Brunswick Steam Electric Plant, Unit 1",outside_pjm,False,100.0,,DUK,0,0
+2023:11,2023-05-02,05200025,"Vogtle Electric Generating Plant, Unit 3",outside_pjm,False,100.0,,SO,3,0
+2023:12,2023-05-20,05000259,"Browns Ferry Nuclear Plant, Unit 1",outside_pjm,False,100.0,,,1,0
+2023:13,2023-05-27,05000306,"Prairie Island Nuclear Generating Plant, Unit 2",outside_pjm,False,100.0,,XEL,0,0
+2023:14,2023-05-30,05000423,"Millstone Power Station, Unit 3",outside_pjm,False,100.0,,D;ENB,1,1
+2023:15,2023-06-02,05000529,"Palo Verde Nuclear Generating Station, Unit 2",outside_pjm,False,100.0,,EIX;PNM;PNW,4,0
+2023:16,2023-06-16,05000445,"Comanche Peak Nuclear Power Plant, Unit 1",outside_pjm,False,100.0,VST,,0,0
+2023:17,2023-06-22,05000261,"H. B. Robinson Steam Electric Plant, Unit 2",outside_pjm,False,100.0,,DUK,0,0
+2023:18,2023-06-27,05000391,"Watts Bar Nuclear Plant, Unit 2",outside_pjm,False,100.0,,,1,0
+2023:19,2023-07-09,05200025,"Vogtle Electric Generating Plant, Unit 3",outside_pjm,False,100.0,,SO,3,0
+2023:20,2023-07-21,05200025,"Vogtle Electric Generating Plant, Unit 3",outside_pjm,False,100.0,,SO,3,0
+2023:21,2023-07-30,05000443,"Seabrook Station, Unit 1",outside_pjm,False,100.0,NEE,,3,0
+2023:22,2023-08-04,05000250,"Turkey Point Nuclear Generating Station, Unit 3",outside_pjm,False,100.0,,NEE,0,0
+2023:23,2023-08-04,05000391,"Watts Bar Nuclear Plant, Unit 2",outside_pjm,False,100.0,,,1,0
+2023:24,2023-08-10,05000440,"Perry Nuclear Power Plant, Unit 1",pjm,True,100.0,,,1,0
+2023:25,2023-08-11,05000265,"Quad Cities Nuclear Power Station, Unit 2",pjm,True,100.0,BRK.B;CEG,,0,0
+2023:26,2023-08-22,05000424,"Vogtle Electric Generating Plant, Unit 1",outside_pjm,False,100.0,,SO,3,0
+2023:27,2023-09-02,05000410,"Nine Mile Point Nuclear Station, Unit 2",outside_pjm,False,100.0,CEG,,1,0
+2023:28,2023-09-09,05000244,R.E. Ginna Nuclear Power Plant,outside_pjm,False,100.0,CEG,,0,0
+2023:29,2023-09-22,05000250,"Turkey Point Nuclear Generating Station, Unit 3",outside_pjm,False,100.0,,NEE,0,0
+2023:30,2023-09-27,05000263,"Monticello Nuclear Generating Plant, Unit 1",outside_pjm,False,100.0,,XEL,0,0
+2023:31,2023-09-30,05000275,"Diablo Canyon Nuclear Power Plant, Unit 1",outside_pjm,False,100.0,,PCG,0,0
+2023:32,2023-10-12,05000244,R.E. Ginna Nuclear Power Plant,outside_pjm,False,100.0,CEG,,0,0
+2023:33,2023-10-19,05000282,"Prairie Island Nuclear Generating Plant, Unit 1",outside_pjm,False,100.0,,XEL,0,0
+2023:34,2023-10-24,05000250,"Turkey Point Nuclear Generating Station, Unit 3",outside_pjm,False,100.0,,NEE,0,0
+2023:35,2023-11-01,05000366,"Edwin I. Hatch Nuclear Plant, Unit 2",outside_pjm,False,100.0,,SO,3,0
+2023:36,2023-11-07,05000318,"Calvert Cliffs Nuclear Power Plant, Unit 2",pjm,True,100.0,CEG,,0,0
+2023:37,2023-11-10,05000387,"Susquehanna Steam Electric Station, Unit 1",pjm,True,100.0,TLNE,,1,0
+2023:38,2023-11-14,05000364,"Joseph M. Farley Nuclear Plant, Unit 2",outside_pjm,False,100.0,,SO,0,0
+2023:39,2023-11-16,05000318,"Calvert Cliffs Nuclear Power Plant, Unit 2",pjm,True,100.0,CEG,,0,0
+2023:40,2023-11-17,05000458,"River Bend Station, Unit 1",outside_pjm,False,100.0,,ETR,0,0
+2023:41,2023-12-13,05000458,"River Bend Station, Unit 1",outside_pjm,False,100.0,,ETR,0,0
+2023:42,2023-12-14,05000354,"Hope Creek Generating Station, Unit 1",pjm,False,100.0,PEG,,0,0
+2023:43,2023-12-16,05000416,"Grand Gulf Nuclear Station, Unit 1",outside_pjm,False,100.0,ETR,,1,0
