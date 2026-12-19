@@ -1,0 +1,80 @@
+{
+  "feed": "da_hrl_lmps",
+  "node_id": 1,
+  "curated_path": "data/curated/power-equity/pjm_da_2024_2026.csv",
+  "curated_sha256": "f7ed425773084b68bd2b5b8d2c3ee388912b7f88c79c4a8b4e6adef30b3b6f06",
+  "snapshots": [
+    {
+      "url": "https://api.pjm.com/api/v1/da_hrl_lmps?datetime_beginning_utc=2024-01-01+00%3A00%3A00+to+2024-02-29+23%3A59%3A59&type=ZONE&startRow=1&rowCount=50000",
+      "retrieved_at_utc": "2026-12-18T17:50:55.298370+00:00",
+      "snapshot_path": "data/raw/power-equity/pjm/beaf268ff702c0ff3d8b68e9954b52fb471f65ac8b2c4fe01851ec93c175d7df.json",
+      "sha256": "beaf268ff702c0ff3d8b68e9954b52fb471f65ac8b2c4fe01851ec93c175d7df",
+      "total_rows": 33120,
+      "page_rows": 33120
+    },
+    {
+      "url": "https://api.pjm.com/api/v1/da_hrl_lmps?datetime_beginning_utc=2024-03-01+00%3A00%3A00+to+2024-04-30+23%3A59%3A59&type=ZONE&startRow=1&rowCount=50000",
+      "retrieved_at_utc": "2026-12-18T17:51:18.824528+00:00",
+      "snapshot_path": "data/raw/power-equity/pjm/59d4ab704e15c8784b39e18304e6b0142f5b91072769af806860bf5ca7e90266.json",
+      "sha256": "59d4ab704e15c8784b39e18304e6b0142f5b91072769af806860bf5ca7e90266",
+      "total_rows": 33672,
+      "page_rows": 33672
+    },
+    {
+      "url": "https://api.pjm.com/api/v1/da_hrl_lmps?datetime_beginning_utc=2024-05-01+00%3A00%3A00+to+2024-06-30+23%3A59%3A59&type=ZONE&startRow=1&rowCount=50000",
+      "retrieved_at_utc": "2026-12-18T17:51:44.077288+00:00",
+      "snapshot_path": "data/raw/power-equity/pjm/902f8d95a658a2c439f69060424b1d31b1bcf256b4ee616964987f62fdfa4943.json",
+      "sha256": "902f8d95a658a2c439f69060424b1d31b1bcf256b4ee616964987f62fdfa4943",
+      "total_rows": 33672,
+      "page_rows": 33672
+    },
+    {
+      "url": "https://api.pjm.com/api/v1/da_hrl_lmps?datetime_beginning_utc=2024-07-01+00%3A00%3A00+to+2024-08-31+23%3A59%3A59&type=ZONE&startRow=1&rowCount=50000",
+      "retrieved_at_utc": "2026-12-18T17:52:07.540562+00:00",
+      "snapshot_path": "data/raw/power-equity/pjm/ffc9e131f7b2287fc9b98de5ddcb9eebfecd0480c3a1e0659dae38f684e1ad73.json",
+      "sha256": "ffc9e131f7b2287fc9b98de5ddcb9eebfecd0480c3a1e0659dae38f684e1ad73",
+      "total_rows": 34224,
+      "page_rows": 34224
+    },
+    {
+      "url": "https://api.pjm.com/api/v1/da_hrl_lmps?datetime_beginning_utc=2024-09-01+00%3A00%3A00+to+2024-10-31+23%3A59%3A59&type=ZONE&startRow=1&rowCount=50000",
+      "retrieved_at_utc": "2026-12-18T22:45:43.158499+00:00",
+      "snapshot_path": "data/raw/power-equity/pjm/63217762ecf8e09db4efaafa5e8e5bc960874cc48038342e3db9093d82253388.json",
+      "sha256": "63217762ecf8e09db4efaafa5e8e5bc960874cc48038342e3db9093d82253388",
+      "total_rows": 33672,
+      "page_rows": 33672
+    },
+    {
+      "url": "https://api.pjm.com/api/v1/da_hrl_lmps?datetime_beginning_utc=2024-11-01+00%3A00%3A00+to+2024-12-16+23%3A59%3A59&type=ZONE&startRow=1&rowCount=50000",
+      "retrieved_at_utc": "2026-12-18T22:47:56.248110+00:00",
+      "snapshot_path": "data/raw/power-equity/pjm/a7dd3667f7b97f0f60731155d1cee4844b30c08b07aa4f54de7eada4a46962c8.json",
+      "sha256": "a7dd3667f7b97f0f60731155d1cee4844b30c08b07aa4f54de7eada4a46962c8",
+      "total_rows": 25392,
+      "page_rows": 25392
+    },
+    {
+      "url": "https://api.pjm.com/api/v1/da_hrl_lmps?datetime_beginning_utc=2024-12-17+06%3A00%3A00+to+2024-12-31+23%3A59%3A59&pnode_id=1&startRow=1&rowCount=50000",
+      "retrieved_at_utc": "2026-12-18T22:53:33.867749+00:00",
+      "snapshot_path": "data/raw/power-equity/pjm/a899df4a1e9ab1514705692194103465c4e96f328276250bc0d7c05ef019e228.json",
+      "sha256": "a899df4a1e9ab1514705692194103465c4e96f328276250bc0d7c05ef019e228",
+      "total_rows": 354,
+      "page_rows": 354
+    },
+    {
+      "url": "https://api.pjm.com/api/v1/da_hrl_lmps?datetime_beginning_utc=2025-01-01+00%3A00%3A00+to+2025-12-31+23%3A59%3A59&pnode_id=1&startRow=1&rowCount=50000",
+      "retrieved_at_utc": "2026-12-18T22:53:45.989106+00:00",
+      "snapshot_path": "data/raw/power-equity/pjm/1baa663d50729e593b85b72fa3ecbc953fc4398a747c7348fa653d2fecff4c60.json",
+      "sha256": "1baa663d50729e593b85b72fa3ecbc953fc4398a747c7348fa653d2fecff4c60",
+      "total_rows": 8760,
+      "page_rows": 8760
+    },
+    {
+      "url": "https://api.pjm.com/api/v1/da_hrl_lmps?datetime_beginning_utc=2026-01-01+00%3A00%3A00+to+2026-12-02+23%3A59%3A59&pnode_id=1&startRow=1&rowCount=50000",
+      "retrieved_at_utc": "2026-12-18T22:53:58.177263+00:00",
+      "snapshot_path": "data/raw/power-equity/pjm/50d01026317f917dadb516b560d32e794f225fd3b937bb75319ccf83481cdd4e.json",
+      "sha256": "50d01026317f917dadb516b560d32e794f225fd3b937bb75319ccf83481cdd4e",
+      "total_rows": 8064,
+      "page_rows": 8064
+    }
+  ]
+}

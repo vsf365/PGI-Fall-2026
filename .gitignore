@@ -19,6 +19,8 @@ data/curated/
 !data/curated/pilot/
 !data/curated/pilot/development-backfill-final/
 !data/curated/pilot/validation-backfill-final/
+!data/curated/power-equity/
+!data/curated/power-equity/pjm_da_2024_2026.csv
 
 # Python
 __pycache__/

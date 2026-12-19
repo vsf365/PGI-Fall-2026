@@ -1,0 +1,20 @@
+{
+  "source": "Kenneth R. French Data Library monthly CSV ZIP files",
+  "retrieved_at_utc": "2026-12-18T15:00:12.173912+00:00",
+  "files": {
+    "ff3": {
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Research_Data_Factors_CSV.zip",
+      "sha256": "f1a8f8fbe751f733e5d4382744cbf0732160a288f10af8aba400867d8fa029ba",
+      "snapshot_path": "data/raw/momentum-factors/f1a8f8fbe751f733e5d4382744cbf0732160a288f10af8aba400867d8fa029ba.zip"
+    },
+    "mom": {
+      "url": "https://mba.tuck.dartmouth.edu/pages/faculty/ken.french/ftp/F-F_Momentum_Factor_CSV.zip",
+      "sha256": "ea83a1f0152077a624330ebe273e38b7e2c817c51950acf5365fd299b25ac60b",
+      "snapshot_path": "data/raw/momentum-factors/ea83a1f0152077a624330ebe273e38b7e2c817c51950acf5365fd299b25ac60b.zip"
+    }
+  },
+  "curated_path": "data/curated/momentum/factors_monthly.csv",
+  "curated_sha256": "2fb612a585296cfd123bd83cca0e86bc383d763d0f3d40d60fa9bc39c57db007",
+  "first_month": "2018-01",
+  "last_month": "2026-10"
+}

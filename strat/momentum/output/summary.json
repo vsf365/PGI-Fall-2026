@@ -1,0 +1,877 @@
+{
+  "design": "five fixed candidate rules; development selection before validation; first-open fills",
+  "price_sha256": "218a6e36591dfbd18b4cdf3850a4ca417c26e0d20ce294aa7e6b6a79786f417c",
+  "config_sha256": "c303e370c5e4977496f81d4cdc91dc2568bad24873c66548146686d52f28361a",
+  "selected_on_development": "mom_12_1_top5",
+  "development_mean_monthly_vs_equal_weight": {
+    "mom_12_1_top3": 0.0008021199945731515,
+    "mom_12_1_top5": 0.000996901735639408,
+    "mom_3_0_top3": -0.004746285769400689,
+    "mom_6_1_top3": -0.00343252325589803,
+    "mom_6_1_top5": -0.0016170670717565404
+  },
+  "groups": {
+    "development": {
+      "equal_weight_basket": {
+        "months": 72,
+        "cagr": 0.07988516859673567,
+        "annualized_volatility": 0.1684562920985585,
+        "max_drawdown": -0.25827765930153246,
+        "average_monthly_traded_notional": 0.051237379521670255,
+        "distinct_holdings": [
+          "AEE",
+          "AEP",
+          "BRK.B",
+          "CEG",
+          "D",
+          "DTE",
+          "DUK",
+          "EIX",
+          "ETR",
+          "EVRG",
+          "NEE",
+          "PCG",
+          "PEG",
+          "PNM",
+          "PNW",
+          "SO",
+          "TLNE",
+          "VST",
+          "XEL"
+        ],
+        "vs_xlu": {
+          "monthly_mean": 0.0013126860499054187,
+          "annualized_arithmetic_mean": 0.015752232598865025,
+          "t_stat": 0.9241739467461235,
+          "two_sided_p": 0.3553957578936767,
+          "annualized_95pct_ci": [
+            -0.01765469115025734,
+            0.0491591563479874
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.018984109551687164,
+            0.04919204705629675
+          ],
+          "bootstrap_two_sided_null_p": 0.3675632436756324
+        },
+        "vs_spy": {
+          "monthly_mean": -0.003223720816915456,
+          "annualized_arithmetic_mean": -0.03868464980298547,
+          "t_stat": -0.700817938386462,
+          "two_sided_p": 0.4834166417519138,
+          "annualized_95pct_ci": [
+            -0.14687326230192133,
+            0.06950396269595036
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.15032964468174304,
+            0.07440880937165784
+          ],
+          "bootstrap_two_sided_null_p": 0.5023497650234976
+        },
+        "vs_equal_weight": {
+          "monthly_mean": 0.0,
+          "annualized_arithmetic_mean": 0.0,
+          "t_stat": 0.0,
+          "two_sided_p": 1.0,
+          "annualized_95pct_ci": [
+            0.0,
+            0.0
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            0.0,
+            0.0
+          ],
+          "bootstrap_two_sided_null_p": 1.0
+        }
+      },
+      "mom_12_1_top3": {
+        "months": 72,
+        "cagr": 0.08834419828668572,
+        "annualized_volatility": 0.17854590696344397,
+        "max_drawdown": -0.23425517461111456,
+        "average_monthly_traded_notional": 0.5493573035176487,
+        "distinct_holdings": [
+          "AEE",
+          "AEP",
+          "BRK.B",
+          "CEG",
+          "D",
+          "DTE",
+          "DUK",
+          "EIX",
+          "ETR",
+          "EVRG",
+          "NEE",
+          "PCG",
+          "PEG",
+          "PNM",
+          "PNW",
+          "SO",
+          "VST",
+          "XEL"
+        ],
+        "vs_xlu": {
+          "monthly_mean": 0.00211480604447857,
+          "annualized_arithmetic_mean": 0.02537767253374284,
+          "t_stat": 0.6697431883648005,
+          "two_sided_p": 0.5030215150854415,
+          "annualized_95pct_ci": [
+            -0.04888859107548842,
+            0.09964393614297412
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.041728737546683034,
+            0.09503798334899688
+          ],
+          "bootstrap_two_sided_null_p": 0.46435356464353567
+        },
+        "vs_spy": {
+          "monthly_mean": -0.0024216008223423052,
+          "annualized_arithmetic_mean": -0.029059209868107665,
+          "t_stat": -0.5787990734285048,
+          "two_sided_p": 0.5627247564234288,
+          "annualized_95pct_ci": [
+            -0.12746124154951677,
+            0.06934282181330144
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.13965257594505204,
+            0.07861012100232728
+          ],
+          "bootstrap_two_sided_null_p": 0.5953404659534046
+        },
+        "vs_equal_weight": {
+          "monthly_mean": 0.0008021199945731519,
+          "annualized_arithmetic_mean": 0.009625439934877824,
+          "t_stat": 0.2860977381014454,
+          "two_sided_p": 0.774803263917246,
+          "annualized_95pct_ci": [
+            -0.05631536663320733,
+            0.07556624650296298
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.05077221100469539,
+            0.07282330611035571
+          ],
+          "bootstrap_two_sided_null_p": 0.7569243075692431
+        }
+      },
+      "mom_12_1_top5": {
+        "months": 72,
+        "cagr": 0.09192249004074049,
+        "annualized_volatility": 0.17263919989534157,
+        "max_drawdown": -0.26347267702127397,
+        "average_monthly_traded_notional": 0.47278960473578824,
+        "distinct_holdings": [
+          "AEE",
+          "AEP",
+          "BRK.B",
+          "CEG",
+          "D",
+          "DTE",
+          "DUK",
+          "EIX",
+          "ETR",
+          "EVRG",
+          "NEE",
+          "PCG",
+          "PEG",
+          "PNM",
+          "PNW",
+          "SO",
+          "VST",
+          "XEL"
+        ],
+        "vs_xlu": {
+          "monthly_mean": 0.0023095877855448263,
+          "annualized_arithmetic_mean": 0.027715053426537916,
+          "t_stat": 0.8748312886765528,
+          "two_sided_p": 0.3816657099982582,
+          "annualized_95pct_ci": [
+            -0.034377497730147324,
+            0.08980760458322316
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.031393399765450095,
+            0.08972822329195235
+          ],
+          "bootstrap_two_sided_null_p": 0.37006299370062995
+        },
+        "vs_spy": {
+          "monthly_mean": -0.002226819081276048,
+          "annualized_arithmetic_mean": -0.026721828975312577,
+          "t_stat": -0.4886827502553408,
+          "two_sided_p": 0.6250663179582658,
+          "annualized_95pct_ci": [
+            -0.1338952914420883,
+            0.08045163349146317
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.14160930472524177,
+            0.08503297458361445
+          ],
+          "bootstrap_two_sided_null_p": 0.6445355464453555
+        },
+        "vs_equal_weight": {
+          "monthly_mean": 0.0009969017356394085,
+          "annualized_arithmetic_mean": 0.011962820827672901,
+          "t_stat": 0.4634488162553242,
+          "two_sided_p": 0.6430426946550445,
+          "annualized_95pct_ci": [
+            -0.0386289536107523,
+            0.0625545952660981
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.0374866134820472,
+            0.06194788439113376
+          ],
+          "bootstrap_two_sided_null_p": 0.6474352564743525
+        }
+      },
+      "mom_3_0_top3": {
+        "months": 72,
+        "cagr": 0.011483344453612432,
+        "annualized_volatility": 0.2120959398219683,
+        "max_drawdown": -0.38974186001666056,
+        "average_monthly_traded_notional": 1.0201760314086832,
+        "distinct_holdings": [
+          "AEE",
+          "AEP",
+          "BRK.B",
+          "CEG",
+          "D",
+          "DTE",
+          "DUK",
+          "EIX",
+          "ETR",
+          "EVRG",
+          "NEE",
+          "PCG",
+          "PEG",
+          "PNM",
+          "PNW",
+          "SO",
+          "TLNE",
+          "VST",
+          "XEL"
+        ],
+        "vs_xlu": {
+          "monthly_mean": -0.00343359971949527,
+          "annualized_arithmetic_mean": -0.04120319663394324,
+          "t_stat": -0.5148129653519486,
+          "two_sided_p": 0.6066837243914409,
+          "annualized_95pct_ci": [
+            -0.19806945076031682,
+            0.11566305749243035
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.18815755463983772,
+            0.10757579214277868
+          ],
+          "bootstrap_two_sided_null_p": 0.5881411858814118
+        },
+        "vs_spy": {
+          "monthly_mean": -0.007970006586316143,
+          "annualized_arithmetic_mean": -0.09564007903579372,
+          "t_stat": -1.140135896701247,
+          "two_sided_p": 0.2542296888281129,
+          "annualized_95pct_ci": [
+            -0.26005127855251087,
+            0.06877112048092346
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.25686126504290435,
+            0.06719751587639944
+          ],
+          "bootstrap_two_sided_null_p": 0.265973402659734
+        },
+        "vs_equal_weight": {
+          "monthly_mean": -0.004746285769400688,
+          "annualized_arithmetic_mean": -0.05695542923280826,
+          "t_stat": -0.8116430000136574,
+          "two_sided_p": 0.4169965100331371,
+          "annualized_95pct_ci": [
+            -0.19449199397672348,
+            0.08058113551110693
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.18694759786957627,
+            0.07242678079123294
+          ],
+          "bootstrap_two_sided_null_p": 0.3932606739326067
+        }
+      },
+      "mom_6_1_top3": {
+        "months": 72,
+        "cagr": 0.03141946990875266,
+        "annualized_volatility": 0.19204016933337803,
+        "max_drawdown": -0.3346814556393598,
+        "average_monthly_traded_notional": 0.9061930396138407,
+        "distinct_holdings": [
+          "AEE",
+          "AEP",
+          "BRK.B",
+          "CEG",
+          "D",
+          "DTE",
+          "DUK",
+          "EIX",
+          "ETR",
+          "EVRG",
+          "NEE",
+          "PCG",
+          "PEG",
+          "PNM",
+          "PNW",
+          "SO",
+          "VST",
+          "XEL"
+        ],
+        "vs_xlu": {
+          "monthly_mean": -0.002119837205992613,
+          "annualized_arithmetic_mean": -0.025438046471911356,
+          "t_stat": -0.5246243634576295,
+          "two_sided_p": 0.5998443466327241,
+          "annualized_95pct_ci": [
+            -0.12047300556799063,
+            0.06959691262416792
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.12501959126335954,
+            0.06701184301409932
+          ],
+          "bootstrap_two_sided_null_p": 0.6020397960203979
+        },
+        "vs_spy": {
+          "monthly_mean": -0.006656244072813486,
+          "annualized_arithmetic_mean": -0.07987492887376182,
+          "t_stat": -1.2222536711735916,
+          "two_sided_p": 0.22161171312786254,
+          "annualized_95pct_ci": [
+            -0.2079596199264404,
+            0.04820976217891673
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.2145665971529323,
+            0.0533912957708266
+          ],
+          "bootstrap_two_sided_null_p": 0.24637536246375363
+        },
+        "vs_equal_weight": {
+          "monthly_mean": -0.0034325232558980287,
+          "annualized_arithmetic_mean": -0.041190279070776346,
+          "t_stat": -1.0549825498879923,
+          "two_sided_p": 0.29143330564738457,
+          "annualized_95pct_ci": [
+            -0.11771425901759808,
+            0.0353337008760454
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.12164031329722877,
+            0.03693428364004932
+          ],
+          "bootstrap_two_sided_null_p": 0.3127687231276872
+        }
+      },
+      "mom_6_1_top5": {
+        "months": 72,
+        "cagr": 0.05773468857007402,
+        "annualized_volatility": 0.1748268203368886,
+        "max_drawdown": -0.2825959422619818,
+        "average_monthly_traded_notional": 0.6705103008035085,
+        "distinct_holdings": [
+          "AEE",
+          "AEP",
+          "BRK.B",
+          "CEG",
+          "D",
+          "DTE",
+          "DUK",
+          "EIX",
+          "ETR",
+          "EVRG",
+          "NEE",
+          "PCG",
+          "PEG",
+          "PNM",
+          "PNW",
+          "SO",
+          "VST",
+          "XEL"
+        ],
+        "vs_xlu": {
+          "monthly_mean": -0.0003043810218511219,
+          "annualized_arithmetic_mean": -0.0036525722622134625,
+          "t_stat": -0.09788570781273717,
+          "two_sided_p": 0.9220230489943343,
+          "annualized_95pct_ci": [
+            -0.07678796909219725,
+            0.06948282456777033
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.07622093277797644,
+            0.07001691510216246
+          ],
+          "bootstrap_two_sided_null_p": 0.9234076592340766
+        },
+        "vs_spy": {
+          "monthly_mean": -0.004840787888671996,
+          "annualized_arithmetic_mean": -0.058089454664063955,
+          "t_stat": -0.963794666997221,
+          "two_sided_p": 0.3351488809419455,
+          "annualized_95pct_ci": [
+            -0.17621963624916903,
+            0.060040726921041135
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.17938968993383184,
+            0.06821541516000397
+          ],
+          "bootstrap_two_sided_null_p": 0.36376362363763626
+        },
+        "vs_equal_weight": {
+          "monthly_mean": -0.0016170670717565404,
+          "annualized_arithmetic_mean": -0.019404804861078484,
+          "t_stat": -0.6664603582684692,
+          "two_sided_p": 0.5051168937704563,
+          "annualized_95pct_ci": [
+            -0.07647154286415253,
+            0.03766193314199556
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.078461691468289,
+            0.04210277392509773
+          ],
+          "bootstrap_two_sided_null_p": 0.5328467153284672
+        }
+      }
+    },
+    "validation": {
+      "equal_weight_basket": {
+        "months": 35,
+        "cagr": 0.23238885015287902,
+        "annualized_volatility": 0.15543215652769868,
+        "max_drawdown": -0.12504603670861347,
+        "average_monthly_traded_notional": 0.04061949788031667,
+        "distinct_holdings": [
+          "AEE",
+          "AEP",
+          "BRK.B",
+          "CEG",
+          "D",
+          "DTE",
+          "DUK",
+          "EIX",
+          "ETR",
+          "EVRG",
+          "NEE",
+          "PCG",
+          "PEG",
+          "PNM",
+          "PNW",
+          "SO",
+          "TLNE",
+          "VST",
+          "XEL"
+        ],
+        "vs_xlu": {
+          "monthly_mean": 0.005925648377634702,
+          "annualized_arithmetic_mean": 0.07110778053161643,
+          "t_stat": 2.9580875641500968,
+          "two_sided_p": 0.0030955417656347655,
+          "annualized_95pct_ci": [
+            0.02399332369416667,
+            0.11822223736906616
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            0.025098378897278433,
+            0.12198964560792505
+          ],
+          "bootstrap_two_sided_null_p": 0.0045995400459954
+        },
+        "vs_spy": {
+          "monthly_mean": 0.004334687290654487,
+          "annualized_arithmetic_mean": 0.05201624748785384,
+          "t_stat": 0.6377230491130268,
+          "two_sided_p": 0.5236539788340966,
+          "annualized_95pct_ci": [
+            -0.1078493428007708,
+            0.2118818377764785
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.13111731797545184,
+            0.22776234997238873
+          ],
+          "bootstrap_two_sided_null_p": 0.5708429157084292
+        },
+        "vs_equal_weight": {
+          "monthly_mean": 0.0,
+          "annualized_arithmetic_mean": 0.0,
+          "t_stat": 0.0,
+          "two_sided_p": 1.0,
+          "annualized_95pct_ci": [
+            0.0,
+            0.0
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            0.0,
+            0.0
+          ],
+          "bootstrap_two_sided_null_p": 1.0
+        }
+      },
+      "mom_12_1_top3": {
+        "months": 35,
+        "cagr": 0.4199553376389218,
+        "annualized_volatility": 0.3626303040803725,
+        "max_drawdown": -0.2594566557562171,
+        "average_monthly_traded_notional": 0.4613874213847188,
+        "distinct_holdings": [
+          "AEP",
+          "BRK.B",
+          "CEG",
+          "D",
+          "EIX",
+          "ETR",
+          "NEE",
+          "PNM",
+          "PNW",
+          "TLNE",
+          "VST"
+        ],
+        "vs_xlu": {
+          "monthly_mean": 0.022045947032968267,
+          "annualized_arithmetic_mean": 0.2645513643956192,
+          "t_stat": 1.4089917739645959,
+          "two_sided_p": 0.15883760053306095,
+          "annualized_95pct_ci": [
+            -0.10345017816652663,
+            0.632552906957765
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.08666773777026313,
+            0.6346326941795266
+          ],
+          "bootstrap_two_sided_null_p": 0.14878512148785122
+        },
+        "vs_spy": {
+          "monthly_mean": 0.020454985945988054,
+          "annualized_arithmetic_mean": 0.24545983135185664,
+          "t_stat": 1.2371280859327216,
+          "two_sided_p": 0.21603953431441703,
+          "annualized_95pct_ci": [
+            -0.14341859972684556,
+            0.6343382624305589
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.13426272707616535,
+            0.6577720099924405
+          ],
+          "bootstrap_two_sided_null_p": 0.22777722227777222
+        },
+        "vs_equal_weight": {
+          "monthly_mean": 0.016120298655333567,
+          "annualized_arithmetic_mean": 0.1934435838640028,
+          "t_stat": 1.1599137211029547,
+          "two_sided_p": 0.24608393569026377,
+          "annualized_95pct_ci": [
+            -0.13342767433033503,
+            0.5203148420583407
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.12180353619990077,
+            0.5240190348670695
+          ],
+          "bootstrap_two_sided_null_p": 0.2460753924607539
+        }
+      },
+      "mom_12_1_top5": {
+        "months": 35,
+        "cagr": 0.29819554765145684,
+        "annualized_volatility": 0.2553227636774756,
+        "max_drawdown": -0.19794938563313857,
+        "average_monthly_traded_notional": 0.4102128055306909,
+        "distinct_holdings": [
+          "AEE",
+          "AEP",
+          "BRK.B",
+          "CEG",
+          "D",
+          "DTE",
+          "DUK",
+          "EIX",
+          "ETR",
+          "EVRG",
+          "NEE",
+          "PCG",
+          "PEG",
+          "PNM",
+          "PNW",
+          "SO",
+          "TLNE",
+          "VST",
+          "XEL"
+        ],
+        "vs_xlu": {
+          "monthly_mean": 0.01191837670961118,
+          "annualized_arithmetic_mean": 0.14302052051533415,
+          "t_stat": 1.3491638360645508,
+          "two_sided_p": 0.17728434779140412,
+          "annualized_95pct_ci": [
+            -0.06474895993404779,
+            0.35079000096471613
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.05446786439247525,
+            0.3510730442316272
+          ],
+          "bootstrap_two_sided_null_p": 0.16798320167983202
+        },
+        "vs_spy": {
+          "monthly_mean": 0.010327415622630967,
+          "annualized_arithmetic_mean": 0.1239289874715716,
+          "t_stat": 0.9540006303340408,
+          "two_sided_p": 0.34008332331379376,
+          "annualized_95pct_ci": [
+            -0.130679179820463,
+            0.3785371547636062
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.14436956262503858,
+            0.39861788994525693
+          ],
+          "bootstrap_two_sided_null_p": 0.36866313368663134
+        },
+        "vs_equal_weight": {
+          "monthly_mean": 0.005992728331976483,
+          "annualized_arithmetic_mean": 0.07191273998371779,
+          "t_stat": 0.8473048071218079,
+          "two_sided_p": 0.39682524791544327,
+          "annualized_95pct_ci": [
+            -0.09443398579075082,
+            0.2382594657581864
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.09225456980874557,
+            0.23747748523298182
+          ],
+          "bootstrap_two_sided_null_p": 0.40315968403159685
+        }
+      },
+      "mom_3_0_top3": {
+        "months": 35,
+        "cagr": 0.27938188251450957,
+        "annualized_volatility": 0.30237009002171894,
+        "max_drawdown": -0.24274774701477064,
+        "average_monthly_traded_notional": 0.9297992434910876,
+        "distinct_holdings": [
+          "AEE",
+          "AEP",
+          "BRK.B",
+          "CEG",
+          "D",
+          "DTE",
+          "EIX",
+          "ETR",
+          "EVRG",
+          "NEE",
+          "PCG",
+          "PEG",
+          "PNM",
+          "PNW",
+          "TLNE",
+          "VST",
+          "XEL"
+        ],
+        "vs_xlu": {
+          "monthly_mean": 0.011665196563229743,
+          "annualized_arithmetic_mean": 0.13998235875875692,
+          "t_stat": 0.8881696145432345,
+          "two_sided_p": 0.3744495207628613,
+          "annualized_95pct_ci": [
+            -0.1689230317721113,
+            0.44888774928962516
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.13282952208759136,
+            0.4414849487680652
+          ],
+          "bootstrap_two_sided_null_p": 0.3564643535646435
+        },
+        "vs_spy": {
+          "monthly_mean": 0.010074235476249532,
+          "annualized_arithmetic_mean": 0.12089082571499438,
+          "t_stat": 0.6814566493155082,
+          "two_sided_p": 0.49558258819136913,
+          "annualized_95pct_ci": [
+            -0.22680798197980853,
+            0.46858963340979726
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.20940268727886444,
+            0.48115405871127853
+          ],
+          "bootstrap_two_sided_null_p": 0.49765023497650235
+        },
+        "vs_equal_weight": {
+          "monthly_mean": 0.00573954818559504,
+          "annualized_arithmetic_mean": 0.06887457822714048,
+          "t_stat": 0.48002111013905746,
+          "two_sided_p": 0.6312123824262642,
+          "annualized_95pct_ci": [
+            -0.21234574713829218,
+            0.3500949035925731
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.18027825783076323,
+            0.34377463873817626
+          ],
+          "bootstrap_two_sided_null_p": 0.616938306169383
+        }
+      },
+      "mom_6_1_top3": {
+        "months": 35,
+        "cagr": 0.4550400973513542,
+        "annualized_volatility": 0.3367210855292,
+        "max_drawdown": -0.1717594536993956,
+        "average_monthly_traded_notional": 0.6046972315184242,
+        "distinct_holdings": [
+          "AEE",
+          "BRK.B",
+          "CEG",
+          "D",
+          "DTE",
+          "EIX",
+          "ETR",
+          "EVRG",
+          "NEE",
+          "PCG",
+          "PNM",
+          "PNW",
+          "TLNE",
+          "VST",
+          "XEL"
+        ],
+        "vs_xlu": {
+          "monthly_mean": 0.02339236661768441,
+          "annualized_arithmetic_mean": 0.28070839941221293,
+          "t_stat": 1.4813524186028773,
+          "two_sided_p": 0.1385126869667776,
+          "annualized_95pct_ci": [
+            -0.0906943445241132,
+            0.652111143348539
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.04674734099724219,
+            0.6531922383929281
+          ],
+          "bootstrap_two_sided_null_p": 0.11688831116888311
+        },
+        "vs_spy": {
+          "monthly_mean": 0.02180140553070419,
+          "annualized_arithmetic_mean": 0.2616168663684503,
+          "t_stat": 1.284165036841735,
+          "two_sided_p": 0.1990842158102487,
+          "annualized_95pct_ci": [
+            -0.13767732177692044,
+            0.660911054513821
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.12396164007368468,
+            0.6977323455690658
+          ],
+          "bootstrap_two_sided_null_p": 0.21347865213478653
+        },
+        "vs_equal_weight": {
+          "monthly_mean": 0.017466718240049705,
+          "annualized_arithmetic_mean": 0.20960061888059645,
+          "t_stat": 1.2176059482648596,
+          "two_sided_p": 0.223373752934648,
+          "annualized_95pct_ci": [
+            -0.12779068963649515,
+            0.5469919273976881
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.09162366363702107,
+            0.5473708299694592
+          ],
+          "bootstrap_two_sided_null_p": 0.20557944205579443
+        }
+      },
+      "mom_6_1_top5": {
+        "months": 35,
+        "cagr": 0.2896295594637164,
+        "annualized_volatility": 0.23842670931037577,
+        "max_drawdown": -0.1461597497514907,
+        "average_monthly_traded_notional": 0.6478898612508512,
+        "distinct_holdings": [
+          "AEE",
+          "AEP",
+          "BRK.B",
+          "CEG",
+          "D",
+          "DTE",
+          "DUK",
+          "EIX",
+          "ETR",
+          "EVRG",
+          "NEE",
+          "PCG",
+          "PEG",
+          "PNM",
+          "PNW",
+          "SO",
+          "TLNE",
+          "VST",
+          "XEL"
+        ],
+        "vs_xlu": {
+          "monthly_mean": 0.011031411531983289,
+          "annualized_arithmetic_mean": 0.13237693838379946,
+          "t_stat": 1.1929529622803416,
+          "two_sided_p": 0.23288779535178528,
+          "annualized_95pct_ci": [
+            -0.08511196505123271,
+            0.3498658418188316
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.05592458592587291,
+            0.3542570359334891
+          ],
+          "bootstrap_two_sided_null_p": 0.20677932206779323
+        },
+        "vs_spy": {
+          "monthly_mean": 0.009440450445003074,
+          "annualized_arithmetic_mean": 0.1132854053400369,
+          "t_stat": 0.8728739774065591,
+          "two_sided_p": 0.382731771617163,
+          "annualized_95pct_ci": [
+            -0.14108729929734318,
+            0.36765810997741694
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.15193239929550784,
+            0.40132308862743415
+          ],
+          "bootstrap_two_sided_null_p": 0.42205779422057793
+        },
+        "vs_equal_weight": {
+          "monthly_mean": 0.005105763154348587,
+          "annualized_arithmetic_mean": 0.061269157852183044,
+          "t_stat": 0.6602438267107157,
+          "two_sided_p": 0.509097371601868,
+          "annualized_95pct_ci": [
+            -0.1206111383281451,
+            0.2431494540325112
+          ],
+          "bootstrap_annualized_95pct_ci": [
+            -0.09883214188962705,
+            0.24462019377333993
+          ],
+          "bootstrap_two_sided_null_p": 0.49035096490350966
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "description": "Listed parents of 2023 EIA-860 nuclear plant owners; fixed research basket, not a point-in-time outage signal",
+  "symbols": ["AEE", "AEP", "BRK.B", "CEG", "D", "DTE", "DUK", "EIX", "ETR", "EVRG", "NEE", "PCG", "PEG", "PNM", "PNW", "SO", "TLNE", "VST", "XEL"],
+  "data_aliases": {"BRK.B": "BRK-B", "PNM": "TXNM", "TLNE": "TLN"},
+  "first_eligible_dates": {"CEG": "2022-02-02", "EVRG": "2018-06-05", "TLNE": "2023-06-23", "VST": "2017-05-10"},
+  "first_eligible_sources": {
+    "CEG": "https://investors.constellationenergy.com/news-releases/news-release-details/constellation-launches-largest-us-clean-energy-company-after",
+    "EVRG": "https://www.sec.gov/Archives/edgar/data/1711269/000119312518182964/d598560d8k12b.htm",
+    "TLNE": "https://ir.talenenergy.com/news-releases/news-release-details/talen-energy-corporation-announces-listing-otc-pink-market",
+    "VST": "https://investor.vistracorp.com/2017-05-04-Vistra-Energy-Announces-Trading-on-New-York-Stock-Exchange-to-Commence-on-May-10-2017"
+  },
+  "benchmarks": ["SPY", "XLU"],
+  "start": "2016-01-01",
+  "end_exclusive": "2026-12-03",
+  "development_first_month": "2018-01",
+  "validation_first_month": "2024-01",
+  "validation_last_month": "2026-11",
+  "base_one_way_cost_bps": 10,
+  "candidates": [
+    {"name": "mom_12_1_top3", "lookback_months": 12, "skip_months": 1, "holdings": 3},
+    {"name": "mom_12_1_top5", "lookback_months": 12, "skip_months": 1, "holdings": 5},
+    {"name": "mom_6_1_top3", "lookback_months": 6, "skip_months": 1, "holdings": 3},
+    {"name": "mom_6_1_top5", "lookback_months": 6, "skip_months": 1, "holdings": 5},
+    {"name": "mom_3_0_top3", "lookback_months": 3, "skip_months": 0, "holdings": 3}
+  ]
+}

@@ -98,6 +98,17 @@ panels, coverage checks, and input manifests. The
 [`perfect-info-trip-forecast` report](data/curated/perfect-info-trip-forecast/report.md)
 tests the electricity-price forecast question. The
 [`strat/output` report](strat/output/report.md) summarizes the electricity
-strategy backtests. Source snapshots under `data/raw/` are ignored by Git;
+strategy backtests. The [owner-stock momentum report](strat/momentum/output/report.md)
+tests five price-momentum rules on a fixed reactor-owner basket and records
+the timing, benchmark, and concentration checks. Its monthly returns and
+machine-readable results are in [`strat/momentum/output/`](strat/momentum/output/).
+The [non-event PJM day-ahead spread study](strat/da_rt/README.md) tests
+lagged-price INC/DEC signals across 2018–2023, with block-level trades and
+stress checks in [`strat/da_rt/output/`](strat/da_rt/output/).
+The [power-price equity study](strat/power_equity/README.md) tests whether
+published PJM day-ahead price surprises predict next-open PEG returns relative
+to XLU, with CEG as a shorter corroboration check. Its daily decisions and
+results are in [`strat/power_equity/output/`](strat/power_equity/output/).
+Source snapshots under `data/raw/` are ignored by Git;
 tracked curated tables and `data/manifests/` record the derived outputs and
 source provenance.

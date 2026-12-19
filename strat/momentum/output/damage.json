@@ -1,0 +1,278 @@
+{
+  "selected_rule": "mom_12_1_top5",
+  "price_sha256": "218a6e36591dfbd18b4cdf3850a4ca417c26e0d20ce294aa7e6b6a79786f417c",
+  "holdout_years": [
+    {
+      "year": "2024",
+      "months": 12,
+      "strategy_compound": 0.9108313197777851,
+      "minus_xlu_annualized_mean": 0.46641656790165276,
+      "minus_equal_weight_annualized_mean": 0.3079095266980408
+    },
+    {
+      "year": "2025",
+      "months": 12,
+      "strategy_compound": 0.16257789038396409,
+      "minus_xlu_annualized_mean": 0.018607389658760992,
+      "minus_equal_weight_annualized_mean": 0.0011356752253280982
+    },
+    {
+      "year": "2026",
+      "months": 11,
+      "strategy_compound": -0.0363242601756214,
+      "minus_xlu_annualized_mean": -0.07405175206256989,
+      "minus_equal_weight_annualized_mean": -0.10832695669548206
+    }
+  ],
+  "holding_month_counts": {
+    "AEE": 3,
+    "AEP": 8,
+    "BRK.B": 8,
+    "CEG": 24,
+    "D": 4,
+    "DTE": 1,
+    "DUK": 1,
+    "EIX": 9,
+    "ETR": 20,
+    "EVRG": 8,
+    "NEE": 9,
+    "PCG": 4,
+    "PEG": 12,
+    "PNM": 11,
+    "PNW": 2,
+    "SO": 1,
+    "TLNE": 25,
+    "VST": 24,
+    "XEL": 1
+  },
+  "sum_arithmetic_gross_contribution_by_name": {
+    "AEE": -0.006645330940034633,
+    "AEP": 0.04262920715641658,
+    "BRK.B": 0.060355934634460914,
+    "CEG": 0.12707542015739298,
+    "D": 0.008017344342321934,
+    "DTE": 0.011204823653330776,
+    "DUK": -0.004578513816905416,
+    "EIX": -0.06239860552148368,
+    "ETR": 0.0362891887111666,
+    "EVRG": 0.01791756127899307,
+    "NEE": -0.02713397437935941,
+    "PCG": -0.008240670723880728,
+    "PEG": 0.052752029011593204,
+    "PNM": 0.021850031277470847,
+    "PNW": 0.026165799076948583,
+    "SO": 0.013307502087544831,
+    "TLNE": 0.24572983889510414,
+    "VST": 0.3207890843973686,
+    "XEL": -0.0022405715400092285
+  },
+  "positive_vs_equal_weight_months": 17,
+  "top_decile_removed": {
+    "unit": "monthly holding periods, ranked by selected strategy net return",
+    "removed_count": 4,
+    "removed_months": [
+      {
+        "month": "2024-02",
+        "net_return": 0.151973779310766,
+        "holdings": "BRK.B;CEG;EIX;PCG;VST"
+      },
+      {
+        "month": "2024-05",
+        "net_return": 0.1349360887942636,
+        "holdings": "BRK.B;CEG;DTE;PEG;VST"
+      },
+      {
+        "month": "2024-09",
+        "net_return": 0.2109600880856745,
+        "holdings": "AEP;CEG;PEG;TLNE;VST"
+      },
+      {
+        "month": "2026-10",
+        "net_return": 0.1145165075002911,
+        "holdings": "AEP;D;ETR;NEE;PNW"
+      }
+    ],
+    "remaining_months_strategy_cagr": 0.07769244746270387,
+    "remaining_months_basket_cagr": 0.12439466094245,
+    "remaining_months_xlu_cagr": 0.061086017416783545,
+    "full_period_cagr_with_removed_months_zeroed": 0.06851627972377394
+  },
+  "exclusions": {
+    "CEG": {
+      "cagr": 0.28190197535350325,
+      "annualized_mean_vs_restricted_equal_weight": 0.05779761234175086,
+      "annualized_mean_vs_xlu": 0.12035822628789107,
+      "hac_p_vs_restricted_equal_weight": 0.31455335154233166
+    },
+    "VST": {
+      "cagr": 0.21129776308727166,
+      "annualized_mean_vs_restricted_equal_weight": 0.0070288617064078115,
+      "annualized_mean_vs_xlu": 0.060381391644276,
+      "hac_p_vs_restricted_equal_weight": 0.8794674111513163
+    },
+    "TLNE": {
+      "cagr": 0.2583424714359164,
+      "annualized_mean_vs_restricted_equal_weight": 0.0607124365468099,
+      "annualized_mean_vs_xlu": 0.10596099507548754,
+      "hac_p_vs_restricted_equal_weight": 0.3834822125446643
+    },
+    "CEG,VST": {
+      "cagr": 0.20504132762715277,
+      "annualized_mean_vs_restricted_equal_weight": 0.007903914694094284,
+      "annualized_mean_vs_xlu": 0.05115990664390267,
+      "hac_p_vs_restricted_equal_weight": 0.855380731238504
+    },
+    "CEG,VST,TLNE": {
+      "cagr": 0.1689647199514115,
+      "annualized_mean_vs_restricted_equal_weight": 0.006560049269548403,
+      "annualized_mean_vs_xlu": 0.018984425840811003,
+      "hac_p_vs_restricted_equal_weight": 0.7753110068943588
+    }
+  },
+  "cost_bps_sensitivity": {
+    "0": {
+      "cagr": 0.30460368896536627,
+      "annualized_mean_vs_xlu": 0.1480630067845071
+    },
+    "10": {
+      "cagr": 0.29819554765145684,
+      "annualized_mean_vs_xlu": 0.1430205205153342
+    },
+    "25": {
+      "cagr": 0.28863507536484523,
+      "annualized_mean_vs_xlu": 0.13545679111157505
+    },
+    "50": {
+      "cagr": 0.2728380686355756,
+      "annualized_mean_vs_xlu": 0.12285057543864265
+    },
+    "100": {
+      "cagr": 0.24175248143308825,
+      "annualized_mean_vs_xlu": 0.09763814409277798
+    }
+  },
+  "leave_one_calendar_year_out": {
+    "2024": {
+      "months": 23,
+      "annualized_mean_vs_equal_weight": -0.05121601830201589,
+      "annualized_mean_vs_xlu": -0.025707852034049433
+    },
+    "2025": {
+      "months": 23,
+      "annualized_mean_vs_equal_weight": 0.10883990420548634,
+      "annualized_mean_vs_xlu": 0.2079317192231115
+    },
+    "2026": {
+      "months": 24,
+      "annualized_mean_vs_equal_weight": 0.15452260096168446,
+      "annualized_mean_vs_xlu": 0.24251197878020686
+    }
+  },
+  "after_2023_eia_data_release": {
+    "2024-10": {
+      "months": 26,
+      "cagr": 0.062148704197322324,
+      "vs_equal_weight": {
+        "monthly_mean": -0.003046064398203672,
+        "annualized_arithmetic_mean": -0.03655277277844406,
+        "t_stat": -0.5426526092403564,
+        "two_sided_p": 0.5873690092931587,
+        "annualized_95pct_ci": [
+          -0.16857483802036038,
+          0.09546929246347224
+        ]
+      },
+      "vs_xlu": {
+        "monthly_mean": 0.0008258379616415224,
+        "annualized_arithmetic_mean": 0.00991005553969827,
+        "t_stat": 0.1235914680608222,
+        "two_sided_p": 0.9016387481922288,
+        "annualized_95pct_ci": [
+          -0.14724765321930422,
+          0.16706776429870077
+        ]
+      }
+    },
+    "2025-01": {
+      "months": 23,
+      "cagr": 0.06108306607472991,
+      "vs_equal_weight": {
+        "monthly_mean": -0.004268001525167994,
+        "annualized_arithmetic_mean": -0.05121601830201593,
+        "t_stat": -0.733066844927887,
+        "two_sided_p": 0.463517660676645,
+        "annualized_95pct_ci": [
+          -0.18814971268205594,
+          0.0857176760780241
+        ]
+      },
+      "vs_xlu": {
+        "monthly_mean": -0.0021423210028374533,
+        "annualized_arithmetic_mean": -0.02570785203404944,
+        "t_stat": -0.3396386027434627,
+        "two_sided_p": 0.7341287036380231,
+        "annualized_95pct_ci": [
+          -0.17406102419887487,
+          0.122645320130776
+        ]
+      }
+    }
+  },
+  "random_rank_placebo": {
+    "runs": 2000,
+    "random_median_cagr": 0.19870715000752048,
+    "random_95pct_cagr_interval": [
+      0.08901530785930667,
+      0.3213759208609441
+    ],
+    "fraction_random_at_least_observed": 0.041979010494752625
+  },
+  "familywise_vs_equal_weight": {
+    "candidate_count": 5,
+    "best_observed_annualized_mean": 0.20960061888059642,
+    "best_rule": "mom_6_1_top3",
+    "one_sided_familywise_p": 0.167941602919854
+  },
+  "familywise_vs_xlu": {
+    "candidate_count": 5,
+    "best_observed_annualized_mean": 0.2807083994122129,
+    "best_rule": "mom_6_1_top3",
+    "one_sided_familywise_p": 0.10444477776111194
+  },
+  "factor_regression": {
+    "months": 34,
+    "first_month": "2024-01",
+    "last_month": "2026-10",
+    "models": {
+      "ff3_plus_mom": {
+        "annualized_alpha": 0.1598263184580484,
+        "annualized_alpha_95pct_ci": [
+          -0.10468259120603274,
+          0.42433522812212954
+        ],
+        "alpha_two_sided_p": 0.2363004233006013,
+        "betas": {
+          "mkt_rf": 0.7564846073020162,
+          "smb": 0.35125050109497785,
+          "hml": -0.043650731421742986,
+          "mom": 0.23833906802781601
+        },
+        "r_squared": 0.21425138681031275
+      },
+      "sector_plus_mom": {
+        "annualized_alpha": 0.09241064066058664,
+        "annualized_alpha_95pct_ci": [
+          -0.07990924266218957,
+          0.26473052398336283
+        ],
+        "alpha_two_sided_p": 0.29322306274240717,
+        "betas": {
+          "xlu_excess": 1.259077516848377,
+          "mom": 0.3938152255739208
+        },
+        "r_squared": 0.634361333915638
+      }
+    }
+  },
+  "limitations": "Selected basket is retrospective, adjusted price vintage is later, and factor calendar-month returns differ slightly from first-open strategy months."
+}
